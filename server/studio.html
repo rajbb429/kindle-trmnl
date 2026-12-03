@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kindle Studio</title>
+<style>
+:root { --paper:#eceeeb; --panel:#f8f9f7; --ink:#141614; --ink2:#5a5f5a; --rule:#c9cdc8; --mark:#1f5c4a; --markink:#fff; --warn:#8a4b00;
+  --sans: system-ui, -apple-system, "Segoe UI", sans-serif; --mono: ui-monospace, Menlo, monospace; }
+@media (prefers-color-scheme: dark) { :root { --paper:#151715; --panel:#1d201d; --ink:#e9ece8; --ink2:#a6aca5; --rule:#343934; --mark:#7cc4a8; --markink:#0f1a15; --warn:#f0b060; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.45 var(--sans); }
+.wrap { max-width: 1400px; margin: 0 auto; padding: 22px 16px 60px; display: grid; gap: 18px; }
+header { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: baseline; border-bottom: 3px solid var(--ink); padding-bottom: 12px; }
+h1 { margin: 0; font-size: 28px; }
+.status { font-family: var(--mono); font-size: 13px; color: var(--ink2); }
+nav.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.grid { display: grid; grid-template-columns: 340px 1fr; gap: 18px; align-items: start; }
+@media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+.panel { background: var(--panel); border: 2px solid var(--ink); border-radius: 6px; padding: 14px; display: grid; gap: 10px; min-width: 0; }
+h2 { margin: 0; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
+.row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+button { font: 600 14px var(--sans); padding: 8px 12px; border: 2px solid var(--ink); border-radius: 8px; background: var(--panel); color: var(--ink); cursor: pointer; }
+button.on, button.primary { background: var(--ink); color: var(--paper); }
+button.go { background: var(--mark); border-color: var(--mark); color: var(--markink); }
+button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
+input[type=text], input[type=date], input[type=url], textarea { font: 14px var(--sans); padding: 7px 8px; border: 1.5px solid var(--rule); border-radius: 6px; background: var(--paper); color: var(--ink); width: 100%; min-width: 0; }
+textarea { min-height: 120px; resize: vertical; }
+label.f { display: grid; gap: 3px; font-size: 13px; color: var(--ink2); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.note { font-size: 13px; color: var(--ink2); margin: 0; }
+.pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.card { border: 2px solid var(--ink); border-radius: 8px; overflow: hidden; background: var(--panel); display: grid; }
+.card.off { opacity: .55; }
+.card img { width: 100%; aspect-ratio: 4/3; display: block; background: #fff; border-bottom: 2px solid var(--ink); }
+.card .bar { display: flex; align-items: center; gap: 8px; padding: 8px 10px; }
+.card .bar b { flex: 1; }
+.list { display: grid; gap: 6px; }
+.item { display: grid; grid-template-columns: 1fr auto; gap: 6px; align-items: center; }
+.cal { display: grid; grid-template-columns: auto 110px 1fr auto; gap: 6px; align-items: center; }
+.x { padding: 4px 9px; }
+.savebar { position: sticky; bottom: 12px; display: flex; gap: 10px; align-items: center; padding: 10px 14px; border: 2px solid var(--ink); border-radius: 8px; background: var(--panel); }
+.savebar[hidden] { display: none; }
+.now img { width: 100%; background: #fff; border: 2px solid var(--ink); border-radius: 4px; }
+.gal { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.gal .g { border: 1.5px solid var(--rule); border-radius: 8px; padding: 10px; display: grid; gap: 6px; background: var(--panel); }
+.gal img { width: 100%; aspect-ratio: 5/3; object-fit: contain; background: #fff; border-radius: 4px; }
+.gal .d { font-size: 13px; color: var(--ink2); }
+.photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 8px; }
+.photos div { display: grid; gap: 4px; }
+.photos img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 4px; }
+.toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: 8px; font-weight: 600; z-index: 9; }
+.toast[hidden] { display: none; }
+section[hidden] { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Kindle Studio</h1>
+    <span class="status" id="status">Loading…</span>
+    <nav class="tabs" id="tabs">
+      <button data-t="screens" class="on">Screens</button>
+      <button data-t="settings">Settings</button>
+      <button data-t="tasks">Tasks</button>
+      <button data-t="photos">Photos</button>
+      <button data-t="gallery">More ideas</button>
+    </nav>
+  </header>
+
+  <div class="grid">
+    <div style="display:grid;gap:18px">
+      <div class="panel now">
+        <h2>Kindle now</h2>
+        <img id="nowimg" alt="What the Kindle shows now">
+        <p class="note" id="nowcap"></p>
+      </div>
+      <div class="panel">
+        <h2>Controls</h2>
+        <div><div class="note">Mode</div><div class="row" id="c_static"></div></div>
+        <div><div class="note">Refresh</div><div class="row" id="c_refresh"></div></div>
+        <div><div class="note">Screens</div><div class="row" id="c_rotate"></div></div>
+        <div><div class="note">Wi-Fi between refreshes</div><div class="row" id="c_wifi"></div></div>
+        <div><div class="note">Brightness %</div><div class="row" id="c_light"></div></div>
+        <p class="note">Changes reach the Kindle at its next refresh. Tap the Kindle to refresh now.</p>
+      </div>
+    </div>
+
+    <div>
+      <section id="t_screens" class="panel">
+        <h2>Pick your screens (up to 7)</h2>
+        <p class="note">Ticked screens become the buttons on the left of your Kindle, in this order.</p>
+        <div class="pick" id="pick"></div>
+      </section>
+
+      <section id="t_settings" class="panel" hidden>
+        <h2>Settings</h2>
+        <label class="f">City for weather<input type="text" id="s_city" placeholder="e.g. London"></label>
+        <div>
+          <div class="note">Calendars (Google Calendar: Settings > your calendar > "Secret address in iCal format")</div>
+          <div class="list" id="s_cals"></div>
+          <button id="addcal" style="margin-top:6px">+ Add calendar</button>
+        </div>
+        <div>
+          <div class="note">Habits</div>
+          <div class="list" id="s_habits"></div>
+          <button id="addhabit" style="margin-top:6px">+ Add habit</button>
+        </div>
+        <div class="two">
+          <label class="f">Countdown title<input type="text" id="s_cdtitle"></label>
+          <label class="f">Footer note<input type="text" id="s_cdnote"></label>
+          <label class="f">Start<input type="date" id="s_cdstart"></label>
+          <label class="f">End<input type="date" id="s_cdend"></label>
+        </div>
+        <label class="f">Note screen title<input type="text" id="s_notetitle"></label>
+        <label class="f">Note text<textarea id="s_notetext"></textarea></label>
+        <div><div class="note">Screen direction (flip if it shows upside down when the Kindle is sideways)</div><div class="row" id="s_rot"></div></div>
+      </section>
+
+      <section id="t_tasks" class="panel" hidden>
+        <h2>Tasks on the Today screen</h2>
+        <div class="row"><input type="text" id="newtask" placeholder="New task" style="flex:1"><button class="primary" id="addtask">Add</button></div>
+        <div class="list" id="tasklist"></div>
+        <button id="cleardone">Remove ticked tasks</button>
+      </section>
+
+      <section id="t_photos" class="panel" hidden>
+        <h2>Photos</h2>
+        <p class="note">Turn on the Photo screen, then add photos. The newest shows at the next refresh; tap it on the Kindle for the next one.</p>
+        <label class="go" style="display:inline-block"><button class="go" onclick="document.getElementById('photoin').click()">Choose photos</button></label>
+        <input type="file" id="photoin" accept="image/*" multiple hidden>
+        <div class="photos" id="photolist"></div>
+      </section>
+
+      <section id="t_gallery" class="panel" hidden>
+        <h2>More ideas: TRMNL's official plugins</h2>
+        <p class="note">These run on TRMNL's own service, so they can't be ticked on here. Copy the prompt under one and paste it into Claude to build it for your Kindle.</p>
+        <input type="text" id="gq" placeholder="Search, e.g. calendar, crypto, habits">
+        <div class="gal" id="gal"></div>
+      </section>
+    </div>
+  </div>
+  <div class="savebar" id="savebar" hidden><b style="flex:1">Unsaved changes. The previews already show them.</b><button id="discard">Discard</button><button class="go" id="save">Save to Kindle</button></div>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script>
+const K = new URLSearchParams(location.search).get('k');
+const $ = id => document.getElementById(id);
+const api = (p, body) => fetch(p + (p.includes('?') ? '&' : '?') + 'k=' + K, body === undefined ? {} : {method: 'POST', body: typeof body === 'string' || body instanceof Blob ? body : JSON.stringify(body)}).then(r => r.json());
+const clone = o => JSON.parse(JSON.stringify(o));
+let st = null, cfg = null, dirty = false, catalog = null;
+function toast(m) { const t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => t.hidden = true, 2600); }
+function mark() { dirty = true; $('savebar').hidden = false; drawPick(); }
+
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('section').forEach(s => s.hidden = s.id !== 't_' + b.dataset.t);
+  if (b.dataset.t === 'gallery') drawGallery();
+});
+
+async function load() {
+  st = await api('/studio/state');
+  if (!dirty) cfg = clone(st.cfg);
+  const seen = st.last_seen ? new Date(st.last_seen) : null;
+  $('status').textContent = `Battery ${st.battery ?? '?'}% · last refresh ${seen ? seen.toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'}) : 'never yet'}`;
+  $('nowimg').src = st.last_image ? `/img/${st.last_image}.png` : '';
+  $('nowimg').style.transform = st.last_image ? `rotate(${cfg.rotation === 270 ? -90 : 90}deg) scale(.75)` : '';
+  $('nowcap').textContent = st.last_screen ? `Showing: ${st.labels[st.last_screen] || st.last_screen}` : 'The Kindle has not connected yet.';
+  drawControls(); drawPick(); drawSettings(); drawTasks(); drawPhotos();
+}
+function choice(el, opts, cur, pick) {
+  el.innerHTML = '';
+  opts.forEach(([v, l]) => { const b = document.createElement('button'); b.textContent = l; if (v === cur) b.className = 'on'; b.onclick = () => pick(v); el.appendChild(b); });
+}
+function drawControls() {
+  const act = (a, v) => api(`/studio/act?a=${a}&v=${v}`, {}).then(() => { toast('Saved. The Kindle picks it up at its next refresh.'); load(); });
+  choice($('c_static'), [[0, 'Live'], [1, 'Static, Wi-Fi off']], st.static ? 1 : 0, v => act('set_static', v));
+  choice($('c_refresh'), [[0, '3× a day'], [900, '15m'], [1800, '30m'], [3600, '1h']], st.refresh_s, v => act('set_refresh', v));
+  choice($('c_rotate'), [[1, 'Rotate'], [0, 'Stay put']], st.rotate ? 1 : 0, v => act('set_rotate', v));
+  choice($('c_wifi'), [[0, 'Keep on'], [1, 'Turn off']], st.wifi_off ? 1 : 0, v => act('set_wifi', v));
+  choice($('c_light'), [0, 10, 25, 50, 75, 100].map(v => [v, v ? String(v) : 'Off']), st.light, v => act('set_light', v));
+}
+const draftQ = () => dirty ? '&draft=' + encodeURIComponent(JSON.stringify(cfg)) : '';
+function drawPick() {
+  const all = Object.keys(st.labels);
+  const order = [...cfg.screens, ...all.filter(s => !cfg.screens.includes(s))];
+  $('pick').innerHTML = '';
+  order.forEach(s => {
+    const on = cfg.screens.includes(s), i = cfg.screens.indexOf(s);
+    const card = document.createElement('div'); card.className = 'card' + (on ? '' : ' off');
+    card.innerHTML = `<img alt="${st.labels[s]} screen preview" loading="lazy" src="/studio/preview?k=${K}&screen=${s}${draftQ()}&t=${Date.now()}">
+      <div class="bar"><input type="checkbox" id="on_${s}" ${on ? 'checked' : ''}><b>${on ? (i + 1) + '. ' : ''}${st.labels[s]}</b>
+      <button class="x" ${on && i > 0 ? '' : 'disabled'} aria-label="Move up">↑</button><button class="x" ${on && i < cfg.screens.length - 1 ? '' : 'disabled'} aria-label="Move down">↓</button></div>`;
+    card.querySelector('input').onchange = e => {
+      if (e.target.checked) { if (cfg.screens.length >= 7) { toast('Up to 7 screens fit on the Kindle.'); e.target.checked = false; return; } cfg.screens.push(s); }
+      else { cfg.screens = cfg.screens.filter(x => x !== s); if (!cfg.screens.length) cfg.screens = ['today']; }
+      mark();
+    };
+    const [up, down] = card.querySelectorAll('button');
+    up.onclick = () => { cfg.screens.splice(i, 1); cfg.screens.splice(i - 1, 0, s); mark(); };
+    down.onclick = () => { cfg.screens.splice(i, 1); cfg.screens.splice(i + 1, 0, s); mark(); };
+    $('pick').appendChild(card);
+  });
+}
+function bind(id, get, set) { const el = $(id); el.value = get() ?? ''; el.oninput = () => { set(el.value); dirty = true; $('savebar').hidden = false; }; }
+function drawSettings() {
+  bind('s_city', () => cfg.city, v => cfg.city = v);
+  cfg.countdown = cfg.countdown || {}; cfg.note = cfg.note || {};
+  bind('s_cdtitle', () => cfg.countdown.title, v => cfg.countdown.title = v);
+  bind('s_cdnote', () => cfg.countdown.note, v => cfg.countdown.note = v);
+  bind('s_cdstart', () => cfg.countdown.start, v => cfg.countdown.start = v);
+  bind('s_cdend', () => cfg.countdown.end, v => cfg.countdown.end = v);
+  bind('s_notetitle', () => cfg.note.title, v => cfg.note.title = v);
+  bind('s_notetext', () => cfg.note.text, v => cfg.note.text = v);
+  $('s_cals').innerHTML = '';
+  cfg.calendars.forEach((c, i) => {
+    const r = document.createElement('div'); r.className = 'cal';
+    r.innerHTML = `<input type="checkbox" ${c.on !== false ? 'checked' : ''} aria-label="Show"><input type="text" placeholder="Name"><input type="url" placeholder="https://calendar.google.com/...ics"><button class="x" aria-label="Remove">×</button>`;
+    const [cb, nm, url, x] = r.children;
+    nm.value = c.name || ''; url.value = c.url || '';
+    cb.onchange = () => { c.on = cb.checked; dirty = true; $('savebar').hidden = false; };
+    nm.oninput = () => { c.name = nm.value; dirty = true; $('savebar').hidden = false; };
+    url.oninput = () => { c.url = url.value; dirty = true; $('savebar').hidden = false; };
+    x.onclick = () => { cfg.calendars.splice(i, 1); mark(); drawSettings(); };
+    $('s_cals').appendChild(r);
+  });
+  $('s_habits').innerHTML = '';
+  cfg.habits.forEach((h, i) => {
+    const r = document.createElement('div'); r.className = 'item';
+    r.innerHTML = `<input type="text" aria-label="Habit"><button class="x" aria-label="Remove">×</button>`;
+    r.children[0].value = h.name; r.children[0].oninput = e => { h.name = e.target.value; dirty = true; $('savebar').hidden = false; };
+    r.children[1].onclick = () => { cfg.habits.splice(i, 1); mark(); drawSettings(); };
+    $('s_habits').appendChild(r);
+  });
+  choice($('s_rot'), [[90, 'Top on the left'], [270, 'Top on the right']], cfg.rotation, v => { cfg.rotation = v; mark(); drawSettings(); });
+}
+$('addcal').onclick = () => { cfg.calendars.push({name: '', url: '', on: true}); mark(); drawSettings(); };
+$('addhabit').onclick = () => { cfg.habits.push({name: 'New habit'}); mark(); drawSettings(); };
+$('save').onclick = async () => { await api('/studio/save', cfg); dirty = false; $('savebar').hidden = true; toast('Saved. The Kindle shows it at its next refresh.'); setTimeout(load, 1500); };
+$('discard').onclick = () => { dirty = false; $('savebar').hidden = true; cfg = clone(st.cfg); drawPick(); drawSettings(); };
+
+function drawTasks() {
+  $('tasklist').innerHTML = '';
+  st.tasks.forEach(t => {
+    const r = document.createElement('div'); r.className = 'item';
+    r.innerHTML = `<span></span><button class="x" aria-label="Remove">×</button>`;
+    r.children[0].textContent = (t.done ? '✓ ' : '○ ') + t.name;
+    r.children[1].onclick = () => api('/studio/tasks', {remove: t.id}).then(load);
+    $('tasklist').appendChild(r);
+  });
+  if (!st.tasks.length) $('tasklist').innerHTML = '<p class="note">No tasks yet.</p>';
+}
+$('addtask').onclick = () => { const v = $('newtask').value.trim(); if (!v) return; api('/studio/tasks', {add: v}).then(() => { $('newtask').value = ''; load(); }); };
+$('cleardone').onclick = () => api('/studio/tasks', {clear_done: true}).then(load);
+
+function drawPhotos() {
+  $('photolist').innerHTML = '';
+  st.photos.forEach(n => {
+    const d = document.createElement('div');
+    d.innerHTML = `<img alt="Uploaded photo" src="/studio/photo/${encodeURIComponent(n)}?k=${K}"><button class="x">Remove</button>`;
+    d.querySelector('button').onclick = () => api('/studio/photo_delete', {name: n}).then(load);
+    $('photolist').appendChild(d);
+  });
+}
+$('photoin').onchange = async () => {
+  for (const f of $('photoin').files) {
+    const r = await fetch(`/studio/photo?k=${K}&name=${encodeURIComponent(f.name)}`, {method: 'POST', body: f});
+    toast(r.ok ? 'Added ' + f.name : 'Could not add ' + f.name + '. Save it as JPEG and retry.');
+  }
+  load();
+};
+
+async function drawGallery() {
+  if (!catalog) catalog = await api('/studio/catalog');
+  const q = $('gq').value.trim().toLowerCase();
+  const list = catalog.filter(p => !q || (p.name + ' ' + p.desc).toLowerCase().includes(q));
+  $('gal').innerHTML = '';
+  list.forEach(p => {
+    const g = document.createElement('div'); g.className = 'g';
+    g.innerHTML = `${p.image ? `<img loading="lazy" alt="${p.name} preview" src="${p.image}">` : ''}<b></b><span class="d"></span><button>Copy build prompt</button>`;
+    g.querySelector('b').textContent = p.name; g.querySelector('.d').textContent = p.desc;
+    g.querySelector('button').onclick = () => {
+      const prompt = `Using the kindle-trmnl skill, add a new screen to my Kindle dashboard like TRMNL's "${p.name}" plugin (${p.url}): ${p.desc}`;
+      navigator.clipboard.writeText(prompt).then(() => toast('Prompt copied. Paste it into Claude.'), () => toast(prompt));
+    };
+    $('gal').appendChild(g);
+  });
+}
+$('gq').oninput = drawGallery;
+load(); setInterval(() => { if (!dirty) load(); }, 60000);
+</script>
+</body>
+</html>

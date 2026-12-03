@@ -1,0 +1,1115 @@
+[
+ {
+  "name": "Private Plugin",
+  "desc": "Build your own.",
+  "url": "https://trmnl.com/integrations/private-plugin",
+  "image": "https://trmnl.com/assets/plugin_previews/private_plugin-cb813c20.png",
+  "users": 36638
+ },
+ {
+  "name": "Weather",
+  "desc": "Local weather now.",
+  "url": "https://trmnl.com/integrations/weather",
+  "image": "https://trmnl.com/assets/plugin_previews/weather-397bb093.png",
+  "users": 26975
+ },
+ {
+  "name": "Google Calendar",
+  "desc": "Know your upcoming schedule.",
+  "url": "https://trmnl.com/integrations/google-calendar",
+  "image": "https://trmnl.com/assets/plugin_previews/google_calendar-c581ee56.png",
+  "users": 16389
+ },
+ {
+  "name": "Days Left This Year",
+  "desc": "Focus on what matters.",
+  "url": "https://trmnl.com/integrations/days-left-year",
+  "image": "https://trmnl.com/assets/plugin_previews/days_left_year-c3b38a69.png",
+  "users": 9908
+ },
+ {
+  "name": "Apple Calendar",
+  "desc": "Know your upcoming schedule.",
+  "url": "https://trmnl.com/integrations/apple-calendar",
+  "image": "https://trmnl.com/assets/plugin_previews/apple_calendar-49c38b84.png",
+  "users": 6002
+ },
+ {
+  "name": "Stock Price",
+  "desc": "Stock, Metal & Forex prices.",
+  "url": "https://trmnl.com/integrations/stock-price",
+  "image": "https://trmnl.com/assets/plugin_previews/stock_price-6bf4b3e8.png",
+  "users": 4613
+ },
+ {
+  "name": "Days Left Until...",
+  "desc": "Arbitrary countdown clock.",
+  "url": "https://trmnl.com/integrations/days-left-until",
+  "image": "https://trmnl.com/assets/plugin_previews/days_left_until-d0f643d6.png",
+  "users": 2936
+ },
+ {
+  "name": "Lunar Calendar",
+  "desc": "Track lunar phases and moon cycles.",
+  "url": "https://trmnl.com/integrations/lunar-calendar",
+  "image": "https://trmnl.com/assets/plugin_previews/lunar_calendar-e80ae122.png",
+  "users": 2883
+ },
+ {
+  "name": "Motivational Quote",
+  "desc": "Motivational quote for the day.",
+  "url": "https://trmnl.com/integrations/motivational-quote",
+  "image": "https://trmnl.com/assets/plugin_previews/motivational_quote-c6836974.png",
+  "users": 2570
+ },
+ {
+  "name": "Tempest Weather Station",
+  "desc": "Home weather system.",
+  "url": "https://trmnl.com/integrations/tempest-weather-station",
+  "image": "https://trmnl.com/assets/plugin_previews/tempest_weather_station-3a60d4d3.png",
+  "users": 2122
+ },
+ {
+  "name": "Language Learning",
+  "desc": "Foreign language word of the day.",
+  "url": "https://trmnl.com/integrations/language-learning",
+  "image": "https://trmnl.com/assets/plugin_previews/language_learning-00338a4e.png",
+  "users": 2005
+ },
+ {
+  "name": "Hacker News",
+  "desc": "Trending technology content.",
+  "url": "https://trmnl.com/integrations/hacker-news",
+  "image": "https://trmnl.com/assets/plugin_previews/hacker_news-a993eec5.png",
+  "users": 1999
+ },
+ {
+  "name": "Home Assistant Screenshot",
+  "desc": "Your dashboards from Home Assistant.",
+  "url": "https://trmnl.com/integrations/home-assistant-screenshot",
+  "image": "https://trmnl.com/assets/plugin_previews/home_assistant_screenshot-6cb241c2.png",
+  "users": 1987
+ },
+ {
+  "name": "Outlook Calendar",
+  "desc": "Know your upcoming schedule.",
+  "url": "https://trmnl.com/integrations/outlook-calendar",
+  "image": "https://trmnl.com/assets/plugin_previews/outlook_calendar-0613a379.png",
+  "users": 1975
+ },
+ {
+  "name": "Custom Text",
+  "desc": "Phrases important to you.",
+  "url": "https://trmnl.com/integrations/custom-text",
+  "image": "https://trmnl.com/assets/plugin_previews/custom_text-722e54c6.png",
+  "users": 1849
+ },
+ {
+  "name": "Apple Photos",
+  "desc": "Random pic from a shared album.",
+  "url": "https://trmnl.com/integrations/apple-photos",
+  "image": "https://trmnl.com/assets/plugin_previews/apple_photos-78c76b1d.png",
+  "users": 1795
+ },
+ {
+  "name": "CalDAV",
+  "desc": "Custom calendar.",
+  "url": "https://trmnl.com/integrations/caldav",
+  "image": "https://trmnl.com/assets/plugin_previews/caldav-10631af4.png",
+  "users": 1745
+ },
+ {
+  "name": "Image Display",
+  "desc": "Display any image.",
+  "url": "https://trmnl.com/integrations/image-display",
+  "image": "https://trmnl.com/assets/plugin_previews/image_display-be2fd7a1.png",
+  "users": 1710
+ },
+ {
+  "name": "The Office",
+  "desc": "American mockumentary TV series.",
+  "url": "https://trmnl.com/integrations/the-office",
+  "image": "https://trmnl.com/assets/plugin_previews/the_office-ba572950.png",
+  "users": 1531
+ },
+ {
+  "name": "RSS Feed",
+  "desc": "Subscribe to your favorite feed.",
+  "url": "https://trmnl.com/integrations/rss-feed",
+  "image": "https://trmnl.com/assets/plugin_previews/rss_feed-b0075942.png",
+  "users": 1516
+ },
+ {
+  "name": "Wikipedia Articles",
+  "desc": "Read something interesting.",
+  "url": "https://trmnl.com/integrations/wiki-random-article",
+  "image": "https://trmnl.com/assets/plugin_previews/wiki_random_article-2bd3a619.png",
+  "users": 1499
+ },
+ {
+  "name": "Google Tasks",
+  "desc": "Google task management.",
+  "url": "https://trmnl.com/integrations/google-tasks",
+  "image": "https://trmnl.com/assets/plugin_previews/google_tasks-1dff2854.png",
+  "users": 1434
+ },
+ {
+  "name": "Todoist",
+  "desc": "Todo list management app.",
+  "url": "https://trmnl.com/integrations/todoist",
+  "image": "https://trmnl.com/assets/plugin_previews/todoist-11653bb2.png",
+  "users": 1422
+ },
+ {
+  "name": "Clock",
+  "desc": "The time, sort of.",
+  "url": "https://trmnl.com/integrations/clock",
+  "image": "https://trmnl.com/assets/plugin_previews/clock-ad3a234b.png",
+  "users": 1373
+ },
+ {
+  "name": "Upcoming Movies",
+  "desc": "Coming soon to theaters.",
+  "url": "https://trmnl.com/integrations/upcoming-movies",
+  "image": "https://trmnl.com/assets/plugin_previews/upcoming_movies-0d9f9e41.png",
+  "users": 1319
+ },
+ {
+  "name": "GitHub Commit Graph",
+  "desc": "Flex your coding frequency.",
+  "url": "https://trmnl.com/integrations/github-commit-graph",
+  "image": "https://trmnl.com/assets/plugin_previews/github_commit_graph-c92240af.png",
+  "users": 1168
+ },
+ {
+  "name": "Pollen Forecast (US)",
+  "desc": "Pollen count for any zip code.",
+  "url": "https://trmnl.com/integrations/pollen-forecast-us",
+  "image": "https://trmnl.com/assets/plugin_previews/pollen_forecast_us-79f33380.png",
+  "users": 1150
+ },
+ {
+  "name": "Screensaver",
+  "desc": "Beautiful screensaver.",
+  "url": "https://trmnl.com/integrations/screensaver",
+  "image": "https://trmnl.com/assets/plugin_previews/screensaver-f9c7483e.png",
+  "users": 1063
+ },
+ {
+  "name": "STRMNL",
+  "desc": "Strava activities, stats, maps, photos and more.",
+  "url": "https://trmnl.com/integrations/strmnl",
+  "image": "https://trmnl.com/assets/plugin_previews/strmnl-d750229b.png",
+  "users": 1007
+ },
+ {
+  "name": "Poetry Today",
+  "desc": "Read a poem of the day.",
+  "url": "https://trmnl.com/integrations/poetry-today",
+  "image": "https://trmnl.com/assets/plugin_previews/poetry_today-fb98025d.png",
+  "users": 922
+ },
+ {
+  "name": "Atomic Habits Quotes",
+  "desc": "Daily quotes from James Clear's Atomic Habits.",
+  "url": "https://trmnl.com/integrations/atomic-habits-quotes",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTcwMTkxOTcsInB1ciI6ImJsb2JfaWQifX0=--e81179fd281e84686ded350312b58929788ed41b/featured_plugin_278.bmp",
+  "users": 886
+ },
+ {
+  "name": "Days Left Until Retirement",
+  "desc": "Focus on what matters.",
+  "url": "https://trmnl.com/integrations/days-left-retirement",
+  "image": "https://trmnl.com/assets/plugin_previews/days_left_retirement-0593da25.png",
+  "users": 822
+ },
+ {
+  "name": "Mondrian",
+  "desc": "Piet Mondrian style generative art.",
+  "url": "https://trmnl.com/integrations/mondrian",
+  "image": "https://trmnl.com/assets/plugin_previews/mondrian-3fa4d69e.png",
+  "users": 778
+ },
+ {
+  "name": "Bible Verses",
+  "desc": "Random scripture and bible verses.",
+  "url": "https://trmnl.com/integrations/bible-verses",
+  "image": "https://trmnl.com/assets/plugin_previews/bible_verses-59de063c.png",
+  "users": 731
+ },
+ {
+  "name": "Screenshot",
+  "desc": "Snap a website.",
+  "url": "https://trmnl.com/integrations/screenshot",
+  "image": "https://trmnl.com/assets/plugin_previews/screenshot-da786f6a.png",
+  "users": 726
+ },
+ {
+  "name": "Parcel",
+  "desc": "Package tracking.",
+  "url": "https://trmnl.com/integrations/parcel",
+  "image": "https://trmnl.com/assets/plugin_previews/parcel-cc00cfd7.png",
+  "users": 722
+ },
+ {
+  "name": "Netatmo Weather Station",
+  "desc": "Premium weather data.",
+  "url": "https://trmnl.com/integrations/netatmo-weather-station",
+  "image": "https://trmnl.com/assets/plugin_previews/netatmo_weather_station-4afdd2b4.png",
+  "users": 720
+ },
+ {
+  "name": "CoinMarketCap",
+  "desc": "Crypto token prices.",
+  "url": "https://trmnl.com/integrations/coinmarketcap",
+  "image": "https://trmnl.com/assets/plugin_previews/coinmarketcap-148bb5ed.png",
+  "users": 687
+ },
+ {
+  "name": "Fun Daily Holidays",
+  "desc": "Light Hearted Fun Daily Facts.",
+  "url": "https://trmnl.com/integrations/fun-daily-holidays",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTg1NzA1MjIsInB1ciI6ImJsb2JfaWQifX0=--078c04524f6b30b95c51ea5af59f3ea30b3790ca/featured_plugin_171.png",
+  "users": 666
+ },
+ {
+  "name": "ISS Location",
+  "desc": "Where the ISS is flying over.",
+  "url": "https://trmnl.com/integrations/iss-location",
+  "image": "https://trmnl.com/assets/plugin_previews/iss_location-d39f09b8.png",
+  "users": 645
+ },
+ {
+  "name": "Alpenglow",
+  "desc": "Sunrise & Sunset Predictions & Magic Hour Times.",
+  "url": "https://trmnl.com/integrations/alpenglow",
+  "image": "https://trmnl.com/assets/plugin_previews/alpenglow-5435a7a9.png",
+  "users": 641
+ },
+ {
+  "name": "Vox",
+  "desc": "Expand your vocabulary with a new word daily.",
+  "url": "https://trmnl.com/integrations/vox",
+  "image": "https://trmnl.com/assets/plugin_previews/vox-e7c126ee.png",
+  "users": 623
+ },
+ {
+  "name": "Reddit",
+  "desc": "Top posts from your favorite subs.",
+  "url": "https://trmnl.com/integrations/reddit",
+  "image": "https://trmnl.com/assets/plugin_previews/reddit-50ed00d4.png",
+  "users": 584
+ },
+ {
+  "name": "Webhook Image",
+  "desc": "POST images via API.",
+  "url": "https://trmnl.com/integrations/webhook-image",
+  "image": "https://trmnl.com/assets/plugin_previews/webhook_image-cb813c20.png",
+  "users": 573
+ },
+ {
+  "name": "Withings",
+  "desc": "Personal health monitoring.",
+  "url": "https://trmnl.com/integrations/withings",
+  "image": "https://trmnl.com/assets/plugin_previews/withings-c2d14471.png",
+  "users": 543
+ },
+ {
+  "name": "Astronauts",
+  "desc": "People currently in space and on what craft.",
+  "url": "https://trmnl.com/integrations/astronauts",
+  "image": "https://trmnl.com/assets/plugin_previews/astronauts-fd11cc7d.png",
+  "users": 531
+ },
+ {
+  "name": "Days Since...",
+  "desc": "Arbitrary countup clock.",
+  "url": "https://trmnl.com/integrations/days-since",
+  "image": "https://trmnl.com/assets/plugin_previews/days_since-63119425.png",
+  "users": 509
+ },
+ {
+  "name": "LCARS Schematics",
+  "desc": "Illustrations by Bill Morris provided by cygnus-x1.",
+  "url": "https://trmnl.com/integrations/lcars-schematics",
+  "image": "",
+  "users": 468
+ },
+ {
+  "name": "Todo List",
+  "desc": "Stuff to focus on.",
+  "url": "https://trmnl.com/integrations/todo-list",
+  "image": "https://trmnl.com/assets/plugin_previews/todo_list-1433dc58.png",
+  "users": 428
+ },
+ {
+  "name": "Changelog",
+  "desc": "News from TRMNL.",
+  "url": "https://trmnl.com/integrations/changelog",
+  "image": "https://trmnl.com/assets/plugin_previews/changelog-2c4b2f2f.png",
+  "users": 414
+ },
+ {
+  "name": "Only Good News",
+  "desc": "Only Good News from around the world.",
+  "url": "https://trmnl.com/integrations/only-good-news",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc0NDg3NDQsInB1ciI6ImJsb2JfaWQifX0=--9c8812e1c0c6c5239a4f9fbfcb58528769aad238/featured_plugin_394.png",
+  "users": 406
+ },
+ {
+  "name": "TickTick",
+  "desc": "Personal task management.",
+  "url": "https://trmnl.com/integrations/ticktick",
+  "image": "https://trmnl.com/assets/plugin_previews/ticktick-68f5a26b.png",
+  "users": 403
+ },
+ {
+  "name": "Google Photos",
+  "desc": "Display photos from Google Photos.",
+  "url": "https://trmnl.com/integrations/google-photos",
+  "image": "https://trmnl.com/assets/plugin_previews/google_photos-76d5a6df.png",
+  "users": 396
+ },
+ {
+  "name": "Unsplash",
+  "desc": "Random stock images.",
+  "url": "https://trmnl.com/integrations/unsplash",
+  "image": "https://trmnl.com/assets/plugin_previews/unsplash-f1545375.png",
+  "users": 385
+ },
+ {
+  "name": "Ferengi Rules of Acquisition",
+  "desc": "Shows a random rule each time it loads.",
+  "url": "https://trmnl.com/integrations/ferengi-rules-of-acquisition",
+  "image": "https://trmnl.com/assets/plugin_previews/ferengi_rules_of_acquisition-52c1c625.png",
+  "users": 382
+ },
+ {
+  "name": "YouTube",
+  "desc": "Channel and video analytics.",
+  "url": "https://trmnl.com/integrations/youtube-analytics",
+  "image": "https://trmnl.com/assets/plugin_previews/youtube_analytics-2d65d0fe.png",
+  "users": 375
+ },
+ {
+  "name": "Google Analytics",
+  "desc": "Free Web analytics.",
+  "url": "https://trmnl.com/integrations/google-analytics",
+  "image": "https://trmnl.com/assets/plugin_previews/google_analytics-8d868d2f.png",
+  "users": 365
+ },
+ {
+  "name": "Alias",
+  "desc": "Use your own image.",
+  "url": "https://trmnl.com/integrations/alias",
+  "image": "https://trmnl.com/assets/plugin_previews/alias-fac35841.png",
+  "users": 355
+ },
+ {
+  "name": "BTC Price and Chart",
+  "desc": "Displays the Bitcoin price and a chart pattern.",
+  "url": "https://trmnl.com/integrations/btc-price-and-chart",
+  "image": "https://trmnl.com/assets/plugin_previews/btc_price_and_chart-b4ebf3ba.png",
+  "users": 336
+ },
+ {
+  "name": "Notion",
+  "desc": "Display Notion databases and pages.",
+  "url": "https://trmnl.com/integrations/notion",
+  "image": "https://trmnl.com/assets/plugin_previews/notion-b066969b.png",
+  "users": 327
+ },
+ {
+  "name": "Product Hunt",
+  "desc": "Today's featured products.",
+  "url": "https://trmnl.com/integrations/product-hunt",
+  "image": "https://trmnl.com/assets/plugin_previews/product_hunt-aba114f8.png",
+  "users": 325
+ },
+ {
+  "name": "Readwise",
+  "desc": "Learn from your ebook & highlights.",
+  "url": "https://trmnl.com/integrations/readwise",
+  "image": "https://trmnl.com/assets/plugin_previews/readwise-a94ed152.png",
+  "users": 295
+ },
+ {
+  "name": "Fastmail Calendar",
+  "desc": "Know your upcoming schedule.",
+  "url": "https://trmnl.com/integrations/fastmail-calendar",
+  "image": "https://trmnl.com/assets/plugin_previews/fastmail_calendar-94f7723a.png",
+  "users": 285
+ },
+ {
+  "name": "Kickstarter",
+  "desc": "Top crowdfunding projects.",
+  "url": "https://trmnl.com/integrations/kickstarter",
+  "image": "https://trmnl.com/assets/plugin_previews/kickstarter-7fa17a0b.png",
+  "users": 284
+ },
+ {
+  "name": "Meteoblue Weather",
+  "desc": "Professional weather forecast from Meteoblue.",
+  "url": "https://trmnl.com/integrations/meteoblue-weather",
+  "image": "https://trmnl.com/assets/plugin_previews/meteoblue_weather-feb72e71.png",
+  "users": 283
+ },
+ {
+  "name": "Nextcloud Calendar",
+  "desc": "Know your upcoming schedule.",
+  "url": "https://trmnl.com/integrations/nextcloud-calendar",
+  "image": "https://trmnl.com/assets/plugin_previews/nextcloud_calendar-a46468be.png",
+  "users": 280
+ },
+ {
+  "name": "Place of the Day",
+  "desc": "A world city or wonder each day.",
+  "url": "https://trmnl.com/integrations/place-of-the-day",
+  "image": "https://trmnl.com/assets/plugin_previews/place_of_the_day-878e72a3.png",
+  "users": 255
+ },
+ {
+  "name": "Google Drive (photos)",
+  "desc": "Display random photos.",
+  "url": "https://trmnl.com/integrations/google-drive-photos",
+  "image": "https://trmnl.com/assets/plugin_previews/google_drive_photos-76d5a6df.png",
+  "users": 248
+ },
+ {
+  "name": "Weather Underground",
+  "desc": "Show information from Weather Underground.",
+  "url": "https://trmnl.com/integrations/weather-underground",
+  "image": "https://trmnl.com/assets/plugin_previews/weather_underground-a4cfd50d.png",
+  "users": 245
+ },
+ {
+  "name": "Compliments",
+  "desc": "Daily compliments to brighten your TRMNL.",
+  "url": "https://trmnl.com/integrations/compliments",
+  "image": "https://trmnl.com/assets/plugin_previews/compliments-812921c2.png",
+  "users": 241
+ },
+ {
+  "name": "Week Number",
+  "desc": "Display the current week number on your TRMNL.",
+  "url": "https://trmnl.com/integrations/week-number",
+  "image": "https://trmnl.com/assets/plugin_previews/week_number-9d5fd86c.png",
+  "users": 215
+ },
+ {
+  "name": "Screen Wiper",
+  "desc": "Toothbrush for ghosting.",
+  "url": "https://trmnl.com/integrations/screen-wiper",
+  "image": "https://trmnl.com/assets/plugin_previews/screen_wiper-fac35841.png",
+  "users": 210
+ },
+ {
+  "name": "Polymarket",
+  "desc": "Decentralized prediction market.",
+  "url": "https://trmnl.com/integrations/polymarket",
+  "image": "https://trmnl.com/assets/plugin_previews/polymarket-65a218d1.png",
+  "users": 205
+ },
+ {
+  "name": "NYC Metro Schedule",
+  "desc": "Upcoming Train Departures.",
+  "url": "https://trmnl.com/integrations/nyc-metro-schedule",
+  "image": "https://trmnl.com/assets/plugin_previews/nyc_metro_schedule-03ceab45.png",
+  "users": 192
+ },
+ {
+  "name": "Dropbox Photo Album",
+  "desc": "Create your digital photo frame.",
+  "url": "https://trmnl.com/integrations/dropbox-photo-album",
+  "image": "https://trmnl.com/assets/plugin_previews/dropbox_photo_album-76d5a6df.png",
+  "users": 172
+ },
+ {
+  "name": "Proton Calendar",
+  "desc": "Know your upcoming schedule.",
+  "url": "https://trmnl.com/integrations/proton-calendar",
+  "image": "https://trmnl.com/assets/plugin_previews/proton_calendar-4ce5f363.png",
+  "users": 162
+ },
+ {
+  "name": "Microsoft To Do",
+  "desc": "Lists and tasks management.",
+  "url": "https://trmnl.com/integrations/microsoft-todo",
+  "image": "https://trmnl.com/assets/plugin_previews/microsoft_todo-b1f3837b.png",
+  "users": 160
+ },
+ {
+  "name": "Shopping List",
+  "desc": "Stuff to buy.",
+  "url": "https://trmnl.com/integrations/shopping-list",
+  "image": "https://trmnl.com/assets/plugin_previews/shopping_list-e21decd7.png",
+  "users": 158
+ },
+ {
+  "name": "Status Pages",
+  "desc": "Service outage transparency.",
+  "url": "https://trmnl.com/integrations/statuspage",
+  "image": "https://trmnl.com/assets/plugin_previews/statuspage-e6d8020c.png",
+  "users": 150
+ },
+ {
+  "name": "Apple Music",
+  "desc": "Show Charts, Replay, history & personalized picks.",
+  "url": "https://trmnl.com/integrations/apple-music",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTkxODc3MDQsInB1ciI6ImJsb2JfaWQifX0=--f960daf2fa9488c10031a977c21fa5f21c28f397/featured_plugin_356.png",
+  "users": 142
+ },
+ {
+  "name": "ChatGPT",
+  "desc": "Find answers and inspiration.",
+  "url": "https://trmnl.com/integrations/chatgpt",
+  "image": "https://trmnl.com/assets/plugin_previews/chatgpt-b660821c.png",
+  "users": 140
+ },
+ {
+  "name": "Redirect",
+  "desc": "Redirect to your data.",
+  "url": "https://trmnl.com/integrations/redirect",
+  "image": "https://trmnl.com/assets/plugin_previews/redirect-cb813c20.png",
+  "users": 128
+ },
+ {
+  "name": "Biorhythms",
+  "desc": "Biorhythm tracker: energy, mood & focus daily.",
+  "url": "https://trmnl.com/integrations/biorhythms",
+  "image": "https://trmnl.com/assets/plugin_previews/biorhythms-d32e9c0c.png",
+  "users": 128
+ },
+ {
+  "name": "Trainboard",
+  "desc": "World-wide departure board for public transport.",
+  "url": "https://trmnl.com/integrations/trainboard",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc1MTQxMjIsInB1ciI6ImJsb2JfaWQifX0=--8f2664a6a75bfb42f1e8cbba498fad430d2c8c71/featured_plugin_229.png",
+  "users": 127
+ },
+ {
+  "name": "Shopify",
+  "desc": "Shopify store sales dashboard.",
+  "url": "https://trmnl.com/integrations/shopify",
+  "image": "https://trmnl.com/assets/plugin_previews/shopify-ba55dcb4.png",
+  "users": 111
+ },
+ {
+  "name": "Bring! Shopping List",
+  "desc": "Say it to Alexa/Google/Siri. See it on TRMNL.",
+  "url": "https://trmnl.com/integrations/bring-shopping-list",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc1NzYxMzAsInB1ciI6ImJsb2JfaWQifX0=--ce52931daf2e6281d46ae7340f7780ea2198e7f3/bring_shopping_list.png",
+  "users": 108
+ },
+ {
+  "name": "Gaffa",
+  "desc": "Personal news w/ AI web scraping.",
+  "url": "https://trmnl.com/integrations/gaffa",
+  "image": "https://trmnl.com/assets/plugin_previews/gaffa-696dfe02.png",
+  "users": 99
+ },
+ {
+  "name": "AI Dashboard (beta)",
+  "desc": "Your personal AI briefing.",
+  "url": "https://trmnl.com/integrations/ai-dashboard",
+  "image": "https://trmnl.com/assets/plugin_previews/ai_dashboard-c30df815.png",
+  "users": 97
+ },
+ {
+  "name": "Nano Banana Dashboard",
+  "desc": "Data to artistic scenes.",
+  "url": "https://trmnl.com/integrations/nano-banana-dashboard",
+  "image": "https://trmnl.com/assets/plugin_previews/nano_banana_dashboard-2b9a9ce4.png",
+  "users": 96
+ },
+ {
+  "name": "Wort des Tages",
+  "desc": "Jeden Tag ein neues interessantes deutsches Wort!.",
+  "url": "https://trmnl.com/integrations/wort-des-tages",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc5NzEwMDksInB1ciI6ImJsb2JfaWQifX0=--c76b3f7dcf704f105292b1cbe888c6ee59c9c7c3/featured_plugin_443.png",
+  "users": 96
+ },
+ {
+  "name": "Letterboxd",
+  "desc": "Your diary or friends' films.",
+  "url": "https://trmnl.com/integrations/letterboxd",
+  "image": "https://trmnl.com/assets/plugin_previews/letterboxd-5ba6bd3e.png",
+  "users": 93
+ },
+ {
+  "name": "Salah Times",
+  "desc": "Daily Islamic prayer times.",
+  "url": "https://trmnl.com/integrations/salah-times",
+  "image": "https://trmnl.com/assets/plugin_previews/salah_times-33872435.png",
+  "users": 92
+ },
+ {
+  "name": "Bin Days",
+  "desc": "UK councils, worldwide feeds or DIY.",
+  "url": "https://trmnl.com/integrations/bin-days",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTg2NTc3NTIsInB1ciI6ImJsb2JfaWQifX0=--dcc5b881e94957d07fe3ffa3c7e706b8aa04ff51/featured_plugin_448.png",
+  "users": 92
+ },
+ {
+  "name": "Lunch Money",
+  "desc": "Personal finances dashboard.",
+  "url": "https://trmnl.com/integrations/lunch-money",
+  "image": "https://trmnl.com/assets/plugin_previews/lunch_money-df2cbe60.png",
+  "users": 89
+ },
+ {
+  "name": "Eight Sleep",
+  "desc": "Sleep better.",
+  "url": "https://trmnl.com/integrations/eight-sleep",
+  "image": "https://trmnl.com/assets/plugin_previews/eight_sleep-9c637f8d.png",
+  "users": 88
+ },
+ {
+  "name": "Homey",
+  "desc": "Smart home devices from Homey.",
+  "url": "https://trmnl.com/integrations/homey",
+  "image": "https://trmnl.com/assets/plugin_previews/homey-0c790009.png",
+  "users": 88
+ },
+ {
+  "name": "PurpleAir",
+  "desc": "Air quality from PurpleAir sensor.",
+  "url": "https://trmnl.com/integrations/purpleair",
+  "image": "https://trmnl.com/assets/plugin_previews/purpleair-dede296f.png",
+  "users": 87
+ },
+ {
+  "name": "Flight Tracker",
+  "desc": "Track any flight live on your TRMNL.",
+  "url": "https://trmnl.com/integrations/flight-tracker",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTkyOTAwNjgsInB1ciI6ImJsb2JfaWQifX0=--8ef6f555cc48e42032da99b27068fc24f3875aa3/featured_plugin_345.png",
+  "users": 87
+ },
+ {
+  "name": "Spotify Top Tracks",
+  "desc": "Display your Spotify top listened tracks.",
+  "url": "https://trmnl.com/integrations/spotify-top-tracks",
+  "image": "https://trmnl.com/assets/plugin_previews/spotify_top_tracks-e0db2a97.png",
+  "users": 78
+ },
+ {
+  "name": "Meeting room display - Lobby",
+  "desc": "A freemium meeting booking app.",
+  "url": "https://trmnl.com/integrations/meeting_room_display_-_lobby",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTcwNjIyMjEsInB1ciI6ImJsb2JfaWQifX0=--e2d945d3c36aa0889404447de6d078893d5521d1/featured_plugin_376.bmp",
+  "users": 73
+ },
+ {
+  "name": "Desk Crawler",
+  "desc": "An idle office RPG that plays itself on your desk.",
+  "url": "https://trmnl.com/integrations/desk-crawler",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTkzMzM2OTAsInB1ciI6ImJsb2JfaWQifX0=--cc31760c335eddd539ab448d34f569e95153366c/featured_plugin_564.png",
+  "users": 71
+ },
+ {
+  "name": "Asana",
+  "desc": "Asana Task management.",
+  "url": "https://trmnl.com/integrations/asana",
+  "image": "https://trmnl.com/assets/plugin_previews/asana-d93d4567.png",
+  "users": 66
+ },
+ {
+  "name": "Deutsche Bahn Abfahrten",
+  "desc": "Upcoming departures at Stations known by Deutsche .",
+  "url": "https://trmnl.com/integrations/deutsche-bahn-abfahrten",
+  "image": "https://trmnl.com/assets/plugin_previews/deutsche_bahn_abfahrten-0bd4508f.png",
+  "users": 61
+ },
+ {
+  "name": "Trello for private boards",
+  "desc": "Allows users to login, show private Trello board.",
+  "url": "https://trmnl.com/integrations/trello-for-private-boards",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc0NTcyODUsInB1ciI6ImJsb2JfaWQifX0=--2ef4124f77566688b575860303c83b7a0f531218/featured_plugin_386.png",
+  "users": 55
+ },
+ {
+  "name": "Spotify Weekly Rotation",
+  "desc": "Displays your Spotify top tracks on TRMNL.",
+  "url": "https://trmnl.com/integrations/spotify-weekly-rotation",
+  "image": "https://trmnl.com/assets/plugin_previews/spotify_weekly_rotation-40a7eefe.png",
+  "users": 49
+ },
+ {
+  "name": "Etsy",
+  "desc": "Etsy dashboard.",
+  "url": "https://trmnl.com/integrations/etsy",
+  "image": "https://trmnl.com/assets/plugin_previews/etsy-9f9fb281.png",
+  "users": 45
+ },
+ {
+  "name": "Trakt.tv",
+  "desc": "Check your next watch.",
+  "url": "https://trmnl.com/integrations/trakt-tv",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTczMTE4ODIsInB1ciI6ImJsb2JfaWQifX0=--0f5873145e3db3ba77fcabd5b53ccf3010af0067/featured_plugin_379.png",
+  "users": 44
+ },
+ {
+  "name": "Token Meter",
+  "desc": "Stats about AI token usage.",
+  "url": "https://trmnl.com/integrations/token-meter",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTczNjA1NTUsInB1ciI6ImJsb2JfaWQifX0=--22910d318f7059aa6754ddaf855fc619035d5292/featured_plugin_381.png",
+  "users": 43
+ },
+ {
+  "name": "Canvas",
+  "desc": "Upcoming assignments.",
+  "url": "https://trmnl.com/integrations/canvas",
+  "image": "https://trmnl.com/assets/plugin_previews/canvas-0b2ed1a5.png",
+  "users": 40
+ },
+ {
+  "name": "Bitcoin Wallet",
+  "desc": "Your BTC portfolio balance.",
+  "url": "https://trmnl.com/integrations/bitcoin-wallet-balance",
+  "image": "https://trmnl.com/assets/plugin_previews/bitcoin_wallet_balance-336c5f9d.png",
+  "users": 39
+ },
+ {
+  "name": "poste",
+  "desc": "Send digital postcards to TRMNL devices .",
+  "url": "https://trmnl.com/integrations/poste",
+  "image": "https://trmnl.com/assets/plugin_previews/poste-76094c78.png",
+  "users": 37
+ },
+ {
+  "name": "Powerwall Energy Usage",
+  "desc": "Tesla Powerwall Energy Site Tariff Usage.",
+  "url": "https://trmnl.com/integrations/powerwall-energy-usage",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTk4Njc5MjAsInB1ciI6ImJsb2JfaWQifX0=--7645d343e3a382c27d9cff9d78624d32fef8c92e/featured_plugin_269.png",
+  "users": 30
+ },
+ {
+  "name": "HubSpot",
+  "desc": "CRM Software.",
+  "url": "https://trmnl.com/integrations/hubspot",
+  "image": "https://trmnl.com/assets/plugin_previews/hubspot-653c8282.png",
+  "users": 29
+ },
+ {
+  "name": "Is my metro commute screwed?",
+  "desc": "Check at a glance if delays impact your commute!.",
+  "url": "https://trmnl.com/integrations/is-my-metro-commute-screwed",
+  "image": "https://trmnl.com/assets/plugin_previews/is_my_metro_commute_screwed-54091686.png",
+  "users": 29
+ },
+ {
+  "name": "Current Reads",
+  "desc": "Get your current Goodreads reading list.",
+  "url": "https://trmnl.com/integrations/current-reads",
+  "image": "",
+  "users": 28
+ },
+ {
+  "name": "Place Facts",
+  "desc": "Show an interesting fact about a random place.",
+  "url": "https://trmnl.com/integrations/place-facts",
+  "image": "https://trmnl.com/assets/plugin_previews/place_facts-e4fc0eed.png",
+  "users": 27
+ },
+ {
+  "name": "Ethereum Wallet",
+  "desc": "Your ETH portfolio balance.",
+  "url": "https://trmnl.com/integrations/ethereum-wallet-balance",
+  "image": "https://trmnl.com/assets/plugin_previews/ethereum_wallet_balance-dd221cfc.png",
+  "users": 26
+ },
+ {
+  "name": "[deprecated] oghunt",
+  "desc": "Product Hunt with ZERO AI Slop.",
+  "url": "https://trmnl.com/integrations/deprecated-oghunt",
+  "image": "",
+  "users": 26
+ },
+ {
+  "name": "Huckleberry",
+  "desc": "Baby tracking.",
+  "url": "https://trmnl.com/integrations/huckleberry",
+  "image": "https://trmnl.com/assets/plugin_previews/huckleberry-447a74d6.png",
+  "users": 25
+ },
+ {
+  "name": "Idle Angler",
+  "desc": "A fishing game that plays itself on your TRMNL.",
+  "url": "https://trmnl.com/integrations/idle-angler",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTk3ODk3MzQsInB1ciI6ImJsb2JfaWQifX0=--db716089fa42e5b3c891ef6abe9b389ca3c3c670/featured_plugin_568.png",
+  "users": 24
+ },
+ {
+  "name": "Mazévo",
+  "desc": "Room bookings on a door sign.",
+  "url": "https://trmnl.com/integrations/mazevo",
+  "image": "https://trmnl.com/assets/plugin_previews/mazevo-c79375ff.png",
+  "users": 22
+ },
+ {
+  "name": "Mawaqit",
+  "desc": "Connect with your mosque, access prayer times.",
+  "url": "https://trmnl.com/integrations/mawaqit",
+  "image": "https://trmnl.com/assets/plugin_previews/mawaqit-88d7a106.png",
+  "users": 21
+ },
+ {
+  "name": "Oura",
+  "desc": "Displays your Oura Ring's data.",
+  "url": "https://trmnl.com/integrations/oura",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTkzMjIxNjksInB1ciI6ImJsb2JfaWQifX0=--c952ec3b5c38272528a4c10958eca7f7c1c3a08d/featured_plugin_559.png",
+  "users": 19
+ },
+ {
+  "name": "Workflowy",
+  "desc": "See your Workflowy flows.",
+  "url": "https://trmnl.com/integrations/workflowy",
+  "image": "https://trmnl.com/assets/plugin_previews/workflowy-d027b7fd.png",
+  "users": 17
+ },
+ {
+  "name": "ProfitWell",
+  "desc": "Your SaaS Dashboard.",
+  "url": "https://trmnl.com/integrations/profit-well",
+  "image": "https://trmnl.com/assets/plugin_previews/profit_well-4dc3c121.png",
+  "users": 16
+ },
+ {
+  "name": "GitHub Commits",
+  "desc": "Recent commits to any repo.",
+  "url": "https://trmnl.com/integrations/github-commits",
+  "image": "https://trmnl.com/assets/plugin_previews/github_commits-4f33933a.png",
+  "users": 16
+ },
+ {
+  "name": "Opening hours",
+  "desc": "Always updated opening hours via Google.",
+  "url": "https://trmnl.com/integrations/opening-hours",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTcwMzg5MjcsInB1ciI6ImJsb2JfaWQifX0=--61bacd51eecb3739ee4429825fa244f5860bc4a1/featured_plugin_375.bmp",
+  "users": 16
+ },
+ {
+  "name": "Mailchimp",
+  "desc": "Email newsletter analytics.",
+  "url": "https://trmnl.com/integrations/mailchimp-analytics",
+  "image": "https://trmnl.com/assets/plugin_previews/mailchimp_analytics-32cbe182.png",
+  "users": 15
+ },
+ {
+  "name": "Planta Dashboard",
+  "desc": "Planta care priorities, always visible at a glance.",
+  "url": "https://trmnl.com/integrations/planta-dashboard",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc5NjgwNjIsInB1ciI6ImJsb2JfaWQifX0=--c000e444aa96a1b47ff36177af6dd2f91292277e/planta.png",
+  "users": 15
+ },
+ {
+  "name": "Basecamp",
+  "desc": "Project management software.",
+  "url": "https://trmnl.com/integrations/basecamp",
+  "image": "https://trmnl.com/assets/plugin_previews/basecamp-9f716557.png",
+  "users": 14
+ },
+ {
+  "name": "air-Q",
+  "desc": "Monitor your air quality.",
+  "url": "https://trmnl.com/integrations/air-q",
+  "image": "https://trmnl.com/assets/plugin_previews/air_q-4b02adeb.png",
+  "users": 14
+ },
+ {
+  "name": "Daily Demography",
+  "desc": "Tracks daily estimated world population.",
+  "url": "https://trmnl.com/integrations/daily-demography",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTk3MjYzMzksInB1ciI6ImJsb2JfaWQifX0=--e7f4cd19e27e057cc93b8627b2848c875821daa0/featured_plugin_268.png",
+  "users": 14
+ },
+ {
+  "name": "LinkedIn",
+  "desc": "Company Page analytics.",
+  "url": "https://trmnl.com/integrations/linkedin-page",
+  "image": "https://trmnl.com/assets/plugin_previews/linkedin_page-3f708b14.png",
+  "users": 13
+ },
+ {
+  "name": "GitHub Contributors",
+  "desc": "Repo contributor summary.",
+  "url": "https://trmnl.com/integrations/github-contributor-summary",
+  "image": "https://trmnl.com/assets/plugin_previews/github_contributor_summary-50a35f63.png",
+  "users": 12
+ },
+ {
+  "name": "Gumroad",
+  "desc": "Online storefront analytics.",
+  "url": "https://trmnl.com/integrations/gumroad-analytics",
+  "image": "https://trmnl.com/assets/plugin_previews/gumroad_analytics-099923cc.png",
+  "users": 12
+ },
+ {
+  "name": "beehiiv",
+  "desc": "Newsletter platform.",
+  "url": "https://trmnl.com/integrations/beehiiv",
+  "image": "https://trmnl.com/assets/plugin_previews/beehiiv-2fdd6930.png",
+  "users": 11
+ },
+ {
+  "name": "Email Meter",
+  "desc": "Inbox analytics for Gmail.",
+  "url": "https://trmnl.com/integrations/email-meter",
+  "image": "https://trmnl.com/assets/plugin_previews/email_meter-9369bcfc.png",
+  "users": 9
+ },
+ {
+  "name": "Clicky",
+  "desc": "Privacy-friendly analytics.",
+  "url": "https://trmnl.com/integrations/clicky",
+  "image": "https://trmnl.com/assets/plugin_previews/clicky-a7f98ae5.png",
+  "users": 9
+ },
+ {
+  "name": "Brick Storage",
+  "desc": "Your LEGO portfolio at a glance.",
+  "url": "https://trmnl.com/integrations/brick-storage",
+  "image": "https://trmnl.com/assets/plugin_previews/brick_storage-d7c981a2.png",
+  "users": 9
+ },
+ {
+  "name": "Postmark",
+  "desc": "Transactional email analytics.",
+  "url": "https://trmnl.com/integrations/postmark-analytics",
+  "image": "https://trmnl.com/assets/plugin_previews/postmark_analytics-5b36e01a.png",
+  "users": 8
+ },
+ {
+  "name": "Square POS",
+  "desc": "Analytics from Square POS.",
+  "url": "https://trmnl.com/integrations/square-pos",
+  "image": "https://trmnl.com/assets/plugin_previews/square_pos-1371a0d4.png",
+  "users": 8
+ },
+ {
+  "name": "Simple Analytics",
+  "desc": "Privacy-first web analytics.",
+  "url": "https://trmnl.com/integrations/simple-analytics",
+  "image": "https://trmnl.com/assets/plugin_previews/simple_analytics-99f18a58.png",
+  "users": 7
+ },
+ {
+  "name": "Busy Buddy",
+  "desc": "Show your team's busy status or yours.",
+  "url": "https://trmnl.com/integrations/busy-buddy",
+  "image": "https://trmnl.com/assets/plugin_previews/busy_buddy-4b0a6997.png",
+  "users": 7
+ },
+ {
+  "name": "ITMO: Is Mount Rainier Out?",
+  "desc": "Is The Mountain (Tahoma) out? .",
+  "url": "https://trmnl.com/integrations/itmo-is-mount-rainier-out",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTkyOTY0MTYsInB1ciI6ImJsb2JfaWQifX0=--f10c1f93d13c665485fe33f84763abdd22737e9d/featured_plugin_562.png",
+  "users": 7
+ },
+ {
+  "name": "ConvertKit",
+  "desc": "Email newsletter analytics.",
+  "url": "https://trmnl.com/integrations/convertkit-analytics",
+  "image": "https://trmnl.com/assets/plugin_previews/convertkit_analytics-4033e13c.png",
+  "users": 6
+ },
+ {
+  "name": "TimeJoy",
+  "desc": "Plan your day with joy · timejoy.app.",
+  "url": "https://trmnl.com/integrations/timejoy",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTgxNDE3MzYsInB1ciI6ImJsb2JfaWQifX0=--800dde42c670f6485d1a998d15ea15ed9fce1a8b/timejoy.png",
+  "users": 4
+ },
+ {
+  "name": "Local Art",
+  "desc": "Art by artists from your city.",
+  "url": "https://trmnl.com/integrations/local-art",
+  "image": "https://trmnl.com/assets/plugin_previews/local_art-ad851e4a.png",
+  "users": 4
+ },
+ {
+  "name": "Fera",
+  "desc": "Product and merchant reviews.",
+  "url": "https://trmnl.com/integrations/fera",
+  "image": "https://trmnl.com/assets/plugin_previews/fera-5c891367.png",
+  "users": 3
+ },
+ {
+  "name": "Bitpanda Portfolio",
+  "desc": "Visualise your Bitpanda portfolio and latest trade.",
+  "url": "https://trmnl.com/integrations/bitpanda-portfolio",
+  "image": "https://trmnl.com/assets/plugin_previews/bitpanda_portfolio-883fba99.png",
+  "users": 3
+ },
+ {
+  "name": "Notify!",
+  "desc": "Get updates from scripts & servers.",
+  "url": "https://trmnl.com/integrations/notify",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTg5NDA1MzgsInB1ciI6ImJsb2JfaWQifX0=--f68c2f6bc1dd1c2a484ce0e24bc6c62836ea2d85/notify.png",
+  "users": 2
+ },
+ {
+  "name": "Close",
+  "desc": "Close CRM analytics.",
+  "url": "https://trmnl.com/integrations/close",
+  "image": "https://trmnl.com/assets/plugin_previews/close-aba396e8.png",
+  "users": null
+ },
+ {
+  "name": "Salesforce",
+  "desc": "CRM analytics.",
+  "url": "https://trmnl.com/integrations/salesforce",
+  "image": "https://trmnl.com/assets/plugin_previews/salesforce-baefca5d.png",
+  "users": 0
+ },
+ {
+  "name": "Harvest",
+  "desc": "View your tracked time in Harvest.",
+  "url": "https://trmnl.com/integrations/harvest",
+  "image": "https://trmnl.com/assets/plugin_previews/harvest-c3801c97.png",
+  "users": 0
+ },
+ {
+  "name": "Brewforge.sh",
+  "desc": "Brewing related screens like fermentation or stock.",
+  "url": "https://trmnl.com/integrations/brewforge-sh",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc0MzY0ODgsInB1ciI6ImJsb2JfaWQifX0=--57be823482b9b1399fff1225bb9d6075fc199d30/brewforge_sh.png",
+  "users": 0
+ },
+ {
+  "name": "MagicList+",
+  "desc": "Shopping & custom lists from the MagicList+ app.",
+  "url": "https://trmnl.com/integrations/magiclist",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTc2Njc5MDEsInB1ciI6ImJsb2JfaWQifX0=--c9dd814877df599dcb6bb74abedbab3b113fb56a/magiclist.png",
+  "users": 0
+ },
+ {
+  "name": "DocSteady",
+  "desc": "A progress tracker for Google Docs.",
+  "url": "https://trmnl.com/integrations/docsteady",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTkyNzYyMTEsInB1ciI6ImJsb2JfaWQifX0=--31882cf4a378d8eec2c7e9942d6642e791f93de3/featured_plugin_563.png",
+  "users": 0
+ },
+ {
+  "name": "Daili: Family Organizer",
+  "desc": "Calendar, to-dos, shopping & meals.",
+  "url": "https://trmnl.com/integrations/daili-family-organizer",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTk2ODQ1MTgsInB1ciI6ImJsb2JfaWQifX0=--4d8f3e7c283a88995d908f99c03367d2c543c6a9/featured_plugin_574.png",
+  "users": 0
+ },
+ {
+  "name": "Hey Customer",
+  "desc": "Hey Customer CRM.",
+  "url": "https://trmnl.com/integrations/hey-customer",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTk2OTM2OTIsInB1ciI6ImJsb2JfaWQifX0=--ff70f5e478aa17690a8bf549dc3ddc7a720cf970/featured_plugin_576.png",
+  "users": 0
+ },
+ {
+  "name": "Fear & Greed Index",
+  "desc": "Crypto Fear & Greed Index gauge.",
+  "url": "https://trmnl.com/integrations/fear-greed-index",
+  "image": "https://trmnl.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MTk4NTM3ODQsInB1ciI6ImJsb2JfaWQifX0=--a5da4e79163a75500c0e4e8994943e593ca96e9d/featured_plugin_583.png",
+  "users": null
+ }
+]

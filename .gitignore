@@ -1,0 +1,9 @@
+server/config.json
+server/config.json.tmp
+server/state.json
+server/state.json.tmp
+server/images/
+server/photos/
+server/server.log
+__pycache__/
+.DS_Store
