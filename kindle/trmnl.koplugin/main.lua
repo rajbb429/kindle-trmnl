@@ -124,6 +124,19 @@ function TrmnlDisplay:init()
     self.retry_manager = RetryManager:new(600)  -- Kindle dash: a failed fetch retries within 10 min, even on 3x-a-day
 
     -- Try auto-loading API key from file
+    -- Kindle dash: server.txt (written by setup_kindle.py) wins over a server address saved by an older install
+    local plugin_dir = self:getPluginDir()
+    local sf = plugin_dir and io.open(plugin_dir .. "server.txt", "r")
+    if sf then
+        local url = (sf:read("*all") or ""):match("^%s*(.-)%s*$")
+        sf:close()
+        if url and url:match("^https?://") and url ~= self.settings.base_url then
+            self.settings.base_url = url
+            self:saveSettings()
+            logger.info("TRMNL: server address loaded from server.txt", url)
+        end
+    end
+
     local file_api_key = self:loadApiKeyFromFile()
     if file_api_key then
         self.settings.api_key = file_api_key

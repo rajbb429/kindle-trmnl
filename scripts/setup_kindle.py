@@ -69,13 +69,21 @@ def ssh(ip, cmd, key=None, data=None, timeout=60):
 def plugin_tar(server_url, api_key):
     buf = io.BytesIO()
     with tarfile.open(fileobj=buf, mode="w") as tar:
-        for name in os.listdir(PLUGIN):
+        for name in sorted(set(os.listdir(PLUGIN)) | {"server.txt"}):
+            if name == "server.txt":
+                data = server_url.encode() + b"\n"
+                info = tarfile.TarInfo("trmnl.koplugin/server.txt")
+                info.size = len(data)
+                tar.addfile(info, io.BytesIO(data))
+                continue
             path = os.path.join(PLUGIN, name)
             data = open(path, "rb").read()
             if name == "main.lua":
                 data = data.replace(b"http://SERVER_URL_HERE", server_url.encode())
             if name == "apikey.txt":
                 data = api_key.encode() + b"\n"
+            if name == "server.txt":
+                data = server_url.encode() + b"\n"
             info = tarfile.TarInfo("trmnl.koplugin/" + name)
             info.size = len(data)
             tar.addfile(info, io.BytesIO(data))
