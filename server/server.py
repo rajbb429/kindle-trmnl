@@ -1046,7 +1046,8 @@ class Handler(BaseHTTPRequestHandler):
                     override = None
             return self.send(render(q["screen"], for_kindle=False, cfg_override=override), "image/png")
         if u.path == "/studio/catalog":
-            return self.send(open(CATALOG, "rb").read() if os.path.exists(CATALOG) else b"[]")
+            path = os.path.join(HERE, "..", "catalog", "larapaper_recipes.json") if q.get("src") == "community" else CATALOG
+            return self.send(open(path, "rb").read() if os.path.exists(path) else b"[]")
         if u.path.startswith("/studio/photo/"):
             p = os.path.join(PHOTO_DIR, os.path.basename(u.path))
             return self.send(open(p, "rb").read(), "image/png") if os.path.exists(p) else self.send({"error": "not found"}, code=404)

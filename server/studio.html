@@ -133,9 +133,10 @@ section[hidden] { display: none; }
       </section>
 
       <section id="t_gallery" class="panel" hidden>
-        <h2>More ideas: TRMNL's official plugins</h2>
-        <p class="note">These run on TRMNL's own service, so they can't be ticked on here. Copy the prompt under one and paste it into Claude to build it for your Kindle.</p>
-        <input type="text" id="gq" placeholder="Search, e.g. calendar, crypto, habits">
+        <h2>More ideas</h2>
+        <p class="note">Hundreds of screens other people made. They can't be ticked on here directly: copy the prompt under one and paste it into Claude, and it builds that screen into your dashboard.</p>
+        <div class="row" id="gsrc"></div>
+        <input type="text" id="gq" placeholder="Search, e.g. calendar, crypto, comic, github">
         <div class="gal" id="gal"></div>
       </section>
     </div>
@@ -148,7 +149,7 @@ const K = new URLSearchParams(location.search).get('k');
 const $ = id => document.getElementById(id);
 const api = (p, body) => fetch(p + (p.includes('?') ? '&' : '?') + 'k=' + K, body === undefined ? {} : {method: 'POST', body: typeof body === 'string' || body instanceof Blob ? body : JSON.stringify(body)}).then(r => r.json());
 const clone = o => JSON.parse(JSON.stringify(o));
-let st = null, cfg = null, dirty = false, catalog = null;
+let st = null, cfg = null, dirty = false;
 function toast(m) { const t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(toast.h); toast.h = setTimeout(() => t.hidden = true, 2600); }
 function mark() { dirty = true; $('savebar').hidden = false; drawPick(); }
 
@@ -270,17 +271,23 @@ $('photoin').onchange = async () => {
   load();
 };
 
+let gsrc = 'official';
+const catalogs = {};
 async function drawGallery() {
-  if (!catalog) catalog = await api('/studio/catalog');
+  choice($('gsrc'), [['official', "TRMNL's official plugins (159)"], ['community', 'Community recipes (362)']], gsrc, v => { gsrc = v; drawGallery(); });
+  if (!catalogs[gsrc]) catalogs[gsrc] = await api('/studio/catalog' + (gsrc === 'community' ? '?src=community' : ''));
+  const catalog = catalogs[gsrc];
   const q = $('gq').value.trim().toLowerCase();
-  const list = catalog.filter(p => !q || (p.name + ' ' + p.desc).toLowerCase().includes(q));
+  const list = catalog.filter(p => !q || (p.name + ' ' + p.desc + ' ' + (p.author || '')).toLowerCase().includes(q)).slice(0, 120);
   $('gal').innerHTML = '';
   list.forEach(p => {
     const g = document.createElement('div'); g.className = 'g';
     g.innerHTML = `${p.image ? `<img loading="lazy" alt="${p.name} preview" src="${p.image}">` : ''}<b></b><span class="d"></span><button>Copy build prompt</button>`;
     g.querySelector('b').textContent = p.name; g.querySelector('.d').textContent = p.desc;
     g.querySelector('button').onclick = () => {
-      const prompt = `Using the kindle-trmnl skill, add a new screen to my Kindle dashboard like TRMNL's "${p.name}" plugin (${p.url}): ${p.desc}`;
+      const prompt = gsrc === 'community'
+        ? `Using the kindle-trmnl skill, add a new screen to my Kindle dashboard based on the "${p.name}" community recipe (${p.url}). ${p.desc}`
+        : `Using the kindle-trmnl skill, add a new screen to my Kindle dashboard like TRMNL's "${p.name}" plugin (${p.url}): ${p.desc}`;
       navigator.clipboard.writeText(prompt).then(() => toast('Prompt copied. Paste it into Claude.'), () => toast(prompt));
     };
     $('gal').appendChild(g);

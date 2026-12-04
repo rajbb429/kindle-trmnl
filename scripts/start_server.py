@@ -22,14 +22,27 @@ def local_ip():
         s.close()
 
 
+def has_pillow(py):
+    return subprocess.run([py, "-c", "import PIL"], capture_output=True).returncode == 0
+
+
 def ensure_pillow():
-    try:
-        import PIL  # noqa: F401
-    except ImportError:
-        if "com.termux" in PY:
-            subprocess.run(["pkg", "install", "-y", "python-pillow"], check=True)
-        else:
-            subprocess.run([PY, "-m", "pip", "install", "--user", "pillow"], check=True)
+    """Return a Python that has Pillow: this one, or a private .venv in the repo if the system blocks installs."""
+    global PY
+    venv_py = os.path.join(ROOT, ".venv", "Scripts" if os.name == "nt" else "bin", "python")
+    if os.path.exists(venv_py) and has_pillow(venv_py):
+        PY = venv_py
+        return
+    if has_pillow(PY):
+        return
+    if "com.termux" in PY:
+        subprocess.run(["pkg", "install", "-y", "python-pillow"], check=True)
+        return
+    if subprocess.run([PY, "-m", "pip", "install", "--user", "--quiet", "pillow"], capture_output=True).returncode == 0 and has_pillow(PY):
+        return
+    subprocess.run([PY, "-m", "venv", os.path.join(ROOT, ".venv")], check=True)
+    subprocess.run([venv_py, "-m", "pip", "install", "--quiet", "pillow"], check=True)
+    PY = venv_py
 
 
 def keys():

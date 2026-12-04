@@ -1,0 +1,2536 @@
+[
+ {
+  "name": " It's 5 O'Clock Somewhere",
+  "desc": "Discover a new city around the world where it''s exactly 5 PM.<br />A live map shows you just where to raise your glass, because <strong>it''s always 5 o''clock somewhere!</strong><br /><br />glass by Leonardo Henrique Martini from <a href=\"https://thenounproject.com/browse/icons/term/glass/\" target=\"_blank\" title=\"glass Icons\">Noun Project</a> (CC BY 3.0)<br />Beer by Massfoday K Toure from <a href=\"https://thenounproject.com/browse/icons/term/beer/\" target=\"_blank\" title=\"Beer Icons\">Noun Project</a> (CC BY 3.0)<br />",
+  "url": "https://github.com/ExcuseMi/trmnl-its5oclock-somewhere-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-its5oclock-somewhere-plugin/main/assets/plugin-images/253752_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "10 PRINT",
+  "desc": "Recreates the pattern of the classic Commodore 64 one-liner program.",
+  "url": "https://forgejo.sny.sh/sun/TRMNL/src/branch/main/recipes/10-print",
+  "image": "https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/10-print.png",
+  "author": "TheLastZombie"
+ },
+ {
+  "name": "72 Japanese Seasons",
+  "desc": "Tells you which of Japan's traditional 72 seasons it currently is.",
+  "url": "https://github.com/pipwilson/trmnl-72-seasons",
+  "image": "https://raw.githubusercontent.com/pipwilson/trmnl-72-seasons/refs/heads/main/screenshot.jpg",
+  "author": "pipwilson"
+ },
+ {
+  "name": "ACTransit Stop",
+  "desc": "Real-time AC Transit bus departures at a glance. Displays next departures for any AC Transit stop in the Bay Area.",
+  "url": "https://github.com/jetsharklambo/ACstop",
+  "image": "https://raw.githubusercontent.com/jetsharklambo/ACstop/main/ACstop.png",
+  "author": "jetsharklambo"
+ },
+ {
+  "name": "Adafruit IO",
+  "desc": "Show data collected via Adafruit IO",
+  "url": "https://github.com/stephenyeargin/trmnl-adafruit-io",
+  "image": "https://raw.githubusercontent.com/stephenyeargin/trmnl-adafruit-io/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "ADHDinos",
+  "desc": "Displays the ADHDinos comic by Ryan Keats",
+  "url": "https://github.com/lanrat/trmnl_plugins",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/main/ADHDinos%20Comic/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "AdMob Earnings",
+  "desc": "An independent TRMNL recipe for Google AdMob publishers. It reads estimated earnings with read-only access through your Google sign-in, which TRMNL stores and refreshes. Nothing is sent anywhere else. Not affiliated with or endorsed by Google.<br><br>AdMob Earnings puts your Google AdMob revenue on your TRMNL, so you can see how your apps are doing without opening the AdMob console or a phone app. Today&#39;s earnings so far take centre stage, with yesterday, this month so far and last month alongside. Each is compared with the period before it: yesterday with the same day last week, this month with the same day last month, and last month with the month before last. Choose percent change, amount change or both. Full screen also shows each figure&#39;s ad requests, impressions and clicks.<br><br>Amounts appear in your account&#39;s reporting currency, or a currency you choose, and follow its reporting time zone, the same way the AdMob console counts a day. Sign in with Google and pick your AdMob account from a list. There is no API key to copy, and access is read-only. TRMNL stores and refreshes the sign-in; the recipe sends your data nowhere else. Full-screen and all three mashup layouts are included, in light or dark.",
+  "url": "https://github.com/barrymichaeldoyle/trmnl-plugins",
+  "image": "https://raw.githubusercontent.com/barrymichaeldoyle/trmnl-plugins/main/apps/admob-earnings/docs/screenshots/full.png",
+  "author": "barrymichaeldoyle"
+ },
+ {
+  "name": "Advanced RSS ",
+  "desc": "Advanced RSS Plugin with Thumbnail Support and various settings for adjusting the content display. For changes and layout screenshots, please check changelog in the the GitHub repository. Due to the upgrade to the v2 Framework, there might be issues, but the current state of devtools is not allowing me to upgrade to a good look on all devices. Sorry for that.",
+  "url": "https://github.com/heroheman/trmnl_advanced_rss",
+  "image": "https://raw.githubusercontent.com/heroheman/trmnl_advanced_rss/main/screenshots/full_list_col_1.jpg",
+  "author": "heroheman"
+ },
+ {
+  "name": "Advent Calendar",
+  "desc": "A daily advent calendar for December, with a new drawing behind each door and a countdown to Christmas. A sleeping Santa counts down the rest of the year.",
+  "url": "https://github.com/jterrace/trmnl-advent-calendar",
+  "image": "https://raw.githubusercontent.com/jterrace/trmnl-advent-calendar/main/img/demo.png",
+  "author": "jterrace"
+ },
+ {
+  "name": "Air Quality",
+  "desc": "Monitor air quality in real-time with detailed AQI readings from stations around you and 24-hour forecasts. Map data: OpenStreetMap & CartoDB. Air quality data from AQICN/WAQI.",
+  "url": "https://github.com/ExcuseMi/trmnl-air-quality-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-air-quality-plugin/main/assets/plugin-images/193113_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Anime of the Day",
+  "desc": "Gives you a random anime of the day from Anilist",
+  "url": "https://github.com/Saious119/trmnl-anime-of-the-day",
+  "image": "https://raw.githubusercontent.com/Saious119/trmnl-anime-of-the-day/main/docs/fullscreen_preview.png",
+  "author": "Saious119"
+ },
+ {
+  "name": "Anki cards",
+  "desc": "Display Anki cards on TRMNL",
+  "url": "https://github.com/ItsJustThomas/trmnl-anki",
+  "image": "https://raw.githubusercontent.com/ItsJustThomas/trmnl-anki/refs/heads/main/example.jpg",
+  "author": "ItsJustThomas"
+ },
+ {
+  "name": "Ann Arbor Bus Arrivals",
+  "desc": "Real-time bus arrival predictions for Ann Arbor / Ypsilanti (AAATA, TheRide). Enter one to four stop IDs to see the next buses on each route serving those stops, shown as clock times with the time the prediction was made. Unofficial; not affiliated with or endorsed by AAATA. Transit scheduling, geographic, and real-time data provided by permission of AAATA/TheRide.",
+  "url": "https://github.com/samporter14/trmnl-plugins",
+  "image": "https://raw.githubusercontent.com/samporter14/trmnl-plugins/main/ann-arbor-bus-arrivals/previews/trmnl-x-full.png",
+  "author": "samporter14"
+ },
+ {
+  "name": "AnyList Shopping List",
+  "desc": "Displays your AnyList shopping list grouped by category on your TRMNL e-ink display. Shows unchecked items only with emoji category icons.",
+  "url": "https://github.com/njclarke1/trmnl-anylist",
+  "image": "https://raw.githubusercontent.com/njclarke1/trmnl-anylist/main/assets/demo/render-normal.png",
+  "author": "njclarke1"
+ },
+ {
+  "name": "AppSignal",
+  "desc": "Shows the open errors, slow actions, and uptime and check-in monitors of every app in an AppSignal organization, or of one app.<br/> <br/> <strong>Setup</strong><br/> 1. Click the OAuth <strong>Connect</strong> button and sign in to AppSignal. AppSignal asks you to pick an app, but the plugin can read every app in the organization either way. The plugin only asks for read access, which you can revoke in AppSignal at any time.<br/> 2. Fill in your organization name: the part after appsignal.com/ in the address bar when you open AppSignal. Leave App blank to see every app, or enter one app's name.<br/> 3. Save, and add the plugin to a playlist.<br/> <br/> To see example data without connecting, enter <strong>demo</strong> as the organization.",
+  "url": "https://github.com/indiebrain/trmnl-appsignal",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/511g8v969oj9e7m1pqwgwhxefd03",
+  "author": "indiebrain"
+ },
+ {
+  "name": "ATM Milano Bus/Tram live timetable",
+  "desc": "Unofficial plugin, display the live time table for the selected ATM Milano bus/tram stops.",
+  "url": "https://github.com/depau/trmnl-atm-milano/",
+  "image": "https://raw.githubusercontent.com/depau/trmnl-atm-milano/refs/heads/main/screenshot.png",
+  "author": "depau"
+ },
+ {
+  "name": "Atmosphere Weather",
+  "desc": "Plan around the hours and days ahead with Atmosphere on your TRMNL. The Full view combines an hourly outlook with a five-day forecast, so you can see temperature changes, rain chances and upcoming conditions in one place. Current weather remains available at a glance. <br/><br/> Choose a location by city, address, postal code or coordinates, and switch between Celsius and Fahrenheit. The Full view also shows wind, humidity, sunrise, sunset, UV and provider-reported alerts when available. Half layouts show three daily forecasts, while Quadrant keeps the essentials. <br/><br/> Forecasts come from Xiaomi Weather's public endpoint, which returned AccuWeather data in our tested locations. No personal API key or separate server is required. Created by Ivan Perez.",
+  "url": "https://github.com/taichikuji/trmnl-xiaomi-weather-plugin",
+  "image": "https://raw.githubusercontent.com/taichikuji/trmnl-xiaomi-weather-plugin/main/TRMNL/media/preview_full.webp",
+  "author": "taichikuji"
+ },
+ {
+  "name": "Austrian Train Departures (OEBB)",
+  "desc": "Train departures for the Austrian OEBB. Data attribution dbf.finalrewind.org",
+  "url": "https://github.com/bnussbau/trmnl-austrian-train-departures",
+  "image": "https://github.com/user-attachments/assets/79ed0058-4885-4160-bc36-f02ab81cdb63",
+  "author": "bnussbau"
+ },
+ {
+  "name": "Baby Growth",
+  "desc": "Baby Growth turns a due date into a glanceable daily update for a TRMNL display. It shows the days remaining, pregnancy week and trimester, estimated length and weight, a progress bar, and an illustrated everyday object representing the baby''s approximate size. Four layouts support full, half-horizontal, half-vertical, and quadrant screens. All calculations run in Liquid using a 280-day pregnancy timeline; the plugin does not call a server or external data API. The size illustrations are loaded from GitHub (raw.githubusercontent.com), so they may be missing if GitHub is unreachable. Size estimates are general averages for fun and are not medical advice. Configure a due date and optional parent''s name, then add the plugin to your playlist. Questions or issues? Visit <a href=\"https://github.com/alexjkay/trmnl-baby-growth-plugin\" class=\"underline\">GitHub</a>.",
+  "url": "https://github.com/alexjkay/trmnl-baby-growth-plugin",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/r3svki6rxaz2va86yz2c8eglxyiv",
+  "author": "alexjkay"
+ },
+ {
+  "name": "BARTstop",
+  "desc": "Shows realtime departure information about any BART station on your TRMNL.",
+  "url": "https://github.com/jetsharklambo/BARTstop",
+  "image": "https://raw.githubusercontent.com/jetsharklambo/BARTstop/main/BARTstop_full.png",
+  "author": "jetsharklambo"
+ },
+ {
+  "name": "BCycle",
+  "desc": "Show the status of BCycle stations around town.",
+  "url": "https://github.com/stephenyeargin/trmnl-bcycle",
+  "image": "https://github.com/stephenyeargin/trmnl-bcycle/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "Beware of Toddler Comic",
+  "desc": "Displays the daily Beware of Toddler Comic by George Gant",
+  "url": "https://github.com/lanrat/trmnl_plugins/blob/main/Beware%20of%20Toddler%20Comic",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/refs/heads/main/Beware%20of%20Toddler%20Comic/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "Book Club Planner",
+  "desc": "Plan your reading and track your progress leading up to your next book club meeting",
+  "url": "https://github.com/bnussbau/trmnl-bookclub-planner",
+  "image": "https://github.com/user-attachments/assets/440f3c3e-ee12-4493-b94e-a2cd6e9e61f5",
+  "author": "bnussbau"
+ },
+ {
+  "name": "Brisbane Bin Collection",
+  "desc": "A Personalised Bin Collection Schedule for Brisbane, Queensland, Australia",
+  "url": "https://github.com/alisterscott/trmnl-bne-bin",
+  "image": "https://raw.githubusercontent.com/alisterscott/trmnl-bne-bin/main/media/screenshot.png",
+  "author": "alisterscott"
+ },
+ {
+  "name": "Buienradar Station",
+  "desc": "Buienradar Weather by Doeke Norg.",
+  "url": "https://github.com/doekenorg/trmnl-buienradar",
+  "image": "https://raw.githubusercontent.com/doekenorg/trmnl-buienradar/main/assets/preview-full.jpg",
+  "author": "doekenorg"
+ },
+ {
+  "name": "BVG - Berlin Public Transport",
+  "desc": "This is a TRMNL plugin that monitors the status of Berlin's BVG Public transportation.",
+  "url": "https://github.com/danmunoz/trmnl-bvg-transit",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/6ej1ofbi3tkh9mfmsr8k0g3f579c",
+  "author": "danmunoz"
+ },
+ {
+  "name": "Börsihind.ee",
+  "desc": "Display real-time Estonian electricity prices from börsihind.ee on your TRMNL screen. View current pricing in cents per kWh, find the cheapest 1-4 hour periods for optimal energy usage, and see hourly price trends. Complete breakdown includes electricity price, transmission costs, renewable energy fees, and excise tax.",
+  "url": "https://github.com/argoroots/borsihind",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/gnwkx10co83sktdw862ix50qrq83",
+  "author": "argoroots"
+ },
+ {
+  "name": "Cerdanyola del Vallès Forecast",
+  "desc": "Weather forecast for Cerdanyola del Vallès (Barcelona) from meteo.dob-world.com, a home weather station. Combines AEMET with the AROME, ECMWF and ICON models. Shows the current hour, a 24 h temperature chart with hourly rain bars, rain windows and the next 5 days. Languages - Catalan, Spanish and English. Unofficial personal project.",
+  "url": "https://github.com/mikim83/cerdanyola-trmnl-forecast",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/isa1zav0yp6ulr04le836kct6y09",
+  "author": "mikim83"
+ },
+ {
+  "name": "Comic Book Covers",
+  "desc": "Display random comic book covers on your TRMNL e-ink device using the Comic Vine API.",
+  "url": "https://github.com/ExcuseMi/trmnl-comic-book-covers-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-comic-book-covers-plugin/main/assets/plugin-images/186430_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Comic Library",
+  "desc": "Access an daily updated collection of 595 comic RSS / Atom feeds and enjoy fresh content every day.<br /><a href='https://excusemi.github.io/trmnl-comic-library-plugin/'>Click here to see all supported comics!</a><br />Features: <br />● Displays the most recent comic or a random comic <br />● Supports multiple RSS / Atom sources <br />● Add your own RSS / Atom feeds <br />● Frequently updated to keep all RSS / Atom sources valid and up to date",
+  "url": "https://github.com/ExcuseMi/trmnl-comic-library-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-comic-library-plugin/refs/heads/main/assets/plugin-images/180935_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Currency Index",
+  "desc": "Time-series chart of currency exchange rates relative to a base currency, powered by the Frankfurter API.",
+  "url": "https://github.com/lanrat/trmnl_plugins",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/main/XKCD%20Hover/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "Cursor Member Usage",
+  "desc": "A dashboard for your cursor usage for the trmnl",
+  "url": "https://github.com/NickSpaghetti/trmnl-cursor-usage",
+  "image": "https://raw.githubusercontent.com/NickSpaghetti/trmnl-cursor-usage/main/plugins/cursor-member-usage/docs/full.png",
+  "author": "NickSpaghetti"
+ },
+ {
+  "name": "Custom Next Holiday and Countdown",
+  "desc": "Countdown to your custom holidays. Support absolute dates, date of month, and <b class=\"font-normal italic\">n</b>-th weekday of month.",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/custom-next-holiday",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/refs/heads/master/slickdeals/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Daily B.C. Comic",
+  "desc": "Displays the daily B.C. comic by Johnny Hart",
+  "url": "https://github.com/lanrat/trmnl_plugins",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/main/B.C.%20Comic/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "Daily Excuse",
+  "desc": "Random excuses to say no, courtesy of No as a Service.",
+  "url": "https://github.com/ExcuseMi/trmnl-daily-excuse-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-daily-excuse-plugin/main/assets/plugin-images/286320_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Daily Luann Comic",
+  "desc": "Displays the daily Luann comic by Greg Evans and Karen Evans",
+  "url": "https://github.com/lanrat/trmnl_plugins",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/main/Luann%20Comic/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "Daily New Yorker Cartoon",
+  "desc": "Displays the Daily New Yorker Cartoon",
+  "url": "https://github.com/lanrat/trmnl_plugins/tree/main/Daily%20New%20Yorker%20Cartoon",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/refs/heads/main/Daily%20New%20Yorker%20Cartoon/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "Danbooru Gallery",
+  "desc": "Displays images from Danbooru matching a given search query.",
+  "url": "https://forgejo.sny.sh/sun/TRMNL/src/branch/main/recipes/danbooru-gallery",
+  "image": "https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/danbooru-gallery.png",
+  "author": "TheLastZombie"
+ },
+ {
+  "name": "Data Breaches",
+  "desc": "Keep up to date with the latest data breaches.",
+  "url": "https://github.com/ExcuseMi/trmnl-databreaches-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-databreaches-plugin/main/assets/plugin-images/183668_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Day Night Map",
+  "desc": "A real-time visualization of day and night regions across the world using accurate solar and lunar positioning calculations.",
+  "url": "https://github.com/lanrat/trmnl_plugins/blob/main/Day%20Night%20Map",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/refs/heads/main/Day%20Night%20Map/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "DEFAS Departures",
+  "desc": "Displays the next departures for stops in Bavaria using the EFA API.",
+  "url": "https://forgejo.sny.sh/sun/TRMNL/src/branch/main/recipes/defas-departures",
+  "image": "https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/defas-departures.png",
+  "author": "TheLastZombie"
+ },
+ {
+  "name": "Downstream: Watershed Explorer",
+  "desc": "Discover where water flows from towns around the world with Downstream, a constantly changing river and water flow map for your TRMNL.<br><br>Every 15 minutes, Downstream picks a different town and follows the path a raindrop would take from there, stream by stream and river by river. See the entire route on a map, from the starting stream to its final destination: a sea, lake, or sometimes somewhere underground.<br><br>The map shows every named stream, river, and lake along the journey, together with the total distance and a rough estimate of how long the water takes to travel. Some routes are only a few kilometres long. Others cross entire countries and travel thousands of kilometres before reaching the sea.<br><br> River network: <a href=\"https://www.hydrosheds.org/hydroatlas\">HydroATLAS</a> (Linke et al. 2019; Lehner &amp; Grill 2013) and lake residence times: <a href=\"https://www.hydrosheds.org/products/hydrolakes\">HydroLAKES</a> (Messager et al. 2016), both <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>, simplified. Towns: <a href=\"https://www.geonames.org/\">GeoNames</a> (CC BY 4.0). Stream, river and lake names and the map: © <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap contributors</a> (ODbL). Seas: Natural Earth. Dams, canals and city drains are not modelled.",
+  "url": "https://github.com/nikokoren/downstream",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/o7k96hbichyntv3tg8d1lpcco2m2",
+  "author": "nikokoren"
+ },
+ {
+  "name": "Dreamcast Title Screens",
+  "desc": "Shows a random Dreamcast game title screen",
+  "url": "https://github.com/rknightuk/trmnl-dreamcast-title-screens",
+  "image": "https://raw.githubusercontent.com/rknightuk/trmnl-dreamcast-title-screens/main/screenshot.jpg",
+  "author": "rknightuk"
+ },
+ {
+  "name": "DVB Departures",
+  "desc": "Show DVB/VVO departures on a TRMNL",
+  "url": "https://github.com/kiliankoe/trmnl-dvb",
+  "image": "https://raw.githubusercontent.com/kiliankoe/trmnl-dvb/main/media/pic.jpeg",
+  "author": "kiliankoe"
+ },
+ {
+  "name": "ED Community Goals",
+  "desc": "Shows progress on the current Elite Dangerous community goal.",
+  "url": "https://github.com/AwaNoodle/trmnl-ed-community-goals",
+  "image": "https://raw.githubusercontent.com/AwaNoodle/trmnl-ed-community-goals/main/docs/preview.png",
+  "author": "AwaNoodle"
+ },
+ {
+  "name": "Elegant Countdown Countup Display",
+  "desc": "Retro inspired countdown and countup clock for your TRMNL dashboard. Perfect for tracking time until an event or time since an event.",
+  "url": "https://github.com/alisterscott/trmnl-countdown-countup",
+  "image": "https://github.com/alisterscott/trmnl-countdown-countup/blob/main/media/screen.png?raw=true",
+  "author": "alisterscott"
+ },
+ {
+  "name": "Element of the Day",
+  "desc": "|",
+  "url": "https://github.com/hossain-khan/trmnl-elements-plugin",
+  "image": "https://raw.githubusercontent.com/hossain-khan/trmnl-elements-plugin/main/assets/demo/plugin-demo-full.png",
+  "author": "hossain-khan"
+ },
+ {
+  "name": "Email Messages",
+  "desc": "|",
+  "url": "https://github.com/ExcuseMi/trmnl-email-messages-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-email-messages-plugin/main/assets/plugin-images/198482_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Energy Pulse",
+  "desc": "Energy Pulse was built by Pradeep Mishra to surface European day-ahead electricity prices from ENTSO-E at a glance. Questions, bugs, or feature requests? Open an issue on GitHub or reach out by email.<br/>Source and docs live in the repo linked below.",
+  "url": "https://github.com/pradeepbbl/trmnl_plugins",
+  "image": "https://raw.githubusercontent.com/pradeepbbl/trmnl_plugins/master/energy_pulse/docs/full.png",
+  "author": "pradeepbbl"
+ },
+ {
+  "name": "Environmental Sensor Graph",
+  "desc": "Graphs data from connected environmental sensors including temperature, humidity, carbon dioxide, and pressure.",
+  "url": "https://github.com/lanrat",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/main/XKCD%20Hover/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "EVO Fitness Occupancy",
+  "desc": "Shows how busy your EVO Fitness gym is right now: live headcount, today''s occupancy per time slot, the quietest slot still ahead and tomorrow''s forecast. Works for EVO gyms in Austria, Germany and Switzerland (German gyms: live occupancy only, EVO publishes no usable time-slot data for them; their percentage is based on a capacity of 35 places that EVO reports for every German gym, so it can exceed 100%, while the headcount is correct).<br/><br/>The chart compares the time slots of the day: finished slots, the running one and a forecast, which EVO bases on the same weekday of the last two weeks. Display text is available in German, English and French.<br/><br/>To show several gyms on one screen, add the plugin once per gym and combine the instances in a Mashup.<br/><br/>Unofficial plugin by <a class=\"underline\" href=\"https://github.com/Macusercom\" target=\"_blank\">Macusercom</a>, not affiliated with EVO Fitness. Data from EVO''s public occupancy pages, e.g. <a class=\"underline\" href=\"https://visits.evofitness.at\" target=\"_blank\">visits.evofitness.at</a>.",
+  "url": "https://github.com/Macusercom/TRMNL-EVO-Fitness-Occupancy",
+  "image": "https://raw.githubusercontent.com/Macusercom/TRMNL-EVO-Fitness-Occupancy/main/images/image1.png",
+  "author": "Macusercom"
+ },
+ {
+  "name": "Far Side Comic",
+  "desc": "Displays the daily Far Side comic by Gary Larson",
+  "url": "https://github.com/lanrat/trmnl_plugins/blob/main/Far%20Side%20Comic",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/refs/heads/main/Far%20Side%20Comic/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "Fathom Analytics",
+  "desc": "Fathom Analytics plugin",
+  "url": "https://github.com/rknightuk/trmnl-fathom-analytics",
+  "image": "https://raw.githubusercontent.com/rknightuk/trmnl-fathom-analytics/main/screenshot.jpg",
+  "author": "rknightuk"
+ },
+ {
+  "name": "FIS Alpine Skiing",
+  "desc": "FIS Alpine Skiing Standings",
+  "url": "https://github.com/bnussbau/trmnl-alpine-skiing",
+  "image": "https://raw.githubusercontent.com/bnussbau/trmnl-alpine-skiing/main/screenshot.png",
+  "author": "bnussbau"
+ },
+ {
+  "name": "Flyover - ISS live location",
+  "desc": "The ISS, live, on a 3D Earth. Real day and night, with yesterday's clouds from NASA and the city lights on the dark side. Follow the station across the planet, and see what it flies over, how fast it goes, and how far away it is from you. In 12 languages.",
+  "url": "https://github.com/Baszert/trmnl-flyover",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/kchbi8om4sp7qk6psp4exvi51fey",
+  "author": "Baszert"
+ },
+ {
+  "name": "FoxTrot Classics Comic",
+  "desc": "Displays the daily FoxTrot comic by Bill Amend",
+  "url": "https://github.com/lanrat/trmnl_plugins/tree/main/FoxTrot%20Classics%20Comic",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/refs/heads/main/FoxTrot%20Classics%20Comic/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "Frank Energie",
+  "desc": "Created by Ivan Perez. This plugin is for Dutch residents using Frank Energie who want to monitor real-time electricity and gas prices on their TRMNL device.",
+  "url": "https://github.com/taichikuji/trmnl-frank-energie-plugin",
+  "image": "https://raw.githubusercontent.com/taichikuji/trmnl-frank-energie-plugin/main/TRMNL/media/preview_full.webp",
+  "author": "taichikuji"
+ },
+ {
+  "name": "Game Boy Title Screens",
+  "desc": "Shows a random Game Boy game title screen",
+  "url": "https://github.com/rknightuk/trmnl-gameboy-title-screens",
+  "image": "https://raw.githubusercontent.com/rknightuk/trmnl-gameboy-title-screens/main/screenshot.jpg",
+  "author": "rknightuk"
+ },
+ {
+  "name": "GameCube Title Screens",
+  "desc": "Shows a random GameCube game title screen",
+  "url": "https://github.com/rknightuk/trmnl-gamecube-title-screens",
+  "image": "https://raw.githubusercontent.com/rknightuk/trmnl-gamecube-title-screens/main/screenshot.jpg",
+  "author": "rknightuk"
+ },
+ {
+  "name": "Geo Loop",
+  "desc": "Geo Loop delivers a hand-crafted geographical trivia challenge to your screen every single day. A new question every morning; the answer is revealed at 6 PM in your timezone. Created by GuiL",
+  "url": "https://github.com/gluu-design/trmnl-geography-trivia",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/7avoc1oan0nce043keqn86msdnza",
+  "author": "gluu-design"
+ },
+ {
+  "name": "German Film Guide",
+  "desc": "Displays the current day's movie schedule of any cinema in Germany.",
+  "url": "https://forgejo.sny.sh/sun/TRMNL/src/branch/main/recipes/film-guide",
+  "image": "https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/film-guide.png",
+  "author": "TheLastZombie"
+ },
+ {
+  "name": "Ghibli Backgrounds",
+  "desc": "A simple plugin to randomly display images from various Studio Ghibli movies.",
+  "url": "https://github.com/aziac/trmnl-ghibli-backgrounds",
+  "image": "https://raw.githubusercontent.com/aziac/trmnl-ghibli-backgrounds/main/assets/mononoke-screenshot.jpg",
+  "author": "aziac"
+ },
+ {
+  "name": "GitHub Copilot Usage",
+  "desc": "Show your GitHub Copilot Premium Request usage for the month.",
+  "url": "https://github.com/stephenyeargin/trmnl-gh-copilot-usage",
+  "image": "https://raw.githubusercontent.com/stephenyeargin/trmnl-gh-copilot-usage/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "GitHub Pull Requests",
+  "desc": "Displays all your open pull requests from GitHub in one place, so you can easily track review status and pending work. GitHub Pull Request was created by Guilherme Morais",
+  "url": "https://github.com/GuilhermeMorais/trmnl-github-pull-requests",
+  "image": "https://raw.githubusercontent.com/GuilhermeMorais/trmnl-github-pull-requests/main/Full-LightMode.png",
+  "author": "GuilhermeMorais"
+ },
+ {
+  "name": "Github Releases",
+  "desc": "Display the latest GitHub releases from your monitored repositories with powerful filtering options. Features: ● Filter by time period (show releases from last N days) ● Include or exclude pre-releases ● Include or exclude draft releases ● Show only the latest release per repository ● Show time since previous release for a project ● Multi-language support ● Dynamic spacing (TRMNL X Ready)",
+  "url": "https://github.com/ExcuseMi/trmnl-github-releases-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-github-releases-plugin/main/assets/plugin-images/176802_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Github Repo Insights",
+  "desc": "Display insights of a GitHub Repository",
+  "url": "https://github.com/bnussbau/trmnl-github-insights",
+  "image": "https://github.com/user-attachments/assets/615fe133-0efd-48df-90c6-614f8b8724cb",
+  "author": "bnussbau"
+ },
+ {
+  "name": "GitHub Trending Repos",
+  "desc": "GitHub Trending Repositories. API courtesy of <a href=\"https://github.com/doforce/github-trending\">doforce</a>.",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/github-trending-repos",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/github-trending-repos/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Goodreads",
+  "desc": "Show your Goodreads shelves with a large book cover on the left and metadata on the right.",
+  "url": "https://github.com/Wandmalfarbe/trmnl-goodreads",
+  "image": "https://raw.githubusercontent.com/Wandmalfarbe/trmnl-goodreads/main/assets/full-light.png",
+  "author": "Wandmalfarbe"
+ },
+ {
+  "name": "Google Health",
+  "desc": "Displays your daily activity and recovery metrics from Google Health. Note because this is an open-source plugin and I do not own the trmnl.com domain, I haven't gone through the formal process of getting the app verified by Google. So you will see an 'Unverified App' warning when connecting your google account. This is normal and can be bypassed. The code for this plugin is on github. Hope you enjoy it!",
+  "url": "https://github.com/dsdilpreet/trmnl-plugins",
+  "image": "https://github.com/dsdilpreet/trmnl-plugins/blob/main/Google%20Health/images/sample_data.png?raw=true",
+  "author": "dsdilpreet"
+ },
+ {
+  "name": "Government Alerts",
+  "desc": "Displays government-issued emergency and weather alerts for a specific region.",
+  "url": "https://forgejo.sny.sh/sun/TRMNL/src/branch/main/recipes/government-alerts",
+  "image": "https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/government-alerts.png",
+  "author": "TheLastZombie"
+ },
+ {
+  "name": "Have Haze Not",
+  "desc": "Air quality for all five of Singapore''s NEA reporting regions, drawn as a halftone map of the island. Shows the reading for your region with the pollutant driving it, a 24-hour PM2.5 forecast, and where Singapore sits among neighbouring cities (on the TRMNL X, including the Sumatran and Bornean haze sources). Pick your scale: US AQI, NEA PSI, or raw PM2.5. Measurements from <a href=\"https://data.gov.sg/datasets/d_fe37906a0182569d891506e815e819b7/view\" class=\"underline\" target=\"_blank\">NEA via data.gov.sg</a>, forecast from <a href=\"https://open-meteo.com/en/docs/air-quality-api\" class=\"underline\" target=\"_blank\">Open-Meteo</a>. Works with no account at all; add a free <a href=\"https://aqicn.org/data-platform/token/\" class=\"underline\" target=\"_blank\">aqicn.org token</a> and the US AQI matches their site exactly. Questions or bugs: <a href=\"https://github.com/njyjn/trmnl-have-haze-not/issues\" class=\"underline\" target=\"_blank\">open an issue on GitHub</a>.",
+  "url": "https://github.com/njyjn/trmnl-have-haze-not",
+  "image": "https://raw.githubusercontent.com/njyjn/trmnl-have-haze-not/main/docs/screenshot-full.png",
+  "author": "njyjn"
+ },
+ {
+  "name": "Hi-Fi Weather",
+  "desc": "<strong>The weather as a calm early-80s hi-fi receiver.</strong> Big segment digits for the temperature, meters for what matters, and the coming days or hours as a strip.<br /><br /><strong>Dials</strong> (TRMNL X): a barometer with the pressure trend and a temperature dial with today''s low and high.<br /><strong>Console</strong>: the temperature with what to wear: clothing and an umbrella.<br /><strong>Meters</strong>: wind and gusts, UV, air quality, humidity, pollen and pressure, only when they matter.<br /><strong>Rain or sun</strong>: an hour calendar when rain is coming, otherwise sunrise, sunset and the moon.<br /><strong>Bottom strip</strong>: the coming days (a week as day rows with blocks, or as segment digits) or hours.<br /><strong>Indoor sensor</strong>: a TRMNL sensor on this screen or on another TRMNL, with an optional label and CO2 meter.<br /><strong>Everywhere</strong>: every view, 1-bit, greyscale and colour screens, dark mode, 24 or 12 hour time, six languages.<br /><br /><strong>Reading the meters</strong>: yellow is a warning, red is alarming (colour screens). Warning / alarming from: wind 30 / 50 km/h, UV 3 / 8, AQI 40 / 60, pollen 10 / 50 grains, CO2 1000 / 1400 ppm. Light grey blocks: the highest still to come today; an outline: the strongest gust. <a href=\"https://excusemi.github.io/trmnl-hifi-weather-plugin/#guide\" target=\"_blank\">Full guide</a><br /><br /><a href=\"https://excusemi.github.io/trmnl-hifi-weather-plugin/\" target=\"_blank\">Try it in your browser</a>, with live weather.<br /><br /><strong>Credits</strong>: weather and air quality from <a href=\"https://open-meteo.com\" target=\"_blank\">Open-Meteo</a>; texts in your language from TRMNL''s translations.",
+  "url": "https://github.com/ExcuseMi/trmnl-hifi-weather-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-hifi-weather-plugin/main/assets/screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Horizontal World Clock",
+  "desc": "A digital world clock shows up to 7 time zones. Inspired by World Time Buddy and Windows 11 World Clock.",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/world-clock",
+  "image": "https://github.com/blueset/trmnl-recipes/raw/master/world-clock/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "HTTP Dogs",
+  "desc": "A random HTTP Dog picture on each refresh. Works well with <a href=\"https://trmnl.com/recipes/235410\">HTTP Cats</a> too. Images from <a href=\"https://http.dog/\">HTTP Dogs</a> and <a href=\"https://httpstatusdogs.com/\">HTTP Status Dogs</a>.",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/http-dogs",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/http-dogs/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "HTTP Pets",
+  "desc": "Turn HTTP status codes into a small surprise on your TRMNL. HTTP Pets pairs a randomly selected status code with an animal image, making familiar messages such as 200 OK, 404 Not Found or 502 Bad Gateway a little more fun to see. <br/><br/> Pick cats, dogs, ducks, goats or fish, or choose All to mix the available animal sources. Images come from HTTP Cats, httpcats.com, HTTP Dogs, HTTP Goats, HTTP Ducks and HTTP Fish. <br/><br/> The plugin chooses a new image on refresh, approximately every 15 minutes, and supports all four TRMNL layout sizes. <br/><br/> No account, login or API key is required. A playful desk display for developers, people learning HTTP and anyone who likes animals. Created by Ivan Perez.",
+  "url": "https://github.com/taichikuji/trmnl-http-pets-plugin",
+  "image": "https://raw.githubusercontent.com/taichikuji/trmnl-http-pets-plugin/main/TRMNL/media/preview_full.webp",
+  "author": "taichikuji"
+ },
+ {
+  "name": "International Flip Date Clock",
+  "desc": "Retro inspired flip date clock, with internationalisation support.",
+  "url": "https://github.com/alisterscott/trmnl-flip-date",
+  "image": "https://raw.githubusercontent.com/alisterscott/trmnl-flip-date/main/media/screen.png",
+  "author": "alisterscott"
+ },
+ {
+  "name": "IPv6 Adoption",
+  "desc": "Tracking global adoption of IPv6. Data source: <a href=\"https://www.google.com/intl/en/ipv6/statistics.html\">Google</a>. The graph shows the percentage of users that access Google over IPv6.",
+  "url": "https://github.com/blueset/trmnl-recipes",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/ipv6-adoption/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Is it down?",
+  "desc": "Service down/degraded statuses of popular online services. Covering Social Media, Gaming & Entertainment, Communication, Payments, Productivity & Media, AI, Developer & Cloud services. Data courtesy of <a href=\"https://isupmap.com/\">Is Up Map</a>.",
+  "url": "https://github.com/blueset/trmnl-recipes",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/is-it-down/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Jenkins CI/CD",
+  "desc": "Show the status for your most recent Jenkins CI/CD jobs and builds.",
+  "url": "https://github.com/stephenyeargin/trmnl-jenkins",
+  "image": "https://raw.githubusercontent.com/stephenyeargin/trmnl-jenkins/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "Killed by Google",
+  "desc": "|",
+  "url": "https://github.com/blueset/trmnl-recipes",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/killed-by-google/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Language Learning: Sentences",
+  "desc": "A random sentence in your chosen languages with translations. Data powered by <a href=\"https://tatoeba.org/\">Tatoeba</a>",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/tatoeba",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/lyricova-quote/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "LastFM",
+  "desc": "Get LastFM last track listened and other user infos on TRMNL device",
+  "url": "https://github.com/monsieurm/trmnl-lastfm",
+  "image": "https://raw.githubusercontent.com/monsieurm/trmnl-lastfm/refs/heads/main/trmnl-lastfm.bmp",
+  "author": "monsieurm"
+ },
+ {
+  "name": "Lego Sets",
+  "desc": "Display LEGO® sets on your TRMNL device with powerful filtering options using community APIs.",
+  "url": "https://github.com/ExcuseMi/trmnl-lego-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-lego-plugin/main/assets/plugin-images/184371_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "LinkedInMadLibs",
+  "desc": "A freshly generated, completely unhinged LinkedIn post on your TRMNL every refresh, with a QR code to linkedinmadlibs.com so you can write your own.",
+  "url": "https://github.com/smaniktahla/linkedin-madlibs-trmnl",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/a6m0o4srrxn61p6ebr8cjy52094s",
+  "author": "smaniktahla"
+ },
+ {
+  "name": "Literate Movies",
+  "desc": "Literate Movies shows a random movie from this list of movies based on books, short stories, novels, novellas, poems, and other literary works.",
+  "url": "https://github.com/rknightuk/trmnl-literate-movies",
+  "image": "https://raw.githubusercontent.com/rknightuk/trmnl-literate-movies/main/screenshot.jpg",
+  "author": "rknightuk"
+ },
+ {
+  "name": "Litterbox Comics",
+  "desc": "Displays the daily Litterbox comic by Chesca Hause",
+  "url": "https://github.com/lanrat/trmnl_plugins/tree/main/Litterbox%20Comics",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/refs/heads/main/Litterbox%20Comics/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "LLM Leaderboards",
+  "desc": "Top models on the main LLM benchmark leaderboards, up to three side by side. Arena (LMArena) Elo, the Epoch Capabilities Index and Epoch AI's benchmark tables (GPQA Diamond, SWE-bench Verified, FrontierMath, Terminal-Bench, ARC-AGI-2...), LiveBench, and the Artificial Analysis indices with your free key. No server needed. Labels in English or French.",
+  "url": "https://github.com/adechassey/trmnl-llm-leaderboards",
+  "image": "https://raw.githubusercontent.com/adechassey/trmnl-llm-leaderboards/main/docs/screenshots/full.png",
+  "author": "adechassey"
+ },
+ {
+  "name": "Lorcana Cards",
+  "desc": "Discover Disney Lorcana cards on your TRMNL — browse sets, hunt for Enchanteds, or enjoy the artwork. Filter by ink color, rarity, type, or set. A new selection appears each refresh.",
+  "url": "https://github.com/ExcuseMi/trmnl-lorcana-cards-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-lorcana-cards-plugin/main/assets/plugin-images/298482_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Low Expectations",
+  "desc": "|-",
+  "url": "https://github.com/michaelkurath/TRMNL-Low-Expectations",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/3r3s3v399xicbofautkp2l4028f9",
+  "author": "michaelkurath"
+ },
+ {
+  "name": "LP Weather",
+  "desc": "Plugins for TRMNL",
+  "url": "https://github.com/lucaspimentel/trmnl-plugins",
+  "image": "https://raw.githubusercontent.com/lucaspimentel/trmnl-plugins/main/plugins/weather/screenshot.png",
+  "author": "lucaspimentel"
+ },
+ {
+  "name": "Lumon Wellness",
+  "desc": "Welcome to the Lumon Industries Wellness Center. Please try to enjoy each fact equally, and not show preference for any over the others.",
+  "url": "https://github.com/vimwtf/trmnl-lumon-wellness",
+  "image": "https://raw.githubusercontent.com/vimwtf/trmnl-lumon-wellness/main/screenshot.png",
+  "author": "vimwtf"
+ },
+ {
+  "name": "MakerWorld Trending Models",
+  "desc": "Show Trending projects from MakerWorld",
+  "url": "https://github.com/lanrat/trmnl_plugins",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/main/XKCD%20Hover/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "Manga of the Day",
+  "desc": "",
+  "url": "https://github.com/Saious119/trmnl-manga-of-the-day",
+  "image": "https://raw.githubusercontent.com/Saious119/trmnl-manga-of-the-day/main/docs/fullscreen_preview.png",
+  "author": "Saious119"
+ },
+ {
+  "name": "Mario Kart Track",
+  "desc": "Mario Kart Track shows info about a random track including an image, map if it's available, and trivia.",
+  "url": "https://github.com/rknightuk/trmnl-mario-kart",
+  "image": "https://raw.githubusercontent.com/rknightuk/trmnl-mario-kart/main/screenshot.jpg",
+  "author": "rknightuk"
+ },
+ {
+  "name": "Mastodon",
+  "desc": "Mastodon Profile plugin to show toot, follower, and following counts",
+  "url": "https://github.com/rknightuk/trmnl-mastodon-profile",
+  "image": "https://raw.githubusercontent.com/rknightuk/trmnl-mastodon-profile/main/screenshot.jpg",
+  "author": "rknightuk"
+ },
+ {
+  "name": "Matomo Analytics",
+  "desc": "Displays web analytics from Matomo for a selected Site.",
+  "url": "https://github.com/stephenyeargin/trmnl-matomo",
+  "image": "https://github.com/stephenyeargin/trmnl-matomo/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "Max Payne Quotes",
+  "desc": "|",
+  "url": "https://github.com/hossain-khan/trmnl-max-payne-quotes-plugin",
+  "image": "https://raw.githubusercontent.com/hossain-khan/trmnl-max-payne-quotes-plugin/main/assets/demo/plugin-demo-max-payne-full.png",
+  "author": "hossain-khan"
+ },
+ {
+  "name": "MBTA Alerts",
+  "desc": "Shows service alerts from the Massachusetts Bay Transport Authority (MBTA)",
+  "url": "https://github.com/lucaspimentel/trmnl-plugins",
+  "image": "https://raw.githubusercontent.com/lucaspimentel/trmnl-plugins/main/plugins/mbta-alerts/screenshot.png",
+  "author": "lucaspimentel"
+ },
+ {
+  "name": "MealViewer (School Lunch)",
+  "desc": "Shows school lunch menu via MealViewer.com",
+  "url": "https://github.com/stephenyeargin/trmnl-mealviewer",
+  "image": "https://github.com/stephenyeargin/trmnl-mealviewer/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "METAR",
+  "desc": "TRMNL private plugin for weather METARs",
+  "url": "https://github.com/schrockwell/trmnl-metar",
+  "image": "https://raw.githubusercontent.com/schrockwell/trmnl-metar/main/preview.png",
+  "author": "schrockwell"
+ },
+ {
+  "name": "MeteoSwiss Charts",
+  "desc": "Detailed MeteoSwiss forecast charts for a Swiss location. All layouts are supported, the quadrant shows temperature and precipitation only. Weather data provided by MeteoSwiss.",
+  "url": "https://github.com/beeb/trmnl-meteoswiss",
+  "image": "https://github.com/beeb/trmnl-meteoswiss/raw/main/screenshot.png",
+  "author": "beeb"
+ },
+ {
+  "name": "Metro Calendar",
+  "desc": "Who is out, who is home, who is picking up the kids. One look at the wall and you know.<br /><br />A <strong>shared family calendar</strong> drawn as a metro map. Everyone in the household gets a <strong>line</strong>, their appointments are <strong>stops</strong> along it, and when two of you are at the same thing your lines meet at an <strong>interchange</strong> - so overlaps and clashes are something you see, rather than something you work out from a list.<br /><br />It shows today and rolls on into tomorrow as the evening runs out, with holidays and the weather in the header. It reads any calendar that gives you a link - Google, Apple, Outlook, Nextcloud - speaks eight languages, and fits every TRMNL screen and mashup.<br /><br /><strong>Try it before you set anything up.</strong> With no calendars added it draws a full example day, so you can see whether this is how you want your week to look.<br /><br />Then yes - it wants your calendars, and that is a cup of tea's worth of work. The <strong>setup helper</strong> does it with you rather than sending you off to find things alone: it asks who is in the house, shows you where the calendar link hides in Google, Apple, Outlook, Nextcloud or Proton, reads each one back to you in words to prove it works, and draws the finished board before you save anything. It can also write you a prompt for an AI assistant: paste it in, paste the answer back, and your own board reads like the examples, with the lines named, a mixed feed routed to the right people and the titles trimmed. Do it once and the wall looks after itself.",
+  "url": "https://github.com/ExcuseMi/trmnl-metro-calendar-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-metro-calendar-plugin/main/docs/trmnl-x-landscape.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Metro Nashville Police Dept. Active Dispatches",
+  "desc": "Active dispatches for the Metro Nashville Police Department.",
+  "url": "https://github.com/stephenyeargin/trmnl-mnpd-dispatches",
+  "image": "https://github.com/stephenyeargin/trmnl-mnpd-dispatches/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "Miniflux",
+  "desc": "This plugin was created by Henrique Dias. Help improve this plugin on GitHub.",
+  "url": "https://github.com/hacdias/trmnl-miniflux",
+  "image": "https://raw.githubusercontent.com/hacdias/trmnl-miniflux/main/screenshot.png",
+  "author": "hacdias"
+ },
+ {
+  "name": "Movie Guesser",
+  "desc": "|-",
+  "url": "https://github.com/ExcuseMi/trmnl-movie-guesser-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-movie-guesser-plugin/main/assets/plugin-images/178211_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "NASA Deep Space Network",
+  "desc": "A plugin for TRMNL to monitor Deep Space Network communications",
+  "url": "https://github.com/schrockwell/trmnl-dsn",
+  "image": "https://raw.githubusercontent.com/schrockwell/trmnl-dsn/main/preview.png",
+  "author": "schrockwell"
+ },
+ {
+  "name": "NASA Image of the Day",
+  "desc": "Displays NASA's image of the day",
+  "url": "https://github.com/lanrat/trmnl_plugins/tree/main/NASA%20Image%20of%20the%20Day",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/refs/heads/main/NASA%20Image%20of%20the%20Day/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "Nashville Electric Service (NES)",
+  "desc": "Show the number of customers without power in Nashville, Tennessee",
+  "url": "https://github.com/stephenyeargin/trmnl-nashville-electric-service",
+  "image": "https://github.com/stephenyeargin/trmnl-nashville-electric-service/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "Nashville Fire Department Active Incidents",
+  "desc": "Active incidents for the Nashville Fire Department.",
+  "url": "https://github.com/stephenyeargin/trmnl-nfd-incidents",
+  "image": "https://github.com/stephenyeargin/trmnl-nfd-incidents/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "Nashville Pollen & Air Quality",
+  "desc": "Pollen and air quality report from the Metro Nashville Health Department.",
+  "url": "https://github.com/stephenyeargin/trmnl-nashville-pollen-aqi",
+  "image": "https://github.com/stephenyeargin/trmnl-nashville-pollen-aqi/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "Nashville Waste Collection",
+  "desc": "Show the next pickup date for Nashville Waste Services. Forked from <a href=\"https://github.com/hossain-khan/trmnl-next-pickup-plugin\" class=\"underline\">Hossain Khan''s Next Pickup Plugin</a>",
+  "url": "https://github.com/stephenyeargin/trmnl-nashville-waste-services",
+  "image": "https://raw.githubusercontent.com/stephenyeargin/trmnl-nashville-waste-services/refs/heads/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "Nashville WeGo Public Transit",
+  "desc": "Displays the next bus or train for a given stop in Nashville, Tennessee.",
+  "url": "https://github.com/transitnownash/trmnl-wego-next-trip",
+  "image": "https://github.com/transitnownash/trmnl-wego-next-trip/raw/main/assets/screenshot.png",
+  "author": "transitnownash"
+ },
+ {
+  "name": "National Rail Departures",
+  "desc": "|",
+  "url": "https://github.com/jshiell/trmnl-national-rail-departures",
+  "image": "https://raw.githubusercontent.com/jshiell/trmnl-national-rail-departures/main/screenshot.jpg",
+  "author": "jshiell"
+ },
+ {
+  "name": "Netatmo Weather & Air Quality",
+  "desc": "Netatmo weather station via Home Assistant: indoor and outdoor climate with trend arrows, a CO2 gauge based on German UBA guideline values, a window-open recommendation and 24 h charts for temperature and CO2. Labels in English or German.",
+  "url": "https://github.com/robotter112/TRMNL-Netatmo-Weather",
+  "image": "https://raw.githubusercontent.com/robotter112/TRMNL-Netatmo-Weather/main/assets/preview-summer-en.png",
+  "author": "robotter112"
+ },
+ {
+  "name": "NEVER BUILT",
+  "desc": "A rotating museum of real proposals for buildings, vehicles, and inventions that never became reality.",
+  "url": "https://github.com/michaelkurath/Never-Built",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/wvs4aea4uel86shpodeyzrh48b3l",
+  "author": "michaelkurath"
+ },
+ {
+  "name": "Never the Same",
+  "desc": "<p>Never the Same turns your TRMNL into a rotating gallery of generative abstract art. Orbital Geometry plays with rings and intersecting shapes, Constructivist arranges bold geometric forms, and Strata builds compositions from layered bands, Flow Fields sweeps ribbons across the display, Topographic draws nested contours, and Organic Growth traces stems and leaves. The artwork is composed separately for landscape and portrait on TRMNL Frame.</p> <p>Choose a style or let Rotating Gallery cycle through all six. Pick a palette, including Ink for monochrome, and choose Balanced or Layered detail. A new edition is generated daily or each Monday in your local time zone. Refreshing with the same settings during an edition keeps the same composition. An optional personal seed gives you a reproducible variation.</p> <p>The recipe uses a hosted artwork API by default. To self-host, deploy the API from the GitHub repository and enter its hostname in Artwork API hostname.</p>",
+  "url": "https://github.com/michaelkurath/TRMNL-Never-the-Same",
+  "image": "https://raw.githubusercontent.com/michaelkurath/TRMNL-Never-the-Same/main/Never_the_Same_Preview.png",
+  "author": "michaelkurath"
+ },
+ {
+  "name": "New York Times Best Sellers",
+  "desc": "Display the latest New York Times Best Seller list for a given category.",
+  "url": "https://github.com/stephenyeargin/trmnl-nyt-best-sellers",
+  "image": "https://github.com/stephenyeargin/trmnl-nyt-best-sellers/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "News Briefing",
+  "desc": "Hourly LLM-edited news briefings (AI, AI research, frontier labs, markets, US sports, European football, US and world news, crypto, plus two daily editions) with a QR code per story.",
+  "url": "https://github.com/jshelley/trmnl-news-briefing",
+  "image": "https://raw.githubusercontent.com/jshelley/trmnl-news-briefing/main/media/screenshot-og.png",
+  "author": "jshelley"
+ },
+ {
+  "name": "Next Game",
+  "desc": "Shows the next scheduled game for teams across major sports leagues, including:  • North American professional sports (NFL, NBA, NHL, MLB, MLS, WNBA, NWSL) • College football and basketball • Top European soccer leagues (EPL, La Liga, Bundesliga, Serie A, Ligue 1) • Aussie leagues (AFL, NRL, Big Bash) • Indian Premier League  Optionally filter to only see home or away games.",
+  "url": "https://github.com/CarterPape/trmnl-sports",
+  "image": "https://raw.githubusercontent.com/CarterPape/trmnl-sports/main/preview.png",
+  "author": "CarterPape"
+ },
+ {
+  "name": "Nightclock",
+  "desc": "Tonight's sky as a window on your wall: the real stars, the Milky Way and the planets with their paths through the night. Plus when it gets dark, the moon, meteor showers and clouds. Anywhere on Earth, in 12 languages.",
+  "url": "https://github.com/Baszert/trmnl-nightclock",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/vgh47z9h90vrbpgs87upanluhrxq",
+  "author": "Baszert"
+ },
+ {
+  "name": "Now in Theaters",
+  "desc": "Shows the highest-rated movies currently screening in your city''s cinemas in Germany, ranked by their Letterboxd rating. Programme data comes from <a href=\"https://www.cinema.de/kino/kinoprogramm\">cinema.de</a>, ratings and posters from <a href=\"https://letterboxd.com/\">Letterboxd</a>.",
+  "url": "https://github.com/vischm/TRMNL-Cinema-Plugin",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/2xbpai75fsx6njw30q5fwoxyi3uz",
+  "author": "vischm"
+ },
+ {
+  "name": "NS Station",
+  "desc": "NS Train Station was created by Henrique Dias.",
+  "url": "https://github.com/hacdias/trmnl-ns-station",
+  "image": "https://raw.githubusercontent.com/hacdias/trmnl-ns-station/main/screenshot.png",
+  "author": "hacdias"
+ },
+ {
+  "name": "NSW Live Traffic Cams",
+  "desc": "Displays a live snapshot from NSW Traffic Cameras. For a full list of camera names, use the Learn More link.",
+  "url": "https://github.com/robertpolmear/trmnl-nsw-traffic-cams",
+  "image": "https://raw.githubusercontent.com/robertpolmear/trmnl-nsw-traffic-cams/main/screenshot.png",
+  "author": "robertpolmear"
+ },
+ {
+  "name": "NWPS River Gauges",
+  "desc": "Displays the current gauge reading for a station",
+  "url": "https://github.com/stephenyeargin/trmnl-nwps-gauges",
+  "image": "https://github.com/stephenyeargin/trmnl-nwps-gauges/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "NYT Games: Connections",
+  "desc": "Your daily dose of NYT Connections.",
+  "url": "https://github.com/kraynel/trmnl-nyt-connections",
+  "image": "https://raw.githubusercontent.com/kraynel/trmnl-nyt-connections/refs/heads/master/image.png",
+  "author": "kraynel"
+ },
+ {
+  "name": "Octopus Agile 24h",
+  "desc": "The next 24 hours of Octopus Agile (UK) half-hourly electricity prices: the price now vs your Flexible rate, the best 2 hours, the 2 hours to avoid, and the cheapest third of the day in black. Redraws every half-hour. Uses Octopus Energy's public price API, so no account or API key is needed.",
+  "url": "https://github.com/benliong/trmnl-octopus-agile",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/fgbzsqeqizmzv6egl0nauev55n4w",
+  "author": "benliong"
+ },
+ {
+  "name": "Ollama",
+  "desc": "Generate an LLM response from Ollama for a given prompt.",
+  "url": "https://github.com/stephenyeargin/trmnl-ollama",
+  "image": "https://raw.githubusercontent.com/stephenyeargin/trmnl-ollama/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "One Headline News",
+  "desc": "News of the day, one headline at a time. News sourced from <a href=\"https://news.kagi.com\">Kagi News</a>.",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/one-headline",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/one-headline/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "OPDS Bookshelf",
+  "desc": "Display your personal bookshelf by connecting to an OPDS feed. Remember when people kept bookshelves in their living rooms? Guests would browse the spines, spot a favorite title and suddenly you were deep in a great conversation. But now, in the age of e-readers and digital libraries, our books are invisible. OPDS Bookshelf for TRMNL brings it back.",
+  "url": "https://github.com/bnussbau/trmnl-opds-shelf",
+  "image": "https://github.com/user-attachments/assets/460e2723-92dc-4668-ac31-6473fc860b09",
+  "author": "bnussbau"
+ },
+ {
+  "name": "Open Library",
+  "desc": "View your reading lists on Open Library",
+  "url": "https://github.com/stephenyeargin/trmnl-open-library",
+  "image": "https://github.com/stephenyeargin/trmnl-open-library/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "Open Trivia DB",
+  "desc": "Shows Trivia Questions from Open Trivia DB",
+  "url": "https://github.com/who-would-know/trml-plugin-open-trivia-db",
+  "image": "https://raw.githubusercontent.com/who-would-know/trml-plugin-open-trivia-db/main/docs/preview-trmnl-open-trivia-db.png",
+  "author": "who-would-know"
+ },
+ {
+  "name": "Open-Meteo Hourly Weather Forecast",
+  "desc": "|",
+  "url": "https://github.com/andi4000/trmnl-open-meteo-weather-forecast",
+  "image": "https://raw.githubusercontent.com/andi4000/trmnl-open-meteo-weather-forecast/main/assets/preview_full.png",
+  "author": "andi4000"
+ },
+ {
+  "name": "ORF.at Newsfeed",
+  "desc": "Displays the ORF (Austrian public service broadcaster) newsfeed from the official RSS feed.",
+  "url": "https://github.com/bnussbau/trmnl-orf-news",
+  "image": "https://github.com/user-attachments/assets/a1458345-8024-4dc4-adec-be410d1aff51",
+  "author": "bnussbau"
+ },
+ {
+  "name": "Overhead Flight Tracker",
+  "desc": "Built by Barrett in NorCal. Identifies overhead flying objects from public and paid data sources. For support, open an issue on <a href=\"https://github.com/brwoodside/trmnl-flight-tracker/issues\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>. Follow <a href=\"https://x.com/exploreml\" target=\"_blank\" rel=\"noopener noreferrer\">@exploreml on X</a>.",
+  "url": "https://github.com/brwoodside/trmnl-flight-tracker",
+  "image": "https://raw.githubusercontent.com/brwoodside/trmnl-flight-tracker/main/docs/screenshots/radar-north-up.png",
+  "author": "brwoodside"
+ },
+ {
+  "name": "Payment QR Code",
+  "desc": "Made by ExcuseMi.<br /><br />Source code, issues and examples are on <a href='https://github.com/ExcuseMi/trmnl-payment-qr-code-plugin'>GitHub</a>. The <a href='https://excusemi.github.io/trmnl-payment-qr-code-plugin/'>web editor</a> updates the screen through the webhook.<br /><br />Learn more: <a href='https://github.com/ExcuseMi/trmnl-payment-qr-code-plugin#readme'>how it works</a>.",
+  "url": "https://github.com/ExcuseMi/trmnl-payment-qr-code-plugin",
+  "image": "https://github.com/ExcuseMi/trmnl-payment-qr-code-plugin/raw/main/assets/screens/split-full.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "PBS Kids",
+  "desc": "Show the latest videos available on the PBS Kids app and website.",
+  "url": "https://github.com/stephenyeargin/trmnl-pbs-kids",
+  "image": "https://raw.githubusercontent.com/stephenyeargin/trmnl-pbs-kids/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "Pebble Appstore",
+  "desc": "Browse watchfaces and apps from the repebble appstore on your TRMNL device.",
+  "url": "https://github.com/lanrat/trmnl_plugins/tree/main",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/main/XKCD%20Hover/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "Personal Steam Deals",
+  "desc": "Displays Steam deals only for games that you don''t own!<br/><br/>Originally forked from <a href=\"https://trmnl.com/recipes/18131\" class=\"underline\" rel=\"noreferrer nofollow\">Steam Deals of the Day</a>",
+  "url": "https://github.com/jaredcat/trmnl-plugins",
+  "image": "https://raw.githubusercontent.com/jaredcat/trmnl-plugins/refs/heads/main/images/personal-steam-deals.png",
+  "author": "jaredcat"
+ },
+ {
+  "name": "Pickles Comic",
+  "desc": "Displays the daily Pickles comic by Brian Crane",
+  "url": "https://github.com/lanrat/trmnl_plugins/blob/main/Pickles%20Comic",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/refs/heads/main/Pickles%20Comic/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "Pixelfed",
+  "desc": "Show latest photos from your Pixelfed timeline.",
+  "url": "https://github.com/stephenyeargin/trmnl-pixelfed",
+  "image": "https://raw.githubusercontent.com/stephenyeargin/trmnl-pixelfed/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "PKP PLK Departures (Polish trains)",
+  "desc": "Live train departures for any Polish railway station: time, destination, delay, train and platform. Data source: PKP Polskie Linie Kolejowe S.A.",
+  "url": "https://github.com/kskwarek/trmnl-pkp-departures",
+  "image": "https://raw.githubusercontent.com/kskwarek/trmnl-pkp-departures/refs/heads/main/docs/preview-full.png",
+  "author": "kskwarek"
+ },
+ {
+  "name": "Plausible",
+  "desc": "Plausible Analytics is a privacy-friendly web analytics platform, available through Plausible.io or via self-hosting the Community Edition.",
+  "url": "https://github.com/jortvd/trmnl-plausible",
+  "image": "https://raw.githubusercontent.com/JortvD/trmnl-plausible/refs/heads/main/screenshots/full_dspline.png",
+  "author": "jortvd"
+ },
+ {
+  "name": "PlayStation Title Screens",
+  "desc": "Shows a random PlayStation game title screen",
+  "url": "https://github.com/rknightuk/trmnl-playstation-title-screens",
+  "image": "https://raw.githubusercontent.com/rknightuk/trmnl-playstation-title-screens/main/screenshot.jpg",
+  "author": "rknightuk"
+ },
+ {
+  "name": "Plex Server - Recently Added Episodes",
+  "desc": "Recently added TV episodes on your own Plex Media Server, aggregated by show rather than one row per episode. Requires your Plex token and server URL.",
+  "url": "https://github.com/AndreMessier/trmnl-recipes",
+  "image": "https://raw.githubusercontent.com/AndreMessier/trmnl-recipes/main/screenshots/plex-server-new-episodes.png",
+  "author": "AndreMessier"
+ },
+ {
+  "name": "Plex Server - Recently Added Movies",
+  "desc": "Recently added movies on your own Plex Media Server. Requires your Plex token and server URL.",
+  "url": "https://github.com/AndreMessier/trmnl-recipes",
+  "image": "https://raw.githubusercontent.com/AndreMessier/trmnl-recipes/main/screenshots/plex-server-new-movies.png",
+  "author": "AndreMessier"
+ },
+ {
+  "name": "Plex Watchlist - Recent Episodes",
+  "desc": "Shows your Plex Watchlist TV shows, sorted by most recent episode air date rather than premiere date. Excludes anything more than N days in the future (configurable, default 3). Requires a personal Plex token.",
+  "url": "https://github.com/AndreMessier/trmnl-recipes",
+  "image": "https://raw.githubusercontent.com/AndreMessier/trmnl-recipes/main/screenshots/plex-watchlist-episodes.png",
+  "author": "AndreMessier"
+ },
+ {
+  "name": "Plex Watchlist - Recent Movies",
+  "desc": "Shows your Plex Watchlist movies, sorted by release date (newest first). Requires a personal Plex token.",
+  "url": "https://github.com/AndreMessier/trmnl-recipes",
+  "image": "https://raw.githubusercontent.com/AndreMessier/trmnl-recipes/main/screenshots/plex-watchlist-movies.png",
+  "author": "AndreMessier"
+ },
+ {
+  "name": "Plugin Against Humanity",
+  "desc": "Random card draws from your chosen packs from <a href=\"https://www.cardsagainsthumanity.com/\">Cards Against Humanity</a>. Card data provided by <a href=\"https://www.restagainsthumanity.com/2.x/\">REST Against Humanity</a>, licensed under <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode\">🅭 🅯🄏🄎 4.0 Int’l</a>.",
+  "url": "https://github.com/blueset/trmnl-recipes",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/plugin-against-humanity/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Pokemon Cards",
+  "desc": "Discover Pokémon cards on your TRMNL: browse packs, hunt for rares, or enjoy the artwork. Filter by type, rarity, or set. A new selection appears each refresh. Optimized for mashups.",
+  "url": "https://github.com/ExcuseMi/trmnl-pokemon-cards-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-pokemon-cards-plugin/main/assets/plugin-images/297288_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Pollen Forecast (Europe)",
+  "desc": "Pollen forecast in 11 km resolution for most of Europe. Data by open-meteo.com",
+  "url": "https://github.com/bnussbau/trmnl-pollen-forecast-eu",
+  "image": "https://github.com/user-attachments/assets/cc98fc44-c241-4d95-bbd5-4b7caef0a5a6",
+  "author": "bnussbau"
+ },
+ {
+  "name": "Pollen Information Austria",
+  "desc": "Shows current pollen contamination for your location for today and the next 3 days.<br/><br/>To use this plugin you need a free API key. Request one here: <a href=\"https://www.polleninformation.at/datenschnittstelle/api-key-anfordern\" target=\"_blank\">polleninformation.at/datenschnittstelle/api-key-anfordern</a><br/><br/>Data provided by Österreichischer Polleninformationsdienst, <a href=\"https://www.polleninformation.at\" target=\"_blank\">www.polleninformation.at</a>",
+  "url": "https://github.com/Macusercom/TRMNL-Pollen-Information-Austria",
+  "image": "https://raw.githubusercontent.com/Macusercom/TRMNL-Pollen-Information-Austria/main/images/image1.png",
+  "author": "Macusercom"
+ },
+ {
+  "name": "PS2 Title Screens",
+  "desc": "Shows a random PS2 game title screen",
+  "url": "https://github.com/rknightuk/trmnl-ps2-title-screens",
+  "image": "https://raw.githubusercontent.com/rknightuk/trmnl-ps2-title-screens/main/screenshot.jpg",
+  "author": "rknightuk"
+ },
+ {
+  "name": "Public Recipe Stats",
+  "desc": "Shows connection statistics of public recipes. You can choose to show the latest, search for keywords, show your own recipes, or show selected recipe IDs. Data powered by TRMNL Recipes API. Built with help from Jasper, Mario Lurig, Ryan, and Sitnik on TRMNL Discord.",
+  "url": "https://github.com/blueset/trmnl-recipes",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/refs/heads/master/public-recipe-stats/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Puget Sound Transit Nearby",
+  "desc": "Dashboard public transit information close to you. Supports all public transit types in Puget Sound, Washington, USA: bus, lightrail, street car, monorail, Amtrak, ferries and more. Supports multiple layouts. <a href=\"https://github.com/blueset/trmnl-recipes/tree/master/transit\" class=\"underline\" target=\"_blank\">Check out previews of each layout</a>.",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/transit",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/refs/heads/master/slickdeals/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Queensland Stop Timetable (Translink)",
+  "desc": "Upcoming departures for stops in Queensland via the Translink API",
+  "url": "https://github.com/alisterscott/trmnl-translink",
+  "image": "https://raw.githubusercontent.com/alisterscott/trmnl-translink/refs/heads/main/preview.png",
+  "author": "alisterscott"
+ },
+ {
+  "name": "RabbitAssets",
+  "desc": "Live asset price monitoring. For privacy, all asset calculations are performed on the TRMNL backend your device is connected to. By default this is the official TRMNL server, but you can also self-host your own. Rabbit Company does not receive or store any asset data.",
+  "url": "https://github.com/Rabbit-Company/RabbitAssets",
+  "image": "https://raw.githubusercontent.com/Rabbit-Company/RabbitAssets/main/screenshots/TRMNL.png",
+  "author": "Rabbit-Company"
+ },
+ {
+  "name": "Ralph Ruthe Comic",
+  "desc": "Daily changing, random Ralph Ruthe comic.",
+  "url": "https://github.com/shagn/trmnl-ruthe-comic",
+  "image": "https://raw.githubusercontent.com/shagn/trmnl-ruthe-comic/refs/heads/master/screenshot.png",
+  "author": "shagn"
+ },
+ {
+  "name": "Random Computer",
+  "desc": "What are people doing on their computers around the world, especially those with an insecure setup. Data courtesy of <a href=\"https://computernewb.com/vncresolver/\">Computernewb VNC Resolver</a>.",
+  "url": "https://github.com/blueset/trmnl-recipes",
+  "image": "https://github.com/blueset/trmnl-recipes/raw/master/random-computer/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Random Google Fonts",
+  "desc": "A random typeface from Google Fonts on each refresh.",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/random-google-fonts",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/random-google-fonts/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Random MDN Article",
+  "desc": "A random MDN Web article on each refresh.",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/random-mdn-article",
+  "image": "https://github.com/blueset/trmnl-recipes/blob/master/random-mdn-article/images/f.png?raw=true",
+  "author": "blueset"
+ },
+ {
+  "name": "Random Toki Pona Word",
+  "desc": "Displays a random Toki Pona word along with its definition.",
+  "url": "https://forgejo.sny.sh/sun/TRMNL/src/branch/main/recipes/toki-pona",
+  "image": "https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/toki-pona.png",
+  "author": "TheLastZombie"
+ },
+ {
+  "name": "Random Unicode",
+  "desc": "A random Unicode codepoint on each refresh. Data powered by codepoints.net.",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/random-unicode",
+  "image": "https://github.com/blueset/trmnl-recipes/raw/master/random-unicode/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Random Zi",
+  "desc": "A random CJKV ideograph (Chinese characters, Hanzi, Kanji, Hanja, Chữ Nôm) with pronunciations, definitions, and regional glyphs on each refresh. Data powered by zi.tools.",
+  "url": "https://github.com/blueset/trmnl-recipes/blob/master/random-zi",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/refs/heads/master/random-zi/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Relay for St Jude",
+  "desc": "A tracker for the Relay for St Jude September campaign and podcastathon",
+  "url": "https://github.com/rknightuk/trmnl-relay-st-jude",
+  "image": "https://raw.githubusercontent.com/rknightuk/trmnl-relay-st-jude/main/screenshot.jpg",
+  "author": "rknightuk"
+ },
+ {
+  "name": "Remnawave Dashboard",
+  "desc": "Remnawave dashboard plugin for TRMNL",
+  "url": "https://github.com/ZolanPro/trmnl-remnawave",
+  "image": "https://raw.githubusercontent.com/ZolanPro/trmnl-remnawave/master/docs/preview.png",
+  "author": "ZolanPro"
+ },
+ {
+  "name": "Resend",
+  "desc": "Email volume and deliverability rate from your Resend account, on your TRMNL.",
+  "url": "https://github.com/resend/resend-trmnl-plugin",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/y906lnba3oumrnno13f9aznazy3o",
+  "author": "resend"
+ },
+ {
+  "name": "RetroAchievements: Recent Games",
+  "desc": "Unofficial RetroAchievements plugin displaying a users recent games",
+  "url": "https://github.com/ExcuseMi/trmnl-retroachievements-plugins",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-retroachievements-plugins/main/assets/plugin-images/176378_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Rolling Month Calendar",
+  "desc": "Rolling month calendar that starts at the current week, fed by one or more ICS feeds (Google, iCloud, Outlook, ...) or Home Assistant calendars, with per-calendar prefixes and colours. Full, half and quadrant layouts. Built for the TRMNL X, also renders on the OG. Forked from the TRMNL native calendar plugin.",
+  "url": "https://github.com/BartSchuurmans/trmnl-rolling-month-calendar",
+  "image": "https://raw.githubusercontent.com/BartSchuurmans/trmnl-rolling-month-calendar/main/docs/preview.png",
+  "author": "BartSchuurmans"
+ },
+ {
+  "name": "Satellite Trajectory",
+  "desc": "Instead of tracking only ISS like other plugin, this plugin track any satellite via NORAD ID. Features past/future trajectory paths, using KeepTrack API integration.(Contact @albert7617 on TRMNL Discord if experiencing issue)",
+  "url": "https://github.com/albert7617/trmnl-satellite-trajectory",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/i825eaxqkrfj35a6jqmg3j772l67",
+  "author": "albert7617"
+ },
+ {
+  "name": "School Timetable",
+  "desc": "A weekly school timetable. Everything is typed in by hand — no API, no accounts. One line = one lesson. The full screen shows the whole week with today and the current lesson highlighted; the half and quadrant views show today (Monday on weekends). Optimized for TRMNL X and TRMNL OG.",
+  "url": "https://github.com/abaidan/trmnl-school-timetable",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/ly855v60sn8p96oq8oqe7on98tr0",
+  "author": "abaidan"
+ },
+ {
+  "name": "SeatGeek",
+  "desc": "Show upcoming events for your favorite artist or team.",
+  "url": "https://github.com/stephenyeargin/trmnl-seatgeek",
+  "image": "https://github.com/stephenyeargin/trmnl-seatgeek/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "Sentry",
+  "desc": "Monitor your applications health and performance with Sentry, display up to date issue count and key performance metrics.",
+  "url": "https://github.com/kraynel/trmnl-sentry",
+  "image": "https://raw.githubusercontent.com/kraynel/trmnl-sentry/refs/heads/main/image-full.png",
+  "author": "kraynel"
+ },
+ {
+  "name": "SG bus",
+  "desc": "A TRMNL recipe for Singapore bus departure times",
+  "url": "https://github.com/jerremyng/trmnl-sg-bus",
+  "image": "https://raw.githubusercontent.com/jerremyng/trmnl-sg-bus/main/imgs/preview.png",
+  "author": "jerremyng"
+ },
+ {
+  "name": "Sheet Quote",
+  "desc": "Display a daily quote synced from a Google Sheet.",
+  "url": "https://github.com/nicholaswilde/trmnl-google-sheet-quote",
+  "image": "https://raw.githubusercontent.com/nicholaswilde/trmnl-sheet-quote/refs/heads/main/src/img/screenshot.png",
+  "author": "nicholaswilde"
+ },
+ {
+  "name": "Simplenote Published Note",
+  "desc": "Easily display a published <a href=\"https://simplenote.com/\">Simplenote</a> document on your TRMNL",
+  "url": "https://github.com/alisterscott/trmnl-simplenote",
+  "image": "https://raw.githubusercontent.com/alisterscott/trmnl-simplenote/main/media/screenshot.png",
+  "author": "alisterscott"
+ },
+ {
+  "name": "Ski Resort Snow Report (Europe)",
+  "desc": "Show opened lifts, slopes and snow report for your favourite ski resort in Europe. This plugin uses data from https://liftradar.eu. Visit that website, find your desired ski resort, copy link to JSON file and put into pulling url in plugin config",
+  "url": "https://github.com/mironiasty/trmnl_bergfex_snow",
+  "image": "https://raw.githubusercontent.com/mironiasty/trmnl_snow_conditions/main/docs/trmnl_soelden.png",
+  "author": "mironiasty"
+ },
+ {
+  "name": "SkyWatch",
+  "desc": "|-",
+  "url": "https://github.com/ExcuseMi/trmnl-skywatch-plugin",
+  "image": "https://github.com/ExcuseMi/trmnl-skywatch-plugin/raw/main/assets/plugin-images/286469_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Sleeper: Matchups",
+  "desc": "Display your Sleeper league matchups by week",
+  "url": "https://github.com/bnussbau/trmnl-sleeper-matchups",
+  "image": "https://github.com/user-attachments/assets/a4abd239-0dbb-49e2-9df0-4cba7bcd870c",
+  "author": "bnussbau"
+ },
+ {
+  "name": "Sleeper: Standings",
+  "desc": "Display your sleeper league standings",
+  "url": "https://github.com/bnussbau/trmnl-sleeper-standings",
+  "image": "https://github.com/user-attachments/assets/aa65b249-43b6-400c-abb7-d6ee0e25ec1f",
+  "author": "bnussbau"
+ },
+ {
+  "name": "Sleepy Time!",
+  "desc": "Let your loved ones know it's time to head to bed with a warm image and your personal sleepy ritual.Set the schedule for this plugin in your playlist to match your kids bedtime.When setting the schedule, please take into account the refresh rate of your device's dashboard to ensure proper timing.To make sure it never gets buried in your playlist, mark it as important.",
+  "url": "https://github.com/ExcuseMi/trmnl-sleepy-time-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-sleepy-time-plugin/refs/heads/main/assets/plugin-images/190819_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Slickdeals Frontpage",
+  "desc": "Slickdeals Frontpage and Popular deals. Data from Slickdeals RSS feed.",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/slickdeals",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/refs/heads/master/slickdeals/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "St Albans Refuse Collections",
+  "desc": "|",
+  "url": "https://github.com/jshiell/trmnl-stalbans-refuse-collections",
+  "image": "https://raw.githubusercontent.com/jshiell/trmnl-stalbans-refuse-collections/main/screenshot.jpg",
+  "author": "jshiell"
+ },
+ {
+  "name": "STILL HERE",
+  "desc": "A museum of species, technologies, and places that unexpectedly survive.",
+  "url": "https://github.com/michaelkurath/TRMNL-Still-Here",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/hdepeqiv2uyzu985uuquxl9bbzea",
+  "author": "michaelkurath"
+ },
+ {
+  "name": "STONKS",
+  "desc": "STONKS brings Yahoo Finance charts to your TRMNL. Track stocks, ETFs, indices, forex and crypto with customizable charts and rotating symbols. No market-data API key required; quotes may be delayed.",
+  "url": "https://github.com/taichikuji/trmnl-yahoo-finances-plugin",
+  "image": "https://raw.githubusercontent.com/taichikuji/trmnl-yahoo-finances-plugin/main/TRMNL/media/preview_full.webp",
+  "author": "taichikuji"
+ },
+ {
+  "name": "Stripe",
+  "desc": "Stripe plugin that shows recent transaction data.",
+  "url": "https://github.com/rknightuk/trmnl-stripe",
+  "image": "https://raw.githubusercontent.com/rknightuk/trmnl-stripe/main/screenshot.jpg",
+  "author": "rknightuk"
+ },
+ {
+  "name": "Sunrise and Sunset Chart",
+  "desc": "Sunrise and sunset time with a daily and yearly chart.",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/world-clock",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/sun-chart/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Tailscale",
+  "desc": "Show the status of devices on your Tailscale network.",
+  "url": "https://github.com/stephenyeargin/trmnl-tailscale",
+  "image": "https://github.com/stephenyeargin/trmnl-tailscale/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "TDOT SmartWay",
+  "desc": "Displays traffic cameras along highways and interstates in Tennessee",
+  "url": "https://github.com/stephenyeargin/trmnl-tdot-smartway",
+  "image": "https://raw.githubusercontent.com/stephenyeargin/trmnl-tdot-smartway/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "Tech Emails",
+  "desc": "Shows one email or chat message exchange at a time from the public record of tech companies, as an email. Each one is credited to its source document.",
+  "url": "https://github.com/ExcuseMi/trmnl-tech-emails-plugin",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/3mvrcv8x5wo29lu96tq344piss7c",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Temperature Graph",
+  "desc": "Displays a temperature graph for the current day.",
+  "url": "https://forgejo.sny.sh/sun/TRMNL/src/branch/main/recipes/weather-graph",
+  "image": "https://forgejo.sny.sh/sun/TRMNL/raw/branch/main/previews/weather-graph.png",
+  "author": "TheLastZombie"
+ },
+ {
+  "name": "The Rickies",
+  "desc": "Keep track of the winners, and various titles, of The Rickies",
+  "url": "https://github.com/rknightuk/trmnl-the-rickies",
+  "image": "https://raw.githubusercontent.com/rknightuk/trmnl-the-rickies/main/screenshot.jpg",
+  "author": "rknightuk"
+ },
+ {
+  "name": "Tibber Norway",
+  "desc": "Electricity price chart for today, for Norwegian homes using Tibber.",
+  "url": "https://github.com/MartinBelko/TRMNL-Plugin-Tibber-Norway",
+  "image": "https://raw.githubusercontent.com/MartinBelko/TRMNL-Plugin-Tibber-Norway/main/assets/full.png",
+  "author": "MartinBelko"
+ },
+ {
+  "name": "TMB Metro Alerts",
+  "desc": "Created by Ivan Perez. This plugin is for monitoring real-time metro outages in Barcelona on your TRMNL device.",
+  "url": "https://github.com/taichikuji/trmnl-tmb-plugin",
+  "image": "https://github.com/taichikuji/trmnl-tmb-plugin/raw/main/TRMNL/media/preview_full.webp",
+  "author": "taichikuji"
+ },
+ {
+  "name": "Todoist Tasks",
+  "desc": "Lists your Todoist tasks.",
+  "url": "https://github.com/shagn/trmnl-todoist",
+  "image": "https://raw.githubusercontent.com/shagn/trmnl-todoist/refs/heads/master/screenshot.png",
+  "author": "shagn"
+ },
+ {
+  "name": "Trakt.tv",
+  "desc": "|",
+  "url": "https://github.com/ExcuseMi/trmnl-trakt-tv-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-trakt-tv-plugin/main/assets/plugin-images/245666_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "TRMNL Creator Stats",
+  "desc": "|-",
+  "url": "https://github.com/nbbou81000/trmnl-creator-stats",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/k3awc42ghpchpe1lqoj3rzidjziq",
+  "author": "nbbou81000"
+ },
+ {
+  "name": "TRMNL Framework Updates",
+  "desc": "Latest releases of TRMNL Framework.",
+  "url": "https://github.com/blueset/trmnl-recipes",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/framework-update/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "TRMNL Garbage Calendar",
+  "desc": "Garbage calendar for TRMNL",
+  "url": "https://github.com/hrdkbhatnagar/trml-garbage-calendar",
+  "image": "https://raw.githubusercontent.com/hrdkbhatnagar/trml-garbage-calendar/main/previews/full.png",
+  "author": "hrdkbhatnagar"
+ },
+ {
+  "name": "TRMNL Plugin Analytics",
+  "desc": "Allows plugin authors to monitor their plugins",
+  "url": "https://github.com/stephenyeargin/trmnl-plugin-analytics",
+  "image": "https://raw.githubusercontent.com/stephenyeargin/trmnl-plugin-analytics/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "TRMNL Recipe Tracker",
+  "desc": "TRMNL Recipe Tracker. It lists the top plugin engagement, sorted by installs and forks. Add your recipe master plugin IDs for the recipes to track.  <a href=\"https://ko-fi.com/solarmax\" target=\"_blank\">Support this project</a>",
+  "url": "https://github.com/Solarmax64/TRMNL-Recipe-Tracker",
+  "image": "https://raw.githubusercontent.com/Solarmax64/TRMNL-Recipe-Tracker/refs/heads/main/screenshot.png",
+  "author": "Solarmax64"
+ },
+ {
+  "name": "TRMNLGotchi",
+  "desc": "TRMNLGotchi is a low-maintenance virtual pet for your TRMNL, created by Ivan Perez!<br/>Unofficial fan project, unaffiliated with BANDAI or Bandai Namco; Tamagotchi is a BANDAI trademark.",
+  "url": "https://github.com/taichikuji/trmnl-tamagotchi-plugin",
+  "image": "https://raw.githubusercontent.com/taichikuji/trmnl-tamagotchi-plugin/main/TRMNL/media/preview_full.webp",
+  "author": "taichikuji"
+ },
+ {
+  "name": "Tweek",
+  "desc": "|",
+  "url": "https://github.com/Lucianova/trmnl-tweek",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/xd3n9zxztt3zw418d3s79d7knsiq",
+  "author": "Lucianova"
+ },
+ {
+  "name": "Twitch Dashboard",
+  "desc": "Monitor Twitch streams at a glance: view stream status, viewer counts, followers, and subscriber stats.<br /><br /><strong>Requires OAuth authentication for full access.</strong>",
+  "url": "https://github.com/ExcuseMi/trmnl-twitch-dashboard-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-twitch-dashboard-plugin/refs/heads/main/assets/plugin-images/243915_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Twonks Comics",
+  "desc": "Displays Twonks comics by Steve Nelson",
+  "url": "https://github.com/lanrat/trmnl_plugins",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/main/XKCD%20Hover/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "Unifi Site Manager",
+  "desc": "Shows the status of your connected Ubiquiti Unifi Sites.",
+  "url": "https://github.com/stephenyeargin/trmnl-unifi-site-manager",
+  "image": "https://github.com/stephenyeargin/trmnl-unifi-site-manager/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "Unseen",
+  "desc": "Discover 60 real scanning electron micrographs of familiar materials, natural structures and tiny engineered worlds. Choose one picture per local calendar day or a new picture on every plugin refresh.<br/><br/> No API key or separate hosting is needed. Leave Public collection URL at its default, choose a picture mode, then save. Replaying a cached playlist screen does not advance the collection. Photo credits remain visible with captions off.<br/><br/> Photography from MUSE and University of Tartu contributors; individual CC BY and CC BY-SA credits appear on every plate. <a href=\"https://github.com/michaelkurath/TRMNL-Unseen#readme\">Setup and source credits</a> · <a href=\"https://github.com/michaelkurath/TRMNL-Unseen/issues\">Support and feedback</a>.",
+  "url": "https://github.com/michaelkurath/TRMNL-Unseen",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/23zag6i15sjt7hmqu6dwzjqbu5se",
+  "author": "michaelkurath"
+ },
+ {
+  "name": "Upcoming ICS Calendar",
+  "desc": "A scrolling timeline ICS calendar view for TRMNL with smart hero status.",
+  "url": "https://github.com/paprika27/trmnlp_upcoming_ics",
+  "image": "https://raw.githubusercontent.com/paprika27/trmnlp_upcoming_ics/main/screenshot.png",
+  "author": "paprika27"
+ },
+ {
+  "name": "Upcoming Tides (NOAA)",
+  "desc": "Upcoming low and high tides, provided by NOAA. On weekdays, it also highlights the upcoming weekend high tides.",
+  "url": "https://github.com/jbarreiros/trmnl_noaa_tides",
+  "image": "https://raw.githubusercontent.com/jbarreiros/trmnl_noaa_tides/main/assets/screenshot.png",
+  "author": "jbarreiros"
+ },
+ {
+  "name": "Updown.io",
+  "desc": "updown.io plugin was created by Jonathan Beliën.",
+  "url": "https://github.com/jbelien/trmnl-plugin-updownio",
+  "image": "https://raw.githubusercontent.com/jbelien/trmnl-plugin-updownio/master/screenshot.png",
+  "author": "jbelien"
+ },
+ {
+  "name": "Uptime Kuma Statuspage",
+  "desc": "Visualize your Uptime Kuma Status Pages on TRMNL",
+  "url": "https://github.com/bnussbau/trmnl-uptimekuma",
+  "image": "https://raw.githubusercontent.com/bnussbau/trmnl-uptimekuma/refs/heads/main/screenshot_og.png",
+  "author": "bnussbau"
+ },
+ {
+  "name": "UptimeRobot",
+  "desc": "Displays the status of UptimeRobot monitors",
+  "url": "https://github.com/stephenyeargin/trmnl-uptimerobot",
+  "image": "https://github.com/stephenyeargin/trmnl-uptimerobot/raw/main/assets/screenshot.png",
+  "author": "stephenyeargin"
+ },
+ {
+  "name": "US FDA Recalls",
+  "desc": "Recent recalls, market withdrawals, and safety alerts of FDA-regulated products. Data courtesy of <a href=\"https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts\">FDA</a>.",
+  "url": "https://github.com/blueset/trmnl-recipes",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/refs/heads/master/fda/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "USPTO New Trademarks",
+  "desc": "A random selections new trademarks registered today to USPTO. Data courtesy of <a href=\"https://uspto.report/TM/\" target=\"_blank\">USPTO.report</a>.",
+  "url": "https://github.com/blueset/trmnl-recipes",
+  "image": "https://github.com/blueset/trmnl-recipes/raw/master/uspto/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Vienna Metro Departures (Wiener Linien)",
+  "desc": "Metro departures for Vienna, Austria. Data attribution data.gv.at",
+  "url": "https://github.com/bnussbau/trmnl-vienna-metro-departures",
+  "image": "https://github.com/user-attachments/assets/cd81f95c-76f4-4886-821c-017b65ca7be8",
+  "author": "bnussbau"
+ },
+ {
+  "name": "Vienna Public Transport Disruptions",
+  "desc": "Public Transport Disruptions for Vienna (Wiener Linien) provided by the Wiener Linien API. Image loaded from wikipedia.org",
+  "url": "https://github.com/Macusercom/TRMNL-Vienna-Public-Transport-Disruptions",
+  "image": "https://raw.githubusercontent.com/Macusercom/TRMNL-Vienna-Public-Transport-Disruptions/main/images/image1.png",
+  "author": "Macusercom"
+ },
+ {
+  "name": "Vikunja Tasks",
+  "desc": "Your open Vikunja tasks as a calm checklist, the most pressing first.<br><br><b>What it shows</b><br>• Due dates in plain words: Today, Tomorrow, 3 days late<br>• Priority marks, people and labels<br>• Tasks grouped by project<br>• Works with Vikunja Cloud and your own server<br><br><b>Setup</b><br>1. In Vikunja, open Settings, then API Tokens, and create a token with these permissions:<br>&nbsp;&nbsp;&nbsp;• Projects: Read All<br>&nbsp;&nbsp;&nbsp;• Tasks: Read All<br>2. Paste the token below.<br><br>Without a token you see sample tasks. The plugin only reads from Vikunja and never changes anything.<br><br>Code and bug reports: <a href=\"https://github.com/samumatic/trmnl-vikunja\" class=\"underline\" target=\"_blank\">GitHub</a>",
+  "url": "https://github.com/samumatic/trmnl-vikunja",
+  "image": "https://raw.githubusercontent.com/samumatic/trmnl-vikunja/main/docs/full.png",
+  "author": "samumatic"
+ },
+ {
+  "name": "Visa Bulletin",
+  "desc": "<a href=\"https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html\">U.S. Department of State Visa Bulletin</a> tracker.",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/visa-bulletin",
+  "image": "https://github.com/blueset/trmnl-recipes/raw/master/visa-bulletin/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Visited Japanese Prefectures",
+  "desc": "|",
+  "url": "https://github.com/albert7617/trmnl-visited-japanese-prefectures",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/lkmrk85zxfy5s855ohmbmn78s7ri",
+  "author": "albert7617"
+ },
+ {
+  "name": "Vocaloid Lyrics Quote",
+  "desc": "A random lyrics quote of a Vocaloid song on each refresh. Data powered by Project Lyricova.",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/lyricova-quote",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/lyricova-quote/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "VVS Departures",
+  "desc": "Real-time departure information for public transport in the VVS (Verkehrs- und Tarifverbund Stuttgart) network. Data attribution dbf.finalrewind.org",
+  "url": "https://github.com/hija/trmnl-vvs-abfahrtsplan",
+  "image": "https://raw.githubusercontent.com/hija/trmnl-vvs-abfahrtsplan/refs/heads/main/screenshot.png",
+  "author": "hija"
+ },
+ {
+  "name": "Washington Real-time Travel Times, Cameras, Alerts",
+  "desc": "|",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/wsdot",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/refs/heads/master/slickdeals/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Weather BYOS (Open Meteo)",
+  "desc": "|",
+  "url": "https://github.com/jshiell/trmnl-weather-byos",
+  "image": "https://raw.githubusercontent.com/jshiell/trmnl-weather-byos/main/screenshot.png",
+  "author": "jshiell"
+ },
+ {
+  "name": "Weather Circles",
+  "desc": "2-day forecast using UK Met Office–style weather station circles",
+  "url": "https://github.com/yeled/weather-circles",
+  "image": "https://raw.githubusercontent.com/yeled/weather-circles/refs/heads/main/docs/screenshot.png",
+  "author": "yeled"
+ },
+ {
+  "name": "Weather Curve",
+  "desc": "Shows a 7-day forecast as one temperature curve for daily highs and lows, with a weather icon per day and the chance of rain along the bottom. Today and tomorrow are shown on the left. Available in German or English, in °C or °F, with an optional UV index.<br><br>In Europe the forecast comes from the <a href=\"https://www.dwd.de\" class=\"underline\" target=\"_blank\">Deutscher Wetterdienst (DWD)</a> via <a href=\"https://brightsky.dev\" class=\"underline\" target=\"_blank\">Bright Sky</a>, elsewhere from <a href=\"https://open-meteo.com/\" class=\"underline\" target=\"_blank\">Open-Meteo</a>. No account or API key needed.<br><br>Data: DWD (CC BY 4.0) via Bright Sky, and <a href=\"https://open-meteo.com/\" class=\"underline\" target=\"_blank\">Weather data by Open-Meteo.com</a> (CC BY 4.0). Not affiliated with the DWD or Open-Meteo.<br><br>Source code, feedback and bug reports: <a href=\"https://github.com/samumatic/trmnl-weather-curve\" class=\"underline\" target=\"_blank\">GitHub</a>",
+  "url": "https://github.com/samumatic/trmnl-weather-curve",
+  "image": "https://github.com/samumatic/trmnl-weather-curve/raw/main/docs/full.png",
+  "author": "samumatic"
+ },
+ {
+  "name": "WedgieTracker",
+  "desc": "WedgieTracker counts every time an NBA basketball gets stuck between the rim and the backboard. This plugin brings the count to your TRMNL with the current season total against the all-time record, the projected pace for the season, the days since the last wedgie, and the three latest wedgies with the player, the teams and the play. The data comes straight from wedgietracker.com and refreshes on its own, so there is nothing to set up. Install it and wait for the next ball to get stuck.",
+  "url": "https://github.com/WedgieTracker/wedgietracker",
+  "image": "https://raw.githubusercontent.com/WedgieTracker/wedgietracker/refs/heads/main/apps/trmnl/previews/full.png",
+  "author": "WedgieTracker"
+ },
+ {
+  "name": "Weeks of the Year",
+  "desc": "Visualize your year at a glance. This plugin displays the current week number and all weeks of the year as checkboxes, marking each week as it passes to help you stay aware of time and progress through the year. Created by Guilherme based on Jasper''s recipe <a href=\"https://usetrmnl.com/recipes/22415\">Your Life in Weeks</a>. You can find me on <a href=\"https://dotnet.social/@Gui\">Mastodon</a>, or @glmsharp on Discord or send an email. Version 1.2.1 (2025-01-17)",
+  "url": "https://github.com/GuilhermeMorais/trmnl-weeksOfYear",
+  "image": "https://raw.githubusercontent.com/GuilhermeMorais/trmnl-weeksOfYear/main/full-with-icon.png",
+  "author": "GuilhermeMorais"
+ },
+ {
+  "name": "What did Microsoft Rename?",
+  "desc": "Every rename Microsoft has done in history. Data courtesy of <a href=\"https://www.msrebrandregistry.com/index.html\">The Rebrand Registry</a>.",
+  "url": "https://github.com/blueset/trmnl-recipes",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/microsoft-rename/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "When is the next Apple Keynote?",
+  "desc": "TRMNL version of wheniskeynote.com. You don't need to set the recipe to occur more often than once a day because the JSON is static and I refresh the data at least once a day. Fixed countdown timer for local timezone. Parser v2.1",
+  "url": "https://github.com/spravodaj/TRMNL-When-Is-Keynote",
+  "image": "https://raw.githubusercontent.com/spravodaj/TRMNL-When-Is-Keynote/main/screenshot.png",
+  "author": "spravodaj"
+ },
+ {
+  "name": "Wikimedia Commons Picture of the Day",
+  "desc": "Shows the Wikimedia Commons Picture of the Day with its caption on your TRMNL. Choose today's picture, the last ten days (in turn or at random), the same date in earlier years, or any day since 2004; the caption language follows your TRMNL account language.<br />Pictures are credited to Wikimedia Commons; each file has its own licence on its Commons page.",
+  "url": "https://github.com/ExcuseMi/trmnl-wikimedia-potd-plugin",
+  "image": "https://trmnl-public.s3.us-east-2.amazonaws.com/r4nmyzwf66fneecfwd3seav3lzbu",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Wikipedia Feeds",
+  "desc": "Multilingual Wikipedia feed recipe, supports <b class=\"italic font-normal\">Article of the Day</b>, <b class=\"italic font-normal\">On this day</b>, and <b class=\"italic font-normal\">Did you know</b>, for multiple languages.",
+  "url": "https://github.com/blueset/trmnl-recipes",
+  "image": "https://github.com/blueset/trmnl-recipes/raw/master/wikipedia-feed/images/en-f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Wingspan",
+  "desc": "|",
+  "url": "https://github.com/theCapypara/trmnl-wingspan",
+  "image": "https://raw.githubusercontent.com/theCapypara/trmnl-wingspan/main/preview.png",
+  "author": "theCapypara"
+ },
+ {
+  "name": "WMATA Bus",
+  "desc": "Combined bus arrival board for any set of WMATA bus stops, merged and sorted by arrival time. Configure a comma-separated list of StopIDs (any number, including just one). Originally built for the three Metrobus routes/bays at Bethesda Station (D96, M22, M70), which remains the default example. Requires a free WMATA developer API key.",
+  "url": "https://github.com/AndreMessier/trmnl-wmata-bus",
+  "image": "https://raw.githubusercontent.com/AndreMessier/trmnl-wmata-bus/main/screenshots/wmata-bus.png",
+  "author": "AndreMessier"
+ },
+ {
+  "name": "Word Clock 中文",
+  "desc": "Word Clock in Chinese. Supports 24-hour and 12-hour formats, as well as Simplified and Traditional Chinese. The highest precision is 5 minutes (determined by the plugin and device refresh rate).",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/world-clock",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/refs/heads/master/word-clock-zh/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Word Clock 日本語",
+  "desc": "Word clock in Japanese. Supports 24-hour and 12-hour formats, with a maximum display precision of 5 minutes (depending on recipe and device update frequency).",
+  "url": "https://github.com/blueset/trmnl-recipes/tree/master/world-clock",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/refs/heads/master/word-clock-ja/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "Word Search",
+  "desc": "Solve Word Searches directly on your TRMNL! Get stuck on a tricky word search puzzle? Simply scan the QR code to reveal the solution!",
+  "url": "https://github.com/ExcuseMi/trmnl-word-search-plugin",
+  "image": "https://raw.githubusercontent.com/ExcuseMi/trmnl-word-search-plugin/refs/heads/main/assets/plugin-images/189996_screenshot.png",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "World Tension Index",
+  "desc": "World tension index, or “Chaos index”, is generated by AI analysis of current World news headlines. Rather than a fixed formula, it uses reasoning to evaluate global stability. Data courtesy of <a href=\"https://news.kagi.com/?view=chaos\">Kagi News</a>.",
+  "url": "https://github.com/blueset/trmnl-recipes",
+  "image": "https://raw.githubusercontent.com/blueset/trmnl-recipes/master/chaos-index/images/f.png",
+  "author": "blueset"
+ },
+ {
+  "name": "XKCD",
+  "desc": "XKCD comic plugin created by Akisame-AI. If you encounter major issues please contact him via discord under \"akisame.",
+  "url": "https://github.com/SnarfulSolutionsGroup/TRMNL-Plugins/blob/main/TRMNL_Comic.md",
+  "image": "https://raw.githubusercontent.com/SnarfulSolutionsGroup/TRMNL-Plugins/main/Daily_Comic.png",
+  "author": "SnarfulSolutionsGroup"
+ },
+ {
+  "name": "XKCD Comic (with Hover text)",
+  "desc": "XKCD Comic by Randall Munroe with hover text",
+  "url": "https://github.com/lanrat/trmnl_plugins/tree/main/XKCD%20Hover",
+  "image": "https://raw.githubusercontent.com/lanrat/trmnl_plugins/main/XKCD%20Hover/screenshot.png",
+  "author": "lanrat"
+ },
+ {
+  "name": "Year In Progress",
+  "desc": "This plug-in shows the progress of the year (dots or bar) on TRMNL device",
+  "url": "https://github.com/monsieurm/trmnl-yearinprogress",
+  "image": "https://raw.githubusercontent.com/monsieurm/trmnl-yearinprogress/main/trmnl-yearinprogress-dots-light.png",
+  "author": "monsieurm"
+ },
+ {
+  "name": "YoLink Temperature Sensor",
+  "desc": "Simple TRMNL plugin for grabbing the current state of YoLink temperature sensors.",
+  "url": "https://github.com/erikbuild/trmnl-yolink-temperature",
+  "image": "https://raw.githubusercontent.com/erikbuild/trmnl-yolink-temperature/main/preview.png",
+  "author": "erikbuild"
+ },
+ {
+  "name": "¿Hay ahora fútbol?",
+  "desc": "Created by Ivan Perez. This plugin is for monitoring La Liga internet blockades on your TRMNL device.",
+  "url": "https://github.com/taichikuji/trmnl-laliga-plugin",
+  "image": "https://github.com/taichikuji/trmnl-laliga-plugin/raw/main/TRMNL/media/preview_full.webp",
+  "author": "taichikuji"
+ },
+ {
+  "name": "Расписание КХЛ",
+  "desc": "Russian-language KHL schedule in Moscow time, with the full current or next game day and readable Mashup layouts.",
+  "url": "https://github.com/Aist/trmnl-khl",
+  "image": "https://raw.githubusercontent.com/Aist/trmnl-khl/main/previews/full-800x480.png",
+  "author": "Aist"
+ },
+ {
+  "name": "AI Leaderboard",
+  "desc": "Live AI model leaderboards powered by Artificial Analysis",
+  "url": "https://github.com/ExcuseMi/trmnl-artificial-intelligence-plugin",
+  "image": "",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Applytics",
+  "desc": "App Store Connect downloads and revenue on your TRMNL, by Eric Rogers.",
+  "url": "https://github.com/EricRogersTechnology/Applytics-trmnl",
+  "image": "",
+  "author": "EricRogersTechnology"
+ },
+ {
+  "name": "Artemis2",
+  "desc": "Tracks the Artemis II spacecraft position using data from NASA's JPL Horizons API. Updated every 15 minutes via GitHub Actions.",
+  "url": "https://github.com/gnitsua/artemis2-trmnl",
+  "image": "",
+  "author": "gnitsua"
+ },
+ {
+  "name": "Asteroids",
+  "desc": "Tracking of near-Earth objects powered by the NASA NeoWS API.",
+  "url": "https://github.com/mgeilich/asteroids",
+  "image": "",
+  "author": "mgeilich"
+ },
+ {
+  "name": "Atlas Obscura - Place of the Day",
+  "desc": "|",
+  "url": "https://github.com/martin2097/trmnl-place-of-the-day",
+  "image": "",
+  "author": "martin2097"
+ },
+ {
+  "name": "Bears Football",
+  "desc": "A Ruby script that fetches NFL team schedule information from ESPN's API and optionally publishes it to TRMNL webhooks for display on e-ink devices. Before it can run, a few setup steps are required. Make sure to visit the GitHub page for detailed instructions.",
+  "url": "https://github.com/qgriffith/trmnl-nfl-team",
+  "image": "",
+  "author": "qgriffith"
+ },
+ {
+  "name": "Beautiful RSS News",
+  "desc": "|",
+  "url": "https://github.com/martin2097/trmnl-beautiful-rss-news",
+  "image": "",
+  "author": "martin2097"
+ },
+ {
+  "name": "Beautiful Weather",
+  "desc": "",
+  "url": "https://github.com/jasonwaters/trmnl",
+  "image": "",
+  "author": "jasonwaters"
+ },
+ {
+  "name": "BUILT",
+  "desc": "An illustrated exhibit about the engineering decisions behind completed landmarks and infrastructure.",
+  "url": "https://github.com/michaelkurath/TRMNL-BUILT",
+  "image": "",
+  "author": "michaelkurath"
+ },
+ {
+  "name": "Built & Broken",
+  "desc": "Daily engineering breakthroughs and failures, each reduced to the decision, detail or assumption engineers can learn from.",
+  "url": "https://github.com/michaelkurath/TRMNL-Built-Broken",
+  "image": "",
+  "author": "michaelkurath"
+ },
+ {
+  "name": "BurrowGate",
+  "desc": "Traffic, bandwidth, cache, protection, and system monitoring for your self-hosted BurrowGate reverse proxy.",
+  "url": "https://github.com/Rabbit-Company/BurrowGate",
+  "image": "",
+  "author": "Rabbit-Company"
+ },
+ {
+  "name": "Climate Spiral",
+  "desc": "|",
+  "url": "https://github.com/albert7617/trmnl-climate-spiral",
+  "image": "",
+  "author": "albert7617"
+ },
+ {
+  "name": "Countdown",
+  "desc": "Counts down to a specific date. Choose a matching emoji to finish the look. Created by Jasper, @jasper on TRMNL Discord.",
+  "url": "https://github.com/jvdmeij/trmnl-countdown.git",
+  "image": "",
+  "author": "jvdmeij"
+ },
+ {
+  "name": "Crypto Fear & Greed Index",
+  "desc": "",
+  "url": "https://github.com/jvdmeij/trmnl-crypto-fear-and-greed",
+  "image": "",
+  "author": "jvdmeij"
+ },
+ {
+  "name": "CTRoads Traffic Advisories",
+  "desc": "Displays Traffic Alerts from CTRoads. Can select roadway filter for a specific roadway.",
+  "url": "https://gitlab.com/asmurphy/ctroads-traffic-alerts",
+  "image": "",
+  "author": ""
+ },
+ {
+  "name": "Dad Jokes by GroanDeck.com",
+  "desc": "|-",
+  "url": "https://github.com/ExcuseMi/trmnl-dad-jokes-by-groandeck-plugin",
+  "image": "",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Daycast",
+  "desc": "Today's weather, at a glance. How warm it is now, when the rain comes, and how the day unfolds hour by hour in one clean chart. Anywhere on Earth, in 12 languages.",
+  "url": "https://github.com/Baszert/trmnl-daycast",
+  "image": "",
+  "author": "Baszert"
+ },
+ {
+  "name": "Daydial",
+  "desc": "Your whole day on one dial. The next 24 hours around a clock face: night, twilight and daylight for your exact location, a petal per hour for temperature, and drops where rain will fall. Plus when it stays dry and tonight''s moon. Free data from <a href=\"https://open-meteo.com\" target=\"_blank\">Open-Meteo</a>, no API key needed.",
+  "url": "https://github.com/Baszert/trmnl-daydial",
+  "image": "",
+  "author": "Baszert"
+ },
+ {
+  "name": "Days Since Last X",
+  "desc": "",
+  "url": "https://github.com/spark-hpi/trmnl-plugins",
+  "image": "",
+  "author": "spark-hpi"
+ },
+ {
+  "name": "Design Drill Deck",
+  "desc": "A focused product-design interview drill, refreshed once per day. Questions or issues? Email Tanzeel or open a GitHub issue.",
+  "url": "https://github.com/Tanzeel159/design-drill-deck",
+  "image": "",
+  "author": "Tanzeel159"
+ },
+ {
+  "name": "Dev.to Articles",
+  "desc": "A Dev.to articles plugin, displaying popular and trending articles from dev.to with customizable filters and layouts.",
+  "url": "https://github.com/heroheman/trmnl_devto",
+  "image": "",
+  "author": "heroheman"
+ },
+ {
+  "name": "DeviantArt",
+  "desc": "Display personalised art from DeviantArt on your TRMNL device. Requires OAuth",
+  "url": "https://github.com/ExcuseMi/trmnl-deviantart-plugin",
+  "image": "",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "DIN Time 風",
+  "desc": "Time (sort of) and Weather. Inspired by the Pebble Watchface DIN Time",
+  "url": "https://github.com/thepeopleseason/trmnl-plugins/tree/main/din-time-weather",
+  "image": "",
+  "author": "thepeopleseason"
+ },
+ {
+  "name": "Earth Observatory Image of the Day",
+  "desc": "Displays the NASA Earth Observatory Image of the Day — satellite and scientific imagery of Earth with title, description, and author.<br />Data is pulled directly from the official NASA Earth Observatory RSS feed.",
+  "url": "https://github.com/ExcuseMi/trmnl-earth-observatory-plugin",
+  "image": "",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "EDHRec Top MTG Commanders",
+  "desc": "Listing the most popular commanders on edhrec.com for the past week, month, and last 2 years.",
+  "url": "https://github.com/thepeopleseason/trmnl-plugins/blob/main/edhrec-top",
+  "image": "",
+  "author": "thepeopleseason"
+ },
+ {
+  "name": "Elprisetjustnu",
+  "desc": "Swedish spot prices per kWh. Using the API from Elprisetjustnu. Set your area to get the local price.",
+  "url": "https://github.com/frjo/usetrmnl-plugins/tree/main/elprisetjustnu",
+  "image": "",
+  "author": "frjo"
+ },
+ {
+  "name": "Esperanto",
+  "desc": "|-",
+  "url": "https://github.com/michaelkurath/TRMNL-Esperanto",
+  "image": "",
+  "author": "michaelkurath"
+ },
+ {
+  "name": "Esthio Schoolmenu",
+  "desc": "Show the upcoming meals provided by Esthio, a Belgian meal provider for school (amongst other audiences). ",
+  "url": "https://github.com/ExcuseMi/trmnl-esthio-schoolmenu-plugin",
+  "image": "",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "EVCC Dashboard",
+  "desc": "Display your EVCC solar charging dashboard on TRMNL. This plugin requires a background service (Docker container) that collects data from your EVCC instance and pushes it to TRMNL via the webhook URL above. See the GitHub README for full setup instructions.",
+  "url": "https://github.com/ingm4r/trmnl-plugin-evcc",
+  "image": "",
+  "author": "ingm4r"
+ },
+ {
+  "name": "Forecast and Warnings",
+  "desc": "A forecast for one place, and the severe weather warnings that MET Norway issues for it: the weather now, the next 12 hours in steps of 2 hours, and the next 5 days. When MET Norway issues a warning for your place, a band across the top of the screen names it. Severity is a word, not a colour, because the screen has only black and white. <br><br> The warnings are the reason this recipe exists. MET Norway issues them for Norway only, so most places never show one. When there is no warning, the screen gives that space back to the forecast. <br><br> Set a latitude and a longitude with 4 decimals at most, because MET Norway refuses more than 4. A location name is optional: the forecast carries no place name, so without it the screen has nothing to call the place. <br><br> Keep the refresh rate at 60 minutes or slower. MET Norway counts requests for the whole recipe, across everyone who installs it, so a faster rate risks throttling for every installer and not only for you. <br><br> Built by Ilari Mäkelä. Data from MET Norway, licensed <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>. Not an official MET Norway plugin, and not endorsed by MET Norway. Source and issues: <a href=\"https://github.com/iler/trmnl-met-norway\">github.com/iler/trmnl-met-norway</a> &middot; MET Norway API: <a href=\"https://api.met.no/\">api.met.no</a>",
+  "url": "https://github.com/iler/trmnl-met-norway",
+  "image": "",
+  "author": "iler"
+ },
+ {
+  "name": "Formula 1 Race Weekend",
+  "desc": "Made by GrandPrixPicks.com. Install rather than Fork to get future updates. <br/><br/>Questions or ideas? <a href=\"https://discord.gg/c7YHSNE4Te\">Join the Discord</a>",
+  "url": "https://github.com/barrymichaeldoyle/GrandPrixPicks",
+  "image": "",
+  "author": "barrymichaeldoyle"
+ },
+ {
+  "name": "Fortune Cookie of the Day",
+  "desc": "A fortune cookie for you to start the day with!!!",
+  "url": "https://github.com/y2ee201/TRMNL_fortune_cookie",
+  "image": "",
+  "author": "y2ee201"
+ },
+ {
+  "name": "Fuel Prices Portugal",
+  "desc": "Show cheapest fuel prices in Portugal from official government data. Check the GitHub repository for more details on how to configure and use this plugin.",
+  "url": "https://github.com/ctorrao/trmnl-fuel-pricing-pt",
+  "image": "",
+  "author": "ctorrao"
+ },
+ {
+  "name": "Github Notifications",
+  "desc": "Github Notifications to display either unread notifications, or all notifications.",
+  "url": "https://gitlab.com/asmurphy/github-notifications",
+  "image": "",
+  "author": ""
+ },
+ {
+  "name": "GoatCounter",
+  "desc": "|",
+  "url": "https://github.com/rishikeshsreehari/trmnl-goatcounter",
+  "image": "",
+  "author": "rishikeshsreehari"
+ },
+ {
+  "name": "GOODBYE",
+  "desc": "A museum label for one randomly selected discontinued, retired, replaced, extinct, or nearly vanished thing.",
+  "url": "https://github.com/michaelkurath/TRMNL-Goodbye",
+  "image": "",
+  "author": "michaelkurath"
+ },
+ {
+  "name": "Google Photos",
+  "desc": "|",
+  "url": "https://github.com/hossain-khan/trmnl-google-photos-plugin",
+  "image": "",
+  "author": "hossain-khan"
+ },
+ {
+  "name": "Grafana Panel",
+  "desc": "Display Grafana panels on your TRMNL e-ink display. Use our public API or self-host for firewalled Grafana instances.Supported panels: • Stat • Time Series • Graph (legacy) • Gauge • Bar Gauge • Bar Chart • Table • Polystat",
+  "url": "https://github.com/pythcon/trmnl-plugin-grafana",
+  "image": "",
+  "author": "pythcon"
+ },
+ {
+  "name": "Habitica Tasks",
+  "desc": "Habitica.com Daily Tasks and Todo List",
+  "url": "https://github.com/thepeopleseason/trmnl-plugins/tree/main/habitica-tasks",
+  "image": "",
+  "author": "thepeopleseason"
+ },
+ {
+  "name": "Health Chart",
+  "desc": "",
+  "url": "https://github.com/jasonwaters/trmnl",
+  "image": "",
+  "author": "jasonwaters"
+ },
+ {
+  "name": "Holidays, Multiplied: Which day should I take off?",
+  "desc": "A public holiday on Thursday is nice. Take Friday off, and it’s a four-day weekend. Holidays, Multiplied keeps track of upcoming opportunities for longer breaks, so you always know which days are worth taking off.",
+  "url": "https://github.com/martin2097/trmnl-holidays-multiplied",
+  "image": "",
+  "author": "martin2097"
+ },
+ {
+  "name": "Home Assistant To-Do List",
+  "desc": "|",
+  "url": "https://github.com/CaptainProton42/trmnl-home-assistant-todo-list",
+  "image": "",
+  "author": "CaptainProton42"
+ },
+ {
+  "name": "Home Assistant Weather Station",
+  "desc": "TRMNL Weather Station integration for Home Assistant featuring CO₂ monitoring, customizable multi-sensor support (up to 6 sensors), and real-time weather conditions with visual icons.",
+  "url": "https://github.com/TilmanGriesel/ha_trmnl_weather_station/tree/main/TRMNL",
+  "image": "",
+  "author": "TilmanGriesel"
+ },
+ {
+  "name": "HVV Transit",
+  "desc": "Hamburg transit operator information",
+  "url": "https://github.com/jonasherzfeld/trmnl-hvv",
+  "image": "",
+  "author": "jonasherzfeld"
+ },
+ {
+  "name": "In Season",
+  "desc": "See which fruit and vegetables are typically harvested this month in your country. Seasonal dates are national guides and may vary with local conditions.",
+  "url": "https://github.com/oneill9/trmnl-in-season",
+  "image": "",
+  "author": "oneill9"
+ },
+ {
+  "name": "IPMA Weather",
+  "desc": "Daily weather for Portugal via <a href=\"https://api.ipma.pt/\">IPMA open data</a>, by Diogo Loureiro. Set an IPMA Location ID, language, and optionally a display name. Not every municipality has its own station — pick the nearest city (e.g. Lisbon for Loures). Questions or issues? Open a GitHub issue or email me.",
+  "url": "https://github.com/dfloureiro/TRMNL-plugins",
+  "image": "",
+  "author": "dfloureiro"
+ },
+ {
+  "name": "Is this weather normal?",
+  "desc": "|",
+  "url": "https://github.com/martin2097/trmnl-is-this-weather-normal",
+  "image": "",
+  "author": "martin2097"
+ },
+ {
+  "name": "Jeopardy!",
+  "desc": "TRMNL Jeopardy Plugin",
+  "url": "https://github.com/who-would-know/trml-plugin-jeopardy",
+  "image": "",
+  "author": "who-would-know"
+ },
+ {
+  "name": "Last.fm Album Grid",
+  "desc": "This plugin displays your recent or top albums on Last.fm as a grid.",
+  "url": "https://github.com/theCapypara/trmnl-lastfm",
+  "image": "",
+  "author": "theCapypara"
+ },
+ {
+  "name": "Life Clock",
+  "desc": "Your statistical lifetime on a 24-hour clock, using age-specific UN life expectancy data.",
+  "url": "https://github.com/michaelkurath/TRMNL-lifeclock",
+  "image": "",
+  "author": "michaelkurath"
+ },
+ {
+  "name": "Lobsters",
+  "desc": "Stay updated with the tech community''s favorite stories from <a href=\"https://lobste.rs\">Lobste.rs</a>. Choose between hottest or newest posts, and scan QR codes to read full discussions on your phone.",
+  "url": "https://github.com/rishikeshsreehari/trmnl-lobsters",
+  "image": "",
+  "author": "rishikeshsreehari"
+ },
+ {
+  "name": "Loot Drop",
+  "desc": "Free games, looted straight to your wall. Every game that is free to keep right now on Epic, Steam, GOG and itch.io, as an RPG inventory with an HP bar that drains until it despawns. Scan the QR, claim it, done.<br><br>No account. No keys. No grinding.<br><br>Data: Epic Games Store and <a href=\"https://www.gamerpower.com\">GamerPower</a>.",
+  "url": "https://github.com/Baszert/trmnl-loot-drop",
+  "image": "",
+  "author": "Baszert"
+ },
+ {
+  "name": "LPP Ljubljana Timetable",
+  "desc": "Displays a station's timetable for LPP buses in Ljubljana, Slovenia.",
+  "url": "https://github.com/dsoklic/TRMNL-LPP-timetable",
+  "image": "",
+  "author": "dsoklic"
+ },
+ {
+  "name": "Magic 8 Ball",
+  "desc": "Let the Magic 8 Ball determine your choices. Created by Jasper, @jasper on TRMNL Discord.",
+  "url": "https://github.com/jvdmeij/trmnl-magic-8-ball.git",
+  "image": "",
+  "author": "jvdmeij"
+ },
+ {
+  "name": "Magic Plane of the Day",
+  "desc": "A random new Magic the Gathering Plane card daily via Scryfall.com",
+  "url": "https://github.com/thepeopleseason/trmnl-plugins/blob/main/mtg-potd",
+  "image": "",
+  "author": "thepeopleseason"
+ },
+ {
+  "name": "Magic: The Gathering (MtG) Card Show",
+  "desc": "Rotates through the cards of any Magic&colon; The Gathering set, one card at a time — image, oracle text, prices, EDHREC rank and a Cardmarket QR code. Powered by Scryfall. Unofficial fan content, not affiliated with Wizards of the Coast.",
+  "url": "https://github.com/Shackless/trmnl-mtg-check",
+  "image": "",
+  "author": "Shackless"
+ },
+ {
+  "name": "Marquee",
+  "desc": "A simple list of messages, easily editable by anyone you choose through a web interface.",
+  "url": "",
+  "image": "",
+  "author": ""
+ },
+ {
+  "name": "Met.no Forecast",
+  "desc": "Display weather forecast from The Norwegian Meteorological Institute (met.no) on your TRMNL screen. This is not an official plugin. It is developed by Argo Roots and uses the met.no API.",
+  "url": "https://github.com/argoroots/trmnl/blob/main/met-no",
+  "image": "",
+  "author": "argoroots"
+ },
+ {
+  "name": "Mobiliteit.lu Checker",
+  "desc": "This recipe can be used to show a timetable of a bus stop using the Mobiliteit.lu API.",
+  "url": "https://github.com/SourceDiver42/trmnl-mobiliteit",
+  "image": "",
+  "author": "SourceDiver42"
+ },
+ {
+  "name": "Monero P2Pool Payouts",
+  "desc": "Shows most recent payouts for P2pool mining of Monero. Includes all three current sidechains (Main, Mini, and Nano). For more info take a look at the <a href=\"https://www.monero.how/p2pool-monero\">Monero P2Pool Wiki Page</a> and the P2Pool Observer Pages for the Sidechains (<a href=\"https://p2pool.observer/\">Main</a>, <a href=\"https://mini.p2pool.observer/\">Mini</a>, <a href=\"https://nano.p2pool.observer/\">Nano</a>).",
+  "url": "https://gitlab.com/asmurphy/monero-p2pool-payouts",
+  "image": "",
+  "author": ""
+ },
+ {
+  "name": "Monkey Island Quotes",
+  "desc": "TRMNL Monkey Island Quotes Plugin",
+  "url": "https://github.com/a-mnich/trmnl-monkey-island-quotes",
+  "image": "",
+  "author": "a-mnich"
+ },
+ {
+  "name": "Moonface",
+  "desc": "Look up. Then look at this. A 3D Moon built from NASA's lunar maps, lit by the real Sun and turned the way you see it from where you stand. See what's on the terminator tonight, when it rises, and when the next full moon comes. In 12 languages.",
+  "url": "https://github.com/Baszert/trmnl-moonface",
+  "image": "",
+  "author": "Baszert"
+ },
+ {
+  "name": "Moonrise & Moonset",
+  "desc": "Moonrise & Moonset: moon phase, moonrise and moonset for your location on TRMNL e-paper displays",
+  "url": "https://github.com/samumatic/trmnl-moonrise",
+  "image": "",
+  "author": "samumatic"
+ },
+ {
+  "name": "MTG Card of the Day",
+  "desc": "A random new Magic the Gathering card daily via Scryfall.com",
+  "url": "https://github.com/thepeopleseason/trmnl-plugins/blob/main/mtg-cotd",
+  "image": "",
+  "author": "thepeopleseason"
+ },
+ {
+  "name": "National League (Hockey)",
+  "desc": "|",
+  "url": "https://github.com/FugalGolf/trmnl-National_league",
+  "image": "",
+  "author": "FugalGolf"
+ },
+ {
+  "name": "Neocities Sites",
+  "desc": "The internet like it used to be: random Neocities sites, hand-crafted and weird. Inspired by A Web Revival: the Internet didn't die, you're just not on it by @onionboots",
+  "url": "https://github.com/ExcuseMi/trmnl-neocities-plugin",
+  "image": "",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Next MLS Game",
+  "desc": "Track your favorite MLS team's standings, record, last match, and next 3 fixtures.",
+  "url": "https://github.com/ryanhanwu/Next-MLS-Game",
+  "image": "",
+  "author": "ryanhanwu"
+ },
+ {
+  "name": "Nextcloud Photos",
+  "desc": "Show photos from your Nextcloud on your TRMNL display. Note: Requests are proxied through trmnl.bettens.dev because TRMNL cannot authenticate with Nextcloud directly. Credentials are never stored — only used to fetch images on demand.",
+  "url": "https://github.com/ExcuseMi/trmnl-nextcloud-photos-plugin",
+  "image": "",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Night Sky",
+  "desc": "A real-time star chart for your location with an optional conditions overlay. The chart renders a perspective view of the sky looking south — stars sized by magnitude, moon and visible planets marked, and optional constellation lines. The overlay shows Bortle scale, NELM, moon phase & illumination, cloud cover, temperature, dew point, and a best-viewing window estimate.",
+  "url": "https://github.com/ExcuseMi/trmnl-nightsky-plugin",
+  "image": "",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Nightscout Glucose Trend",
+  "desc": "Graph of your glucose from CGM pulled from Nightscout-compatible server.",
+  "url": "https://github.com/sgardoll/Nightscout-Plugin",
+  "image": "",
+  "author": "sgardoll"
+ },
+ {
+  "name": "NO.",
+  "desc": "One deadpan refusal at a time. Powered by noasaservice.lol.",
+  "url": "https://github.com/michaelkurath/TRMNL-NO",
+  "image": "",
+  "author": "michaelkurath"
+ },
+ {
+  "name": "OSRS GE Price Trend",
+  "desc": "Show the price trends of an item from the Grand Exchange in OSRS.",
+  "url": "https://github.com/NickSpaghetti/trmnl-osrs-ge-price-trend",
+  "image": "",
+  "author": "NickSpaghetti"
+ },
+ {
+  "name": "PagerDuty: On Call Today",
+  "desc": "Displays the current oncall user, and the next scheduled oncall for a supplied user for schedules on <a href=\"https://www.pagerduty.com\">Pagerduty.com</a>. More displayed information has been set up under comments for privacy reasons. Forking this recipe is required to remove anonymization.",
+  "url": "https://github.com/thepeopleseason/trmnl-plugins/tree/main/oncalltoday",
+  "image": "",
+  "author": "thepeopleseason"
+ },
+ {
+  "name": "Parcel",
+  "desc": "",
+  "url": "https://github.com/jasonwaters/trmnl",
+  "image": "",
+  "author": "jasonwaters"
+ },
+ {
+  "name": "Pi-hole",
+  "desc": "Display real-time statistics from your <a href=\"https://pi-hole.net/\">Pi-hole</a> network-wide ad blocker on your TRMNL device. Monitor DNS queries, blocked requests, system performance, query history charts, and top blocked domains.Requirements: Pi-hole device with SSH access (root or sudo access required), TRMNL webhook URL from plugin settings.Installation: Run the install script on your Pi-hole via SSH. Updates automatically every 15 minutes. Full instructions available in the <a href=\"https://github.com/rishikeshsreehari/trmnl-pihole\">GitHub repository</a>.For issues or suggestions, please <a href=\"https://github.com/rishikeshsreehari/trmnl-pihole/issues\">raise an issue on GitHub</a> or send an email.",
+  "url": "https://github.com/rishikeshsreehari/trmnl-pihole",
+  "image": "",
+  "author": "rishikeshsreehari"
+ },
+ {
+  "name": "Pinball Showcase",
+  "desc": "A different pinball machine every day, with backglass and playfield art, release details, designers, editions and trivia from the Open Pinball Database (OPDB). Filter by era, decade, manufacturer, designer, theme and more, or rotate through your own favorites. Every setting below is optional: with none set you get a new machine from the whole catalogue on every refresh.",
+  "url": "https://github.com/pythcon/trmnl-plugin-pinball-showcase",
+  "image": "",
+  "author": "pythcon"
+ },
+ {
+  "name": "Pinball Showcase",
+  "desc": "A new pinball machine on your TRMNL every day: backglass and playfield art, credits and trivia from the Open Pinball Database. Self-hostable API included.",
+  "url": "https://github.com/pythcon/trmnl-plugin-pinball-showcase",
+  "image": "",
+  "author": "pythcon"
+ },
+ {
+  "name": "Planet Finder",
+  "desc": "Planet Finder displays a real-time planisphere/sky map.<br>Created by Michael Geilich. Please report any issues on GitHub.",
+  "url": "https://github.com/mgeilich/planetfinder",
+  "image": "",
+  "author": "mgeilich"
+ },
+ {
+  "name": "PromptInk",
+  "desc": "AI-powered image generation app with TRMNL e-ink display sync. Generate stunning images using OpenAI's DALL-E 3 and display them on your TRMNL device. Register as new user, ignore the subscription currently is FREE.",
+  "url": "https://github.com/kenken64/Promptink",
+  "image": "",
+  "author": "kenken64"
+ },
+ {
+  "name": "Público",
+  "desc": "Latest news in Portuguese from Público, covering Portugal, World, Culture, Science, Technology, Business, and other key topics.",
+  "url": "https://github.com/mcduarte2000/trmnl-publico",
+  "image": "",
+  "author": "mcduarte2000"
+ },
+ {
+  "name": "RabbitForex",
+  "desc": "Real time exchange rate data.",
+  "url": "https://github.com/Rabbit-Company/RabbitForexAPI",
+  "image": "",
+  "author": "Rabbit-Company"
+ },
+ {
+  "name": "Ruuvi Indoor Climate",
+  "desc": "Every RuuviTag in your Ruuvi Cloud account on one screen: temperature, humidity, pressure, battery, and when each sensor was last heard from. Alarms come from Ruuvi''s own alert settings, so the thresholds, delay and hysteresis you configured in the Ruuvi app are what the screen shows. <br><br> Needs a read-only Ruuvi Cloud API token: call <code>/register</code> with your account email to be emailed a verification code, then <code>/verify</code> with that code to receive the bearer token. The token creator linked at the end does both steps in your browser. It belongs to this project rather than to Ruuvi, stores nothing, and a content security policy holds it to Ruuvi Cloud and nothing else. <br><br> \"Priority sensors\" decides which sensors the smaller layouts have room for; leave it blank to keep the order Ruuvi gives. <br><br> Your token is stored by TRMNL and sent from TRMNL''s servers to Ruuvi Cloud, and nowhere else. The plugin only reads your sensors; it never writes to your Ruuvi account. Because it polls with your own token against your own account, the refresh rate is yours to set and does not affect anyone else using this recipe. <br><br> Built by Ilari Mäkelä. Source and issues: <a href=\"https://github.com/iler/trmnl-ruuvitag\">github.com/iler/trmnl-ruuvitag</a> <br> Token creator: <a href=\"https://ruuvi-api-token.ilari.dev/\">ruuvi-api-token.ilari.dev</a> (<a href=\"https://github.com/iler/ruuvi-cloud-api-token-creator\">source</a>)",
+  "url": "https://github.com/iler/trmnl-ruuvitag",
+  "image": "",
+  "author": "iler"
+ },
+ {
+  "name": "Servarr Dashboard",
+  "desc": "A beautiful dashboard for your Servarr media stack. Monitor download queues, upcoming releases, recently added content, and library statistics from Sonarr, Radarr, Lidarr, Readarr, or Prowlarr. Visit the GitHub repository for setup instructions on connecting your Servarr instance to TRMNL via webhook.",
+  "url": "https://github.com/pythcon/trmnl-plugin-servarr",
+  "image": "",
+  "author": "pythcon"
+ },
+ {
+  "name": "Simpsons Quotes",
+  "desc": "Displays a randomly selected quote from The Simpsons with the speaking character's name and artwork. Choose one or more characters in the plugin settings to limit the quotes, or leave the selection empty for a mix from everyone. The layout adapts to full, half, and quadrant views, including portrait screens.",
+  "url": "https://github.com/alisterscott/trmnl-simpsons-quotes",
+  "image": "",
+  "author": "alisterscott"
+ },
+ {
+  "name": "SMHI",
+  "desc": "",
+  "url": "https://github.com/frjo/usetrmnl-plugins/blob/main/smhi",
+  "image": "",
+  "author": "frjo"
+ },
+ {
+  "name": "Solana Wallet",
+  "desc": "|",
+  "url": "https://github.com/rishikeshsreehari/trmnl-solana",
+  "image": "",
+  "author": "rishikeshsreehari"
+ },
+ {
+  "name": "Solo Mining Worker Status",
+  "desc": "Track a solo BTC miner for NMMiner or Public-Pool. You can find me on <a href=\"https://dotnet.social/@Gui\">Mastodon</a>, or @glmsharp on Discord or send an email. Version 1.0 (2026-10-19)",
+  "url": "https://github.com/GuilhermeMorais/trmnl-solomining",
+  "image": "",
+  "author": "GuilhermeMorais"
+ },
+ {
+  "name": "Steam Deals of the Day",
+  "desc": "TRMNL Recipe/Plugin for displaying top rated deals on Steam",
+  "url": "https://github.com/subtype-space/trmnl-steam-deals",
+  "image": "",
+  "author": "subtype-space"
+ },
+ {
+  "name": "Steam Sales",
+  "desc": "Plugin connects to Steam Store API and gets the offers that are discounted the most.",
+  "url": "https://github.com/andrzejskowron/trmnl-steamsales",
+  "image": "",
+  "author": "andrzejskowron"
+ },
+ {
+  "name": "Stock Price",
+  "desc": "",
+  "url": "https://github.com/jasonwaters/trmnl",
+  "image": "",
+  "author": "jasonwaters"
+ },
+ {
+  "name": "Sydsvenskan Latest News",
+  "desc": "Sydsvenskan Latest News was created by Tim.",
+  "url": "https://github.com/tkilaker/trmnl-recipes",
+  "image": "",
+  "author": "tkilaker"
+ },
+ {
+  "name": "Theme Park Wait Times",
+  "desc": "Theme Park Wait Times: live queue times for 140 parks, drawn as a pixel roller coaster. A TRMNL plugin.",
+  "url": "https://github.com/Baszert/trmnl-theme-park-wait-times",
+  "image": "",
+  "author": "Baszert"
+ },
+ {
+  "name": "This Day in Horror",
+  "desc": "One notable horror fact for every day of the year — film premieres, births and deaths of genre icons, and dark trivia — each with a matching image. Nothing to set up; the full 366-day calendar ships inside the plugin and rolls over at your local midnight. Dates and images are compiled from Wikidata and Wikipedia, so a handful of entries use a festival premiere rather than the wide release everyone remembers. Fork it on GitHub to rewrite any day you’d like to change.",
+  "url": "https://github.com/CoffinDeliveryService/this-day-in-horror",
+  "image": "",
+  "author": "CoffinDeliveryService"
+ },
+ {
+  "name": "Tideline",
+  "desc": "The tide where you live, as a wave across your screen with a little boat on today's water level. High and low water, sea temperature and waves, and two weeks of spring and neap tides. Official predictions from Rijkswaterstaat and NOAA, and computed from over 3,000 tide gauges everywhere else. In 12 languages.",
+  "url": "https://github.com/Baszert/trmnl-tideline",
+  "image": "",
+  "author": "Baszert"
+ },
+ {
+  "name": "Todays Repair",
+  "desc": "Today's Repair counters the doom feed with a random, source-backed example of something people repaired, reduced, or protected. Each entry adds context and an honest caveat: progress, not perfection.",
+  "url": "https://github.com/michaelkurath/todays-repair-trmnl",
+  "image": "",
+  "author": "michaelkurath"
+ },
+ {
+  "name": "TomTom Commute",
+  "desc": "Car commute times via <a href=\"https://developer.tomtom.com/\">TomTom Routing</a>, by Diogo Loureiro. Set origin and destination as <code>lat,lng</code>. Leave <code>Arrive by</code> empty for live travel time, or set a time to see when to leave. Turn on <code>Return Trip?</code> for the way home.",
+  "url": "https://github.com/dfloureiro/TRMNL-plugins",
+  "image": "",
+  "author": "dfloureiro"
+ },
+ {
+  "name": "Topsfield",
+  "desc": "|-",
+  "url": "https://github.com/mgeilich/trmnl-home-value",
+  "image": "",
+  "author": "mgeilich"
+ },
+ {
+  "name": "Transport for London (TfL) status messages",
+  "desc": "",
+  "url": "https://github.com/stevekennedyuk/trmnl-tfl-status",
+  "image": "",
+  "author": "stevekennedyuk"
+ },
+ {
+  "name": "Triangles",
+  "desc": "Let your TRMNL show a random generated artwork with triangles. Based on the Kumiko styled artwork from Japan, but more random. With every refresh the generated artwork gets a new look.",
+  "url": "https://github.com/Bastronautik/trmnl-triangles-art",
+  "image": "",
+  "author": "Bastronautik"
+ },
+ {
+  "name": "TV Guide",
+  "desc": "|",
+  "url": "https://github.com/ExcuseMi/trmnl-tv-guide.plugin",
+  "image": "",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "TV Quotes",
+  "desc": "Quotes from your favourite TV Shows!!! Currently curating from Seinfeld and Friends. More shows to be added as soon as artwork is generated. API Credit to Alakhpc",
+  "url": "https://github.com/y2ee201/TRMNL_TV_Quotes",
+  "image": "",
+  "author": "y2ee201"
+ },
+ {
+  "name": "UK Bus Departures (TransportAPI)",
+  "desc": "|",
+  "url": "https://github.com/CaptainProton42/trmnl-transport-api",
+  "image": "",
+  "author": "CaptainProton42"
+ },
+ {
+  "name": "Umami Stats",
+  "desc": "Umami web-analytics at a glance — visitors, pageviews, visits and bounce rate for the period, each with its change vs. the previous period, plus a daily chart of visitors and pageviews.",
+  "url": "https://github.com/laurens94/trmnl-umami-stats",
+  "image": "",
+  "author": "laurens94"
+ },
+ {
+  "name": "Universal Plugin",
+  "desc": "same code, different sources",
+  "url": "https://github.com/delhoume/trmnl_universal_plugin",
+  "image": "",
+  "author": "delhoume"
+ },
+ {
+  "name": "Victron Power & Tanks",
+  "desc": "A Victron VRM dashboard for TRMNL. Battery, solar, load, grid, weather, temperatures, and tank levels, rendered from your own installation. Deploy the Worker and point it at your VRM (setup guide linked below).",
+  "url": "https://github.com/caweis/victron-trmnl",
+  "image": "",
+  "author": "caweis"
+ },
+ {
+  "name": "WakaTime Dashboard",
+  "desc": "A WakaTime dashboard plugin for TRMNLP, displaying your coding activity in a customizable chart format. For further details see Github Repo!",
+  "url": "https://github.com/heroheman/trmnl_wakatime",
+  "image": "",
+  "author": "heroheman"
+ },
+ {
+  "name": "WakaTime Stats",
+  "desc": "This plugin displays WakaTime statistics using WakaTime API. To use the plugin, your profile must be set to public. This plugin can show you the same information as you configured on your public profile, except for the activity diagram. For that, see WakaTime Dashboard, a plugin that displays WakaTime coding activity.",
+  "url": "https://github.com/theCapypara/trmnl-wakatime-stats",
+  "image": "",
+  "author": "theCapypara"
+ },
+ {
+  "name": "Weather Window",
+  "desc": "A view of the world outside your window, picked for the next few hours: a wet street at night, fog over a field, first light on the hills. Two lines underneath. The first says what is coming (\"Dry until 12:00, then rain.\"), the second gives you something to do with it (\"Put the kettle on.\"). Top left: your place, the day, high and low. Top right: tomorrow.<br/>It is there for the mood, and often it tells you what you need to know. The picture stays while the weather holds, so the screen is still right an hour later.<br/>Setup: search for your city, address or postcode and pick it from the list. The corner shows your town; type a place name to show something else. Choose Celsius or Fahrenheit and the clock style.<br/>Photographs: Unsplash, credits in the repository. Forecast: Open-Meteo. Town names: GeoNames (CC BY 4.0). Type: Fraunces.<br/>Made by thefinkus",
+  "url": "https://github.com/thefinkus/trmnl-weather-window",
+  "image": "",
+  "author": "thefinkus"
+ },
+ {
+  "name": "Webmentions",
+  "desc": "Display webmentions from across the web for your personal website or blog. Webmentions are a W3C recommendation that enables websites to notify each other when content is linked, liked, reposted, or replied to - bringing decentralized social interactions to the IndieWeb.",
+  "url": "https://github.com/rishikeshsreehari/trmnl-webmention",
+  "image": "",
+  "author": "rishikeshsreehari"
+ },
+ {
+  "name": "Who's That Pokémon?",
+  "desc": "A trmnl plugin that displays a random Pokémon every day ",
+  "url": "https://github.com/sriniketh/trmnl-plugin-whos-that-pokemon",
+  "image": "",
+  "author": "sriniketh"
+ },
+ {
+  "name": "Wild This Week",
+  "desc": "What is out there right now, near you. Every day one plant, mushroom, bird or insect that is in season around your home this week, with a photo, a short story and a strip that shows when in the year it appears. Plus more to look out for, marked as arriving, in season or fading. Works anywhere on Earth, in 12 languages. Sightings and photos from <a href=\"https://www.inaturalist.org\" target=\"_blank\">iNaturalist</a>, free, no API key.",
+  "url": "https://github.com/Baszert/trmnl-wild-this-week",
+  "image": "",
+  "author": "Baszert"
+ },
+ {
+  "name": "WildFires Tracker",
+  "desc": "Track Nearby Wildfires using NASA's Fire Information for Resource Management System. Uses Visible Infrared Imaging Radiometer Suite (VIIRS) instrument aboard the joint NASA/NOAA Suomi National Polar-orbiting Partnership (Suomi NPP), NOAA-20 and NOAA-21 satellites for Near Realtime to Realtime Data Acquisition.",
+  "url": "https://github.com/y2ee201/TRMNL_wildfire_tracker",
+  "image": "",
+  "author": "y2ee201"
+ },
+ {
+  "name": "Wildlife Observations by iNaturalist",
+  "desc": "Wake up to a polar bear. A mantis shrimp. A mushroom that shouldnt exist. Every day this plugin pulls the most-loved wildlife photos from iNaturalist. Real observations, real places, real people who stopped to look.<br /><br />Animal names are shown in your language. Filter by birds, mammals, fungi, or any group you love.",
+  "url": "https://github.com/ExcuseMi/trmnl-inaturalist-plugin",
+  "image": "",
+  "author": "ExcuseMi"
+ },
+ {
+  "name": "Winnie the Pooh Quotes",
+  "desc": "Winnie the Pooh quotes. Curated by Jasper, @jasper on TRMNL Discord.",
+  "url": "https://github.com/jvdmeij/trmnl-winnie-the-pooh",
+  "image": "",
+  "author": "jvdmeij"
+ },
+ {
+  "name": "Word Clock",
+  "desc": "Word clock created by Jasper, @jasper on TRMNL Discord.",
+  "url": "https://github.com/jvdmeij/trmnl-word-clock",
+  "image": "",
+  "author": "jvdmeij"
+ },
+ {
+  "name": "XWeather",
+  "desc": "This plugin will work with many personal weather stations including Ecowitt and Tempest. Any weather station that can publish to \"PWS weather\" or can transmit data to XWeather should work.",
+  "url": "https://github.com/javasavvydev/TRMNL/tree/main/XWeather",
+  "image": "",
+  "author": "javasavvydev"
+ },
+ {
+  "name": "YNAB",
+  "desc": "A self-hosted TRMNL plugin for displaying YNAB budget data on your e-ink display",
+  "url": "https://github.com/yarbro/ynab-trmnl-plugin",
+  "image": "",
+  "author": "yarbro"
+ },
+ {
+  "name": "Your Life in Weeks",
+  "desc": "A visual representation of the amount of weeks of your life! Created by Jasper, @jasper on TRMNL Discord.",
+  "url": "https://github.com/jvdmeij/trmnl-your-life-in-weeks",
+  "image": "",
+  "author": "jvdmeij"
+ },
+ {
+  "name": "YouTube Channel Total Subscribers",
+  "desc": "YouTube Subscribe Count was created because the current ones don't have a simple counter, and this recipe can display the numbers for any channel.",
+  "url": "https://github.com/shaztechio/trmnl-yt-subscriber-count",
+  "image": "",
+  "author": "shaztechio"
+ },
+ {
+  "name": "Île-de-France Next Trains",
+  "desc": "Next trains at any Île-de-France station (Transilien, RER, metro, tram), with line, destination, mission code, platform and delays, from the Île-de-France Mobilités PRIM API. You need a free PRIM API key and your station's stop area id (ZdAId), both explained below. Labels in English or French.",
+  "url": "https://github.com/adechassey/trmnl-idfm-trains",
+  "image": "",
+  "author": "adechassey"
+ }
+]
