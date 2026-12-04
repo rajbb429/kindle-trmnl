@@ -119,6 +119,38 @@ QUOTES = [("The secret of getting ahead is getting started.", "Mark Twain"),
           ("Small daily improvements are the key to staggering long-term results.", "Robin Sharma")]
 
 
+def fetch_instagram():
+    """Optional: followers from the official Instagram API. config.json: "instagram": {"token": "...", "user_id": "..."}."""
+    ig = CFG.get("instagram") or {}
+    tok = ig.get("token")
+    if not tok:
+        return
+    if tok.startswith("IG"):  # Instagram Login token
+        url = f"https://graph.instagram.com/v21.0/me?fields=username,followers_count&access_token={tok}"
+    else:  # Facebook Login (business) token + Instagram user id
+        url = f"https://graph.facebook.com/v23.0/{ig.get('user_id')}?fields=username,followers_count&access_token={tok}"
+    me = json.loads(http_get(url))
+    with LOCK:
+        S["ig"] = {"followers": me["followers_count"], "username": me.get("username", ""), "at": now().isoformat()}
+        S.setdefault("ig_hist", {})[today().isoformat()] = me["followers_count"]
+
+
+def fetch_youtube():
+    """Optional: public subscriber count from the channel page (no login). config.json: "youtube_handle": "name"."""
+    h = (CFG.get("youtube_handle") or "").lstrip("@")
+    if not h:
+        return
+    req = urllib.request.Request(f"https://www.youtube.com/@{h}", headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en"})
+    page = urllib.request.urlopen(req, timeout=20).read().decode("utf-8", "replace")
+    m = re.search(r'"([\d.,]+)\s*(K|M|thousand|million)? subscribers', page)
+    if m:
+        mult = {None: 1, "K": 1e3, "thousand": 1e3, "M": 1e6, "million": 1e6}[m.group(2)]
+        n = int(float(m.group(1).replace(",", "")) * mult)
+        with LOCK:
+            S["yt"] = {"subs": n, "at": now().isoformat()}
+            S.setdefault("yt_hist", {})[today().isoformat()] = n
+
+
 def fetch_quote():
     if S.get("quote", {}).get("d") == today().isoformat():
         return
@@ -200,7 +232,7 @@ def fetch_calendar():
 
 
 def refresh_all():
-    for fn in (fetch_calendar, fetch_weather, fetch_news, fetch_quote):
+    for fn in (fetch_calendar, fetch_weather, fetch_news, fetch_quote, fetch_instagram, fetch_youtube):
         try:
             fn()
         except Exception as e:
@@ -224,7 +256,7 @@ _fonts = {}
 FONT_SANS = os.path.join(HERE, "fonts", "IBMPlexSans.ttf")
 FONT_MONO = os.path.join(HERE, "fonts", "IBMPlexMono-Bold.ttf")
 LABELS = {"today": "Today", "calendar": "Calendar", "habits": "Habits", "days": "Days", "weather": "Weather",
-          "news": "News", "quote": "Quote", "note": "Note", "photo": "Photo"}
+          "news": "News", "quote": "Quote", "note": "Note", "photo": "Photo", "stats": "Stats"}
 
 
 def F(size, weight="Regular", mono=False):
@@ -409,6 +441,9 @@ def icon(d, key, cx, cy, col):
         d.polygon([(cx - 11, cy - 12), (cx + 5, cy - 12), (cx + 11, cy - 6), (cx + 11, cy + 12), (cx - 11, cy + 12)], outline=col, width=2)
         d.line((cx - 6, cy - 2, cx + 6, cy - 2), fill=col, width=2)
         d.line((cx - 6, cy + 4, cx + 6, cy + 4), fill=col, width=2)
+    elif key == "stats":
+        for k, hgt in enumerate((10, 18, 14)):
+            d.rectangle((cx - 12 + k * 9, cy + 12 - hgt, cx - 5 + k * 9, cy + 12), fill=col)
     elif key == "photo":
         d.rectangle((cx - 12, cy - 9, cx + 12, cy + 11), outline=col, width=2)
         d.polygon([(cx - 9, cy + 8), (cx - 2, cy - 1), (cx + 3, cy + 4), (cx + 6, cy + 1), (cx + 10, cy + 8)], fill=col)
@@ -646,9 +681,24 @@ def draw_days():
         d.rectangle((x, y + 12, x + 5, y + 128), fill=GREY)
         d.text((x + 16, y - 6), str(num), font=F(112, "Light"), fill=0)
         d.text((x + 18, y + 118), lab, font=F(16, "SemiBold"), fill=0)
-    pct = round(100 * passed / total)
-    d.text((CX + 480, y + 10), f"{pct}%", font=F(56, "Bold"), fill=0)
-    d.text((CX + 482, y + 80), "of the way there", font=F(16), fill=MID)
+    fol, target = (S.get("ig") or {}).get("followers"), int(cd.get("target") or 0) if str(cd.get("target") or "").isdigit() else 0
+    if fol and target:  # countdown to a follower goal
+        togo = max(0, target - fol)
+        hist = sorted(S.get("ig_hist", {}).items())
+        pace = None
+        if len(hist) >= 2:
+            (d0, v0), (d1, v1) = hist[max(0, len(hist) - 8)], hist[-1]
+            pace = (v1 - v0) / max(1, (date.fromisoformat(d1) - date.fromisoformat(d0)).days)
+        bx = CX + 470
+        d.text((bx, y), f"{fol:,}", font=F(34, "Bold"), fill=0)
+        d.text((bx, y + 42), "followers now", font=F(14), fill=MID)
+        d.text((bx, y + 66), f"{togo:,} to go", font=F(20, "SemiBold"), fill=0)
+        d.text((bx, y + 94), f"needs {togo / max(1, left):,.0f} a day", font=F(17), fill=0)
+        d.text((bx, y + 118), f"pace {pace:+,.0f} a day" if pace is not None else "pace: needs 2 days of data", font=F(15), fill=MID)
+    else:
+        pct = round(100 * passed / total)
+        d.text((CX + 480, y + 10), f"{pct}%", font=F(56, "Bold"), fill=0)
+        d.text((CX + 482, y + 80), "of the way there", font=F(16), fill=MID)
     by, bh = y + 175, 96
     gap = 3 if total <= 60 else (1 if total <= 200 else 0)
     bw = (CR - CX - gap * (total - 1)) / total
@@ -807,8 +857,45 @@ def draw_controls():
     return c.finish()
 
 
+def draw_stats():
+    c = Canvas("stats", "Stats")
+    d = c.d
+    ig, yt = S.get("ig") or {}, S.get("yt") or {}
+    if not ig and not yt:
+        d.text((CX, 110), "Add an Instagram token or a YouTube handle to config.json.", font=F(20, "Medium"), fill=0)
+        d.text((CX, 145), "Ask Claude: \"set up the Stats screen\".", font=F(17), fill=MID)
+        return c.finish()
+
+    def change(hist, cur):
+        """'+N today   +N this week' when those days were recorded, else '+N since <first day>'."""
+        def at(days):  # value recorded on the day `days` ago, or a day either side
+            for k in (days, days + 1, days - 1):
+                v = hist.get((today() - timedelta(days=k)).isoformat())
+                if v is not None and k > 0:
+                    return v
+            return None
+        sign = lambda n: f"+{n:,}" if n >= 0 else f"{n:,}"
+        d1, d7 = at(1), at(7)
+        parts = ([f"{sign(cur - d1)} today"] if d1 is not None else []) + ([f"{sign(cur - d7)} this week"] if d7 is not None else [])
+        if parts:
+            return "    ".join(parts)
+        older = sorted(k for k in hist if k < today().isoformat())
+        return f"{sign(cur - hist[older[0]])} since {date.fromisoformat(older[0]).strftime('%d %b')}" if older else "tracking starts today"
+
+    y = HEAD + 20
+    for label, val, hist in (("INSTAGRAM" + (f" · @{ig['username']}" if ig.get("username") else ""), ig.get("followers"), S.get("ig_hist", {})),
+                             ("YOUTUBE" + (f" · @{CFG.get('youtube_handle', '').lstrip('@')}" if yt else ""), yt.get("subs"), S.get("yt_hist", {}))):
+        if val is None:
+            continue
+        d.text((CX, y), label, font=F(16, "Bold"), fill=MID)
+        d.text((CX, y + 20), f"{val:,}", font=F(84, "Bold"), fill=0)
+        d.text((CX + 4, y + 124), change(hist, val), font=F(20, "Medium"), fill=0)
+        y += 190
+    return c.finish()
+
+
 DRAW = {"today": draw_today, "calendar": draw_calendar, "habits": draw_habits, "days": draw_days, "weather": draw_weather,
-        "news": draw_news, "quote": draw_quote, "note": draw_note, "photo": draw_photo, "controls": draw_controls}
+        "news": draw_news, "quote": draw_quote, "stats": draw_stats, "note": draw_note, "photo": draw_photo, "controls": draw_controls}
 
 
 def rotate_for_kindle(im, zones, angle):
@@ -956,7 +1043,7 @@ def clean_settings(b):
                             for c in b["calendars"] if str(c.get("url", "")).startswith("http")][:12]
     if isinstance(b.get("countdown"), dict):
         cd = b["countdown"]
-        out["countdown"] = {k: str(cd.get(k, ""))[:60] for k in ("title", "start", "end", "note")}
+        out["countdown"] = {k: str(cd.get(k, ""))[:60] for k in ("title", "start", "end", "note", "target")}
     if isinstance(b.get("note"), dict):
         out["note"] = {"title": str(b["note"].get("title", "Note"))[:40], "text": str(b["note"].get("text", ""))[:2000]}
     if isinstance(b.get("week_hours"), list) and len(b["week_hours"]) == 2:

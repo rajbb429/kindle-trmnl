@@ -113,6 +113,7 @@ section[hidden] { display: none; }
           <label class="f">Footer note<input type="text" id="s_cdnote"></label>
           <label class="f">Start<input type="date" id="s_cdstart"></label>
           <label class="f">End<input type="date" id="s_cdend"></label>
+          <label class="f">Follower goal (optional, needs the Stats setup)<input type="text" id="s_cdtarget" inputmode="numeric" placeholder="e.g. 500000"></label>
         </div>
         <label class="f">Note screen title<input type="text" id="s_notetitle"></label>
         <label class="f">Note text<textarea id="s_notetext"></textarea></label>
@@ -214,6 +215,7 @@ function drawSettings() {
   bind('s_cdnote', () => cfg.countdown.note, v => cfg.countdown.note = v);
   bind('s_cdstart', () => cfg.countdown.start, v => cfg.countdown.start = v);
   bind('s_cdend', () => cfg.countdown.end, v => cfg.countdown.end = v);
+  bind('s_cdtarget', () => cfg.countdown.target, v => cfg.countdown.target = v.replace(/[^0-9]/g, ''));
   bind('s_notetitle', () => cfg.note.title, v => cfg.note.title = v);
   bind('s_notetext', () => cfg.note.text, v => cfg.note.text = v);
   $('s_cals').innerHTML = '';

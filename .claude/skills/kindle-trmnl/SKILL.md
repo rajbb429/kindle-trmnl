@@ -89,6 +89,13 @@ Calendars: Google Calendar on a computer > Settings > the calendar > "Integrate 
 
 On the Kindle: tap a left button to switch screens, tap the top bar for Controls, tap a task or habit box to tick it, "+" on Today adds a task with the Kindle keyboard. Hold anywhere to close the dashboard.
 
+## Optional: Stats screen (Instagram followers, YouTube subscribers)
+
+Only when they ask. Both go in `server/config.json` (never committed), then `python3 scripts/start_server.py` to restart:
+- YouTube: `"youtube_handle": "channelname"`. Read from the public channel page, no login.
+- Instagram: needs an official read-only API token from a Meta developer app (Instagram API with Instagram Login, permission `instagram_business_basic`; the account must be a Business or Creator account). They generate the token themselves in the Meta dashboard; you never log in to Instagram for them. Then `"instagram": {"token": "IG...", "user_id": ""}` (a Facebook-login business token instead needs `user_id` = the Instagram business account id).
+Tick "Stats" in the studio. Setting a "Follower goal" on the countdown turns the Days screen into a countdown to that many followers, with the daily pace needed.
+
 ## Adding a new screen
 
 When they paste a "build prompt" or ask for a new screen, edit `server/server.py`:
