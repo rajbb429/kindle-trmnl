@@ -45,6 +45,7 @@ Keep the Kindle in Airplane Mode until step 2, so it can't update itself to a fi
 | `server/server.py` | Dashboard server: draws the screens, handles taps (Python + Pillow) |
 | `server/studio.html` | The website: pick screens, settings, tasks, photos, controls |
 | `kindle/trmnl.koplugin` | TRMNL's KOReader plugin with taps, keep-awake, Wi-Fi and brightness fixes |
+| `kindle/weatherclock.koplugin` | Standalone desk clock + weather for KOReader; no server needed. Copy it to `koreader/plugins/`, then Tools > Weather clock |
 | `scripts/` | Jailbreak picker, server starter, Kindle installer |
 | `catalog/trmnl_plugins.json` | All 159 official TRMNL plugins, for ideas |
 
